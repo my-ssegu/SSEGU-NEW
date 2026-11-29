@@ -1,6 +1,7 @@
 import { absoluteUrl } from './seo';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { referenceId } from './content';
+import { cleanHtmlText } from './plain-text';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
@@ -391,7 +392,7 @@ function fromImportedJob(record: GeneratedJobRecord): WorkJob | undefined {
     employmentType: importedEmploymentType(record.employmentType),
     arrangement: importedArrangement(record.workMode),
     status: (record.status ?? 'unverified') as WorkStatus,
-    description: (record.description ?? record.permittedExcerpt ?? '').replace(/\\n/g, '\n'),
+    description: cleanHtmlText(record.description ?? record.permittedExcerpt ?? '') ?? '',
     requirements: record.requirements ?? [],
     qualifications: record.qualifications ?? [],
     applicationInstructions: record.applicationInstructions,

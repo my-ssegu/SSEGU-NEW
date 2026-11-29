@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { cleanHtmlText } from '../src/lib/plain-text.ts';
 import { getApprovedJobSources } from './aggregation/source-registry.ts';
 import { runJobs } from './aggregation/run-jobs.ts';
 
@@ -66,7 +67,9 @@ for (const { source, adapter } of registry) {
         salaryCurrency: job.salaryCurrency,
         salaryPeriod: job.salaryPeriod,
         permittedExcerpt: job.permittedExcerpt,
-        description: sourceAllowsDetails ? (sourceData.description ?? sourceData.description_text ?? '') : '',
+        description: sourceAllowsDetails
+          ? (cleanHtmlText(sourceData.description ?? sourceData.description_text ?? '') ?? '')
+          : '',
         requirements: sourceAllowsDetails && Array.isArray(sourceData.requirements) ? sourceData.requirements : [],
         qualifications: sourceAllowsDetails && Array.isArray(sourceData.qualifications) ? sourceData.qualifications : [],
         sourceAttribution: source.attributionText,

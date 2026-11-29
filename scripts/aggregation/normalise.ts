@@ -1,10 +1,9 @@
 import type { NormalizedJob, RawJobRecord, SourceConfig } from './types.ts';
+import { cleanHtmlText } from '../../src/lib/plain-text.ts';
 
 export function cleanText(value: unknown, maxLength = 2_000): string | undefined {
-  if (typeof value !== 'string') return undefined;
-  const cleaned = value
-    .replace(/<[^>]*>/g, ' ')
-    .replace(/\s+/g, ' ')
+  const cleaned = cleanHtmlText(value, maxLength)
+    ?.replace(/\s+/g, ' ')
     .trim();
   return cleaned ? cleaned.slice(0, maxLength) : undefined;
 }

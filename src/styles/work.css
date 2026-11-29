@@ -626,6 +626,7 @@
   color: var(--work-muted);
   font-size: 0.88rem;
   line-height: 1.55;
+  white-space: pre-line;
   display: -webkit-box;
   overflow: hidden;
   -webkit-box-orient: vertical;
