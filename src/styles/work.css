@@ -2951,3 +2951,478 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* The Work Desk: editorial rhythm for the existing Work routes. */
+.work-desk-hero {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  min-height: 0;
+  color: var(--work-ink);
+  background: #f4f2ec;
+  border-bottom: 1px solid var(--work-line);
+}
+.work-desk-hero .work-hero-copy {
+  justify-content: center;
+  padding: clamp(2rem, 5vw, 5rem) max(24px, calc((100vw - 1400px) / 2));
+  padding-right: clamp(1.5rem, 4vw, 4rem);
+  color: var(--work-ink);
+  background: #f4f2ec;
+}
+.work-desk-hero .work-eyebrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--work-blue);
+  font-size: 0.72rem;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.work-desk-hero .work-eyebrow span {
+  color: var(--work-muted);
+}
+.work-desk-hero .work-hero-title {
+  max-width: 11ch;
+  color: var(--work-navy-deep);
+  font-family: var(--font-article-heading);
+  font-size: clamp(3rem, 6.5vw, 6.5rem);
+  letter-spacing: -0.075em;
+  line-height: 0.91;
+}
+.work-desk-hero .work-hero-title strong {
+  color: var(--work-blue);
+}
+.work-desk-hero .work-hero-description {
+  max-width: 32rem;
+  color: var(--work-muted);
+  font-weight: 500;
+}
+.work-desk-hero .work-hero-search {
+  max-width: 720px;
+  border: 1px solid var(--work-line);
+  border-radius: 2px;
+  box-shadow: 0 8px 24px rgb(8 47 120 / 7%);
+}
+.work-desk-hero .work-hero-search button {
+  background: var(--work-navy);
+}
+.work-desk-hero .work-hero-image {
+  min-height: 390px;
+  padding: clamp(1rem, 3vw, 3rem);
+  background: #e5e8ed;
+}
+.work-desk-hero .work-hero-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+  filter: saturate(0.78);
+}
+.work-desk-stats {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  width: var(--work-shell);
+  margin: 0 auto;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--work-line);
+}
+.work-desk-stats div {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 8rem;
+}
+.work-desk-stats strong {
+  color: var(--work-navy-deep);
+  font-family: var(--font-article-heading);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.work-desk-stats span,
+.work-desk-stats p {
+  color: var(--work-muted);
+  font-size: 0.76rem;
+}
+.work-desk-stats p {
+  align-self: center;
+  margin: 0 0 0 auto;
+}
+.work-jobs-shell .work-page-intro {
+  max-width: none;
+  padding: 2rem 0 1.25rem;
+  margin: 0;
+  border-bottom: 1px solid var(--work-line);
+}
+.work-jobs-shell .work-page-intro h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+.work-jobs-layout {
+  gap: clamp(1.5rem, 3vw, 3rem);
+}
+.work-jobs-main {
+  min-width: 0;
+}
+.work-jobs-shell .work-filter-panel,
+.work-jobs-shell .work-jobs-aside-panel {
+  border-radius: 2px;
+  box-shadow: none;
+}
+.work-jobs-shell .work-job-results-heading {
+  padding-top: 1.5rem;
+}
+.work-jobs-shell .work-job-results .work-job-card {
+  border: 0;
+  border-bottom: 1px solid var(--work-line);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 1.35rem 0;
+}
+.work-jobs-shell .work-job-results .work-job-card:hover {
+  transform: none;
+  background: #f8f9fb;
+}
+.work-jobs-shell .work-job-results .work-job-icon,
+.work-jobs-shell .work-job-results .work-job-arrow {
+  display: none;
+}
+.work-jobs-shell .work-job-results .work-job-content {
+  padding: 0;
+}
+.work-jobs-shell .work-job-results .work-job-heading h3 {
+  font-family: var(--font-article-heading);
+  font-size: 1.35rem;
+  letter-spacing: -0.025em;
+}
+.work-jobs-shell .work-job-results .work-job-meta {
+  gap: 0.45rem 1.2rem;
+}
+.work-discovery-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  width: var(--work-shell);
+  margin: 2.6rem auto;
+}
+.work-discovery-row.is-categories-only {
+  grid-template-columns: 1fr;
+}
+.work-discovery-row h2 {
+  margin: 0.35rem 0 1rem;
+  color: var(--work-navy-deep);
+  font-family: var(--font-article-heading);
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  letter-spacing: -0.045em;
+}
+.work-section-rule {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--work-line);
+}
+.work-section-rule .work-eyebrow {
+  margin: 0;
+  color: var(--work-blue);
+  font-size: 0.7rem;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.work-section-rule > a {
+  color: var(--work-muted);
+  font-size: 0.78rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+.work-closing-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--work-line);
+  color: var(--work-ink);
+  text-decoration: none;
+}
+.work-closing-item span {
+  display: grid;
+  gap: 0.2rem;
+}
+.work-closing-item strong {
+  font-family: var(--font-article-heading);
+  font-size: 1rem;
+}
+.work-closing-item small,
+.work-closing-item time {
+  color: var(--work-muted);
+  font-size: 0.77rem;
+}
+.work-closing-item time {
+  flex: 0 0 auto;
+  font-weight: 750;
+}
+.work-category-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--work-line);
+}
+.work-category-links a {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.8rem 0.15rem;
+  border-bottom: 1px solid var(--work-line);
+  color: var(--work-ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.work-category-links a:nth-child(odd) {
+  margin-right: 1rem;
+}
+.work-category-links a span {
+  color: var(--work-blue);
+}
+.work-detail-shell .work-job-detail {
+  border: 0;
+  border-top: 4px solid var(--work-blue);
+  border-radius: 0;
+  box-shadow: none;
+  background: #fff;
+}
+.work-detail-shell .work-breadcrumbs {
+  color: var(--work-muted);
+  font-size: 0.8rem;
+}
+.work-detail-shell .work-job-detail .work-detail-heading h1 {
+  font-family: var(--font-article-heading);
+  font-size: clamp(2.3rem, 5vw, 4.2rem);
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+.work-detail-shell .work-detail-meta {
+  border-block: 1px solid var(--work-line);
+  border-radius: 0;
+  background: #f7f8fa;
+}
+.work-detail-shell .work-job-apply-panel {
+  position: sticky;
+  top: 1rem;
+  border: 1px solid var(--work-line);
+  border-top: 4px solid var(--work-yellow);
+  border-radius: 0;
+  box-shadow: none;
+}
+.work-detail-shell .work-job-apply-panel .work-button {
+  border-radius: 2px;
+}
+.work-detail-shell .work-related {
+  margin-top: 2rem;
+}
+.work-home-grid {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(240px, 0.72fr);
+  min-height: 0;
+  align-items: stretch;
+  gap: clamp(1rem, 1.8vw, 1.75rem);
+  margin-block: 2rem;
+}
+.work-home-grid .work-latest-panel {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.work-home-grid .work-panel-heading {
+  min-height: 0;
+  padding: 0.65rem 0;
+  border-bottom: 2px solid var(--work-navy);
+  color: var(--work-navy-deep);
+  background: transparent;
+}
+.work-home-grid .work-panel-heading h2 {
+  font-family: var(--font-article-heading);
+  font-size: 1.1rem;
+  font-weight: 850;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.work-home-grid .work-heading-icon {
+  display: none;
+}
+.work-home-grid .work-panel-heading a {
+  color: var(--work-blue);
+  font-size: 0.78rem;
+}
+.work-home-grid .work-job-list {
+  grid-template-rows: none;
+}
+.work-home-grid .work-job-list .work-job-card {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: start;
+  padding: 1rem 0.25rem;
+  border-bottom: 1px solid var(--work-line);
+  background: transparent;
+}
+.work-home-grid .work-job-list .work-job-card::before {
+  counter-increment: work-opportunity;
+  content: counter(work-opportunity, decimal-leading-zero);
+  padding-top: 0.15rem;
+  color: var(--work-blue);
+  font-family: var(--font-article-heading);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.work-home-grid .work-job-list {
+  counter-reset: work-opportunity;
+}
+.work-home-grid .work-job-list .work-job-icon,
+.work-home-grid .work-job-list .work-job-arrow {
+  display: none;
+}
+.work-home-grid .work-job-list .work-job-content {
+  padding: 0;
+}
+.work-home-grid .work-job-list .work-card-kicker,
+.work-home-grid .work-job-list .work-status-badge {
+  display: none;
+}
+.work-home-grid .work-job-list .work-job-heading h3 {
+  font-family: var(--font-article-heading);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.work-home-grid .work-job-list .work-job-employer {
+  margin-top: 0.2rem;
+  color: var(--work-muted);
+  font-size: 0.83rem;
+}
+.work-home-grid .work-job-list .work-job-meta {
+  gap: 0.2rem 0.65rem;
+  margin-top: 0.4rem;
+  color: var(--work-muted);
+  font-size: 0.72rem;
+}
+.work-home-grid .work-job-list .work-job-meta span {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.work-home-grid .work-job-list .work-job-meta span:nth-child(n + 3) {
+  display: inline;
+}
+.work-home-grid .work-feature-card {
+  min-height: 400px;
+  border-radius: 0;
+}
+.work-home-grid .work-feature-card img {
+  min-height: 400px;
+  filter: saturate(0.72);
+}
+.work-home-grid .work-feature-overlay {
+  padding: clamp(1rem, 2vw, 1.6rem);
+  background: linear-gradient(transparent 8%, rgb(4 17 43 / 86%) 96%);
+}
+.work-home-grid .work-feature-label {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--work-yellow);
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.work-home-grid .work-feature-cta {
+  padding: 0.55rem 0.75rem;
+  border-radius: 2px;
+}
+.work-home-grid .work-home-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.work-home-grid .work-home-aside .work-panel,
+.work-home-grid .work-home-aside .work-updates {
+  border: 0;
+  border-top: 2px solid var(--work-navy);
+  border-radius: 0;
+  box-shadow: none;
+}
+.work-home-grid .work-home-aside .work-panel-heading {
+  border: 0;
+}
+.work-home-grid .work-home-aside .work-updates {
+  background: #f4f2ec;
+}
+.work-home-grid .work-home-aside .work-button {
+  border-radius: 2px;
+}
+.work-jobs-shell .work-filter-advanced:not([hidden]) .work-filter-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 1050px) {
+  .work-home-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .work-home-grid .work-home-aside {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+@media (max-width: 760px) {
+  .work-jobs-shell .work-filter-advanced:not([hidden]) .work-filter-grid {
+    grid-template-columns: 1fr;
+  }
+  .work-desk-hero {
+    grid-template-columns: 1fr;
+  }
+  .work-desk-hero .work-hero-copy {
+    padding: 2rem 24px;
+  }
+  .work-desk-hero .work-hero-title {
+    max-width: 10ch;
+    font-size: clamp(3rem, 13vw, 4.5rem);
+  }
+  .work-desk-hero .work-hero-image {
+    display: block;
+    min-height: 220px;
+    padding: 0 24px 24px;
+  }
+  .work-desk-hero .work-hero-image img {
+    min-height: 220px;
+    max-height: 280px;
+  }
+  .work-desk-stats {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .work-desk-stats div {
+    min-width: calc(33% - 0.7rem);
+  }
+  .work-desk-stats p {
+    width: 100%;
+    margin: 0;
+  }
+  .work-discovery-row {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-block: 2rem;
+  }
+  .work-detail-shell .work-job-apply-panel {
+    position: static;
+  }
+  .work-detail-shell .work-detail-heading {
+    display: block;
+  }
+  .work-home-grid {
+    grid-template-columns: 1fr;
+  }
+  .work-home-grid .work-feature-card,
+  .work-home-grid .work-feature-card img {
+    min-height: 320px;
+  }
+}

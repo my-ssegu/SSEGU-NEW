@@ -1,6 +1,11 @@
 ---
 import type { WorkJob } from '../../lib/work';
-import { formatWorkDate, getWorkJobStatus, workJobStatusLabel } from '../../lib/work';
+import {
+  formatWorkDate,
+  getWorkJobStatus,
+  hasPublishedSalary,
+  workJobStatusLabel,
+} from '../../lib/work';
 import WorkJobSource from './WorkJobSource.astro';
 
 interface Props {
@@ -42,7 +47,7 @@ const displayStatus = getWorkJobStatus(job);
       <span>Work mode: {job.arrangement}</span>
       {job.publishedAt && <span>Posted: {formatWorkDate(job.publishedAt)}</span>}
       <span>Deadline: {formatWorkDate(job.deadline)}</span>
-      {job.salaryText && (
+      {hasPublishedSalary(job) && (
         <span>
           Salary: {job.salaryText}
           {job.salaryCurrency && !job.salaryText.includes(job.salaryCurrency)

@@ -9,11 +9,34 @@ import {
   getJobFilterOptions,
   getPublishedWorkArticles,
   getPublishedWorkJobs,
+  isEligibleWorkJob,
 } from '../../lib/work';
 
 const allJobs = await getPublishedWorkJobs({ status: 'all' });
-const latestJobs = allJobs.filter((job) => job.status === 'active').slice(0, 3);
-const jobFilters = getJobFilterOptions(allJobs);
+const activeJobs = allJobs.filter((job) => isEligibleWorkJob(job));
+const ugandaJobs = activeJobs.filter(
+  (job) =>
+    job.country?.toUpperCase() === 'UG' || /uganda/i.test(`${job.location} ${job.country ?? ''}`),
+);
+const latestJobs = ugandaJobs.slice(0, 3);
+const today = new Date();
+const weekAgo = new Date(today);
+weekAgo.setDate(today.getDate() - 7);
+const openCount = ugandaJobs.length;
+const newCount = ugandaJobs.filter(
+  (job) =>
+    job.publishedAt && new Date(job.publishedAt) >= weekAgo && new Date(job.publishedAt) <= today,
+).length;
+const todayValue = today.toISOString().slice(0, 10);
+const deadlineLimit = new Date(today);
+deadlineLimit.setDate(today.getDate() + 7);
+const deadlineLimitValue = deadlineLimit.toISOString().slice(0, 10);
+const closingSoonJobs = ugandaJobs.filter((job) => {
+  if (!job.deadline) return false;
+  return job.deadline >= todayValue && job.deadline <= deadlineLimitValue;
+});
+const closingJobs = closingSoonJobs.slice(0, 3);
+const jobFilters = getJobFilterOptions(ugandaJobs);
 const workArticles = await getPublishedWorkArticles();
 const featuredArticle = workArticles[0];
 const latestWorkArticles = workArticles.slice(0, 9);
@@ -24,15 +47,18 @@ const recommendedWorkArticles = workArticles.slice(9, 11);
   title="SSEGU Work | Jobs, Careers, Skills and Opportunities"
   description="Find job opportunities, career advice and skills resources with SSEGU Work."
 >
-  <section class="work-hero" aria-labelledby="work-hero-title">
+  <section class="work-hero work-desk-hero" aria-labelledby="work-hero-title">
     <div class="work-hero-copy">
+      <p class="work-eyebrow">
+        Work / Opportunities <span>Uganda · SSEGU Work</span>
+      </p>
       <h1 class="work-hero-title" id="work-hero-title">
-        Find your next
+        Your next opportunity
         <br />
-        <strong>opportunity.</strong>
+        <strong>is out there.</strong>
       </h1>
       <p class="work-hero-description">
-        Search jobs in Uganda, then find practical support to prepare your next step.
+        Explore jobs, internships and career opportunities across Uganda.
       </p>
       <form class="work-hero-search" action="/work/jobs/" method="get">
         <label class="sr-only" for="hero-keyword">
@@ -58,6 +84,7 @@ const recommendedWorkArticles = workArticles.slice(9, 11);
       <div class="work-popular" aria-label="Popular job searches">
         <strong>Popular searches:</strong>
         <a href="/work/jobs/?q=jobs">Jobs</a>
+        <a href="/work/jobs/?type=Internship">Internships</a>
         <a href="/work/jobs/?q=ICT">ICT</a>
         <a href="/work/jobs/?q=Business">Business</a>
         <a href="/work/jobs/?q=Education">Education</a>
@@ -66,11 +93,31 @@ const recommendedWorkArticles = workArticles.slice(9, 11);
     <div class="work-hero-image">
       <img
         src="/uploads/article-technology.webp"
-        alt="Young professionals learning and working together"
+        alt="Colleagues collaborating at a laptop"
         width="1200"
         height="675"
       />
     </div>
+  </section>
+
+  <section class="work-desk-stats" aria-label="Current job listing counts">
+    <div>
+      <strong>{openCount}</strong>
+      <span>Open opportunities</span>
+    </div>
+    {newCount > 0 && (
+      <div>
+        <strong>{newCount}</strong>
+        <span>Added this week</span>
+      </div>
+    )}
+    {closingSoonJobs.length > 0 && (
+      <div>
+        <strong>{closingSoonJobs.length}</strong>
+        <span>Closing in 7 days</span>
+      </div>
+    )}
+    <p>Updated from published listings</p>
   </section>
 
   <div class="work-home-grid">
@@ -130,6 +177,49 @@ const recommendedWorkArticles = workArticles.slice(9, 11);
       </section>
     </aside>
   </div>
+
+  <section
+    class:list={['work-discovery-row', closingJobs.length === 0 && 'is-categories-only']}
+    aria-label="Explore job opportunities"
+  >
+    {closingJobs.length > 0 && (
+      <div class="work-closing-desk">
+        <div class="work-section-rule">
+          <p class="work-eyebrow">The deadline desk</p>
+          <a href="/work/jobs/">All opportunities →</a>
+        </div>
+        <h2>Closing soon</h2>
+        {closingJobs.map((job) => (
+          <a class="work-closing-item" href={`/work/jobs/${job.slug}/`}>
+            <span>
+              <strong>{job.title}</strong>
+              <small>
+                {job.employer} · {job.location}
+              </small>
+            </span>
+            <time datetime={job.deadline}>{formatWorkDate(job.deadline)}</time>
+          </a>
+        ))}
+      </div>
+    )}
+    {jobFilters.categories.length > 0 && (
+      <div class="work-category-desk">
+        <div class="work-section-rule">
+          <p class="work-eyebrow">Browse by field</p>
+          <a href="/work/jobs/">Search all →</a>
+        </div>
+        <h2>Find your field</h2>
+        <div class="work-category-links">
+          {jobFilters.categories.slice(0, 8).map((category) => (
+            <a href={`/work/jobs/?category=${encodeURIComponent(category)}`}>
+              {category}
+              <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </section>
 
   <AdSlot placement="section" format="horizontal" />
 

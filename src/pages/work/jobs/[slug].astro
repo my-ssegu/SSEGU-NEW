@@ -7,6 +7,7 @@ import {
   formatWorkDate,
   getWorkJobStatus,
   getPublishedWorkJobs,
+  hasPublishedSalary,
   isEligibleWorkJob,
   jobPostingJsonLd,
   workJobStatusLabel,
@@ -99,7 +100,7 @@ const structuredData = [
                 {formatWorkDate(job.publishedAt)}
               </span>
             )}
-            {job.salaryText && (
+            {hasPublishedSalary(job) && (
               <span>
                 <strong>Salary</strong>
                 {job.salaryText}
@@ -203,11 +204,21 @@ const structuredData = [
               : 'This opportunity may no longer be accepting applications. Check the source for current status.'}
           </p>
           {eligible && job.applicationUrl ? (
-            <a class="work-button" href={job.applicationUrl} rel="noopener noreferrer" target="_blank">
+            <a
+              class="work-button"
+              href={job.applicationUrl}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
               Apply on source <span aria-hidden="true">↗</span>
             </a>
           ) : job.sourceUrl ? (
-            <a class="work-button work-button-secondary" href={job.sourceUrl} rel="noopener noreferrer" target="_blank">
+            <a
+              class="work-button work-button-secondary"
+              href={job.sourceUrl}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
               Check original listing <span aria-hidden="true">↗</span>
             </a>
           ) : null}
@@ -216,9 +227,15 @@ const structuredData = [
         <AdSlot placement="sidebar" format="rectangle" minHeight={280} />
         <section class="work-jobs-aside-panel work-job-detail-links">
           <h2>Explore more</h2>
-          <a href="/work/jobs/">Browse all jobs <span aria-hidden="true">→</span></a>
-          <a href="/work/courses/">Explore courses <span aria-hidden="true">→</span></a>
-          <a href="/work/cv-resources/">Prepare your CV <span aria-hidden="true">→</span></a>
+          <a href="/work/jobs/">
+            Browse all jobs <span aria-hidden="true">→</span>
+          </a>
+          <a href="/work/courses/">
+            Explore courses <span aria-hidden="true">→</span>
+          </a>
+          <a href="/work/cv-resources/">
+            Prepare your CV <span aria-hidden="true">→</span>
+          </a>
         </section>
       </aside>
     </div>

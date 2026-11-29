@@ -14,13 +14,7 @@ export interface WorkJob {
   country?: string;
   publishedAt?: string;
   deadline?: string;
-  employmentType:
-    | 'Full-time'
-    | 'Part-time'
-    | 'Contract'
-    | 'Temporary'
-    | 'Internship'
-    | 'Volunteer';
+  employmentType: 'Full-time' | 'Part-time' | 'Contract' | 'Temporary' | 'Internship' | 'Volunteer';
   arrangement: 'On-site' | 'Hybrid' | 'Remote' | 'Not specified';
   status: WorkStatus;
   description: string;
@@ -40,12 +34,15 @@ export interface WorkJob {
   prohibitJobpostingSchema?: boolean;
 }
 
+export function hasPublishedSalary(
+  job: Pick<WorkJob, 'salaryText'>,
+): job is Pick<WorkJob, 'salaryText'> & { salaryText: string } {
+  const salary = job.salaryText?.trim();
+  return Boolean(salary && !/^0+(?:[.,]0+)?\s*[-–—]\s*0+(?:[.,]0+)?$/.test(salary));
+}
+
 export function isEligibleWorkJob(job: WorkJob, today = new Date()) {
-  if (
-    job.status !== 'active' ||
-    job.sourcePermission === 'permission_required'
-  )
-    return false;
+  if (job.status !== 'active' || job.sourcePermission === 'permission_required') return false;
   const todayValue = today.toISOString().slice(0, 10);
   return !job.deadline || job.deadline >= todayValue;
 }
@@ -261,7 +258,17 @@ export interface WorkCourse {
   regions?: string[];
   paidPrice?: string;
   billingModel?: string;
-  jobEvidence?: { title: string; employer: string; location: string; url: string; checkedAt: string; requestedSkills: string[]; requirements: string[]; courseCoverage: string; remainingGaps: string[] }[];
+  jobEvidence?: {
+    title: string;
+    employer: string;
+    location: string;
+    url: string;
+    checkedAt: string;
+    requestedSkills: string[];
+    requirements: string[];
+    courseCoverage: string;
+    remainingGaps: string[];
+  }[];
   editorialAssessment?: string;
 }
 
@@ -618,7 +625,12 @@ function fromEditorialCourseEntry(entry: CollectionEntry<'courses'>): WorkCourse
     nextSteps: data.nextSteps,
     relatedCourses: data.relatedCourses,
     body: entry.body,
-    sources: data.sources?.map((source: { label: string; url: string; checkedAt?: Date; evidence: string }) => ({ ...source, checkedAt: source.checkedAt?.toISOString().slice(0, 10) })),
+    sources: data.sources?.map(
+      (source: { label: string; url: string; checkedAt?: Date; evidence: string }) => ({
+        ...source,
+        checkedAt: source.checkedAt?.toISOString().slice(0, 10),
+      }),
+    ),
     curriculum: data.curriculum,
     learningOutcomes: data.learningOutcomes,
     practicalSkills: data.practicalSkills,
@@ -720,7 +732,7 @@ export function toWorkJobClientData(job: WorkJob) {
     status: getWorkJobStatus(job),
     description: job.description,
     category: job.category,
-    salaryText: job.salaryText ?? '',
+    salaryText: hasPublishedSalary(job) ? (job.salaryText ?? '') : '',
     salaryCurrency: job.salaryCurrency ?? '',
     salaryPeriod: job.salaryPeriod ?? '',
     sourceAttribution: job.sourceAttribution ?? '',
@@ -783,7 +795,8 @@ export const cvResources = [
   {
     slug: 'cv-checklist',
     title: 'CV Checklist',
-    description: 'Check your details, evidence, formatting and application instructions before you send your CV.',
+    description:
+      'Check your details, evidence, formatting and application instructions before you send your CV.',
     detail:
       'Start with the vacancy and check that your CV makes the relevant qualifications and experience easy to find. Confirm your name, phone number, professional email address and location. Use clear headings, consistent dates and simple formatting. Check spelling, open the final file to make sure it displays correctly, and follow the employer’s requested file type and naming instructions. Include referees only when requested or when you have their permission.',
   },

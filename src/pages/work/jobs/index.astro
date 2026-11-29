@@ -37,10 +37,19 @@ const initialJobs = activeJobs.filter(
         <form id="work-job-filters" class="work-filter-panel" data-testid="work-job-filters">
           <div class="work-filter-quick-row">
             <div class="work-job-keyword-filter">
-              <label class="sr-only" for="job-keyword">Search jobs</label>
-              <input id="job-keyword" name="q" type="search" placeholder="Job title, employer or skill" />
+              <label class="sr-only" for="job-keyword">
+                Search jobs
+              </label>
+              <input
+                id="job-keyword"
+                name="q"
+                type="search"
+                placeholder="Job title, employer or skill"
+              />
             </div>
-            <button class="work-button" type="submit">Search jobs</button>
+            <button class="work-button" type="submit">
+              Search jobs
+            </button>
             <button
               class="work-button work-button-secondary work-filter-toggle"
               id="toggle-job-filters"
@@ -57,8 +66,21 @@ const initialJobs = activeJobs.filter(
                 <label for="job-location">Location</label>
                 <select id="job-location" name="location">
                   <option value="">All locations</option>
-                  <option value="Uganda">Uganda, including remote jobs open to Ugandan applicants</option>
-                  {jobFilters.locations.filter((option) => option.toLowerCase() !== 'uganda').map((option) => (
+                  <option value="Uganda">
+                    Uganda, including remote jobs open to Ugandan applicants
+                  </option>
+                  {jobFilters.locations
+                    .filter((option) => option.toLowerCase() !== 'uganda')
+                    .map((option) => (
+                      <option value={option}>{option}</option>
+                    ))}
+                </select>
+              </div>
+              <div>
+                <label for="job-category">Category</label>
+                <select id="job-category" name="category">
+                  <option value="">All categories</option>
+                  {jobFilters.categories.map((option) => (
                     <option value={option}>{option}</option>
                   ))}
                 </select>
@@ -91,7 +113,11 @@ const initialJobs = activeJobs.filter(
               </div>
             </div>
             <div class="work-filter-actions">
-              <button class="work-button work-button-secondary" id="clear-job-filters" type="button">
+              <button
+                class="work-button work-button-secondary"
+                id="clear-job-filters"
+                type="button"
+              >
                 Reset filters
               </button>
               <label class="work-sort-control" for="job-sort">
@@ -105,14 +131,20 @@ const initialJobs = activeJobs.filter(
             </div>
           </div>
         </form>
-        <div id="job-active-filters" class="work-active-filters" aria-label="Active filters" hidden></div>
+        <div
+          id="job-active-filters"
+          class="work-active-filters"
+          aria-label="Active filters"
+          hidden
+        ></div>
         <div class="work-job-results-heading">
           <div>
             <p class="work-eyebrow">Opportunities</p>
             <h2>Jobs for you</h2>
           </div>
           <p id="job-filter-status" class="work-results-status" role="status" aria-live="polite">
-            Showing {initialJobs.length} active {initialJobs.length === 1 ? 'opportunity' : 'opportunities'} in Uganda
+            Showing {initialJobs.length} active{' '}
+            {initialJobs.length === 1 ? 'opportunity' : 'opportunities'} in Uganda
           </p>
         </div>
         <template id="job-inline-ad-template">
@@ -129,9 +161,13 @@ const initialJobs = activeJobs.filter(
             : 'We’re connecting job sources. New opportunities will appear here as listing details are checked.'}
         </p>
         <nav class="work-pagination" id="job-pagination" aria-label="Job result pages" hidden>
-          <button class="work-pagination-button" type="button" data-page-action="previous">Previous</button>
+          <button class="work-pagination-button" type="button" data-page-action="previous">
+            Previous
+          </button>
           <div class="work-pagination-pages" id="job-pagination-pages"></div>
-          <button class="work-pagination-button" type="button" data-page-action="next">Next</button>
+          <button class="work-pagination-button" type="button" data-page-action="next">
+            Next
+          </button>
         </nav>
       </section>
       <aside class="work-jobs-aside" aria-label="Job search resources and advertisement">
@@ -139,13 +175,18 @@ const initialJobs = activeJobs.filter(
         <section class="work-jobs-aside-panel">
           <p class="work-eyebrow">Search with confidence</p>
           <h2>Before you apply</h2>
-          <p>Review the original listing for the latest requirements, closing date and application steps.</p>
+          <p>
+            Review the original listing for the latest requirements, closing date and application
+            steps.
+          </p>
           <ul>
             <li>Applications go to the employer or original job source.</li>
             <li>Check that the role is still open before sharing personal details.</li>
             <li>SSEGU Work does not charge applicants to apply.</li>
           </ul>
-          <a href="/work/submit-job/">Employers: submit a job <span aria-hidden="true">→</span></a>
+          <a href="/work/submit-job/">
+            Employers: submit a job <span aria-hidden="true">→</span>
+          </a>
         </section>
       </aside>
     </div>
@@ -157,6 +198,7 @@ const initialJobs = activeJobs.filter(
     const emptyState = document.querySelector('#job-empty-state');
     const keyword = document.querySelector('#job-keyword');
     const location = document.querySelector('#job-location');
+    const category = document.querySelector('#job-category');
     const type = document.querySelector('#job-type');
     const arrangement = document.querySelector('#job-arrangement');
     const listingStatus = document.querySelector('#job-status');
@@ -174,22 +216,11 @@ const initialJobs = activeJobs.filter(
     let currentPage = Math.max(1, Number.parseInt(params.get('page') || '1', 10) || 1);
     keyword.value = params.get('q') || '';
     location.value = params.has('location') ? params.get('location') || '' : 'Uganda';
+    category.value = params.get('category') || '';
     type.value = params.get('type') || '';
     arrangement.value = params.get('arrangement') || '';
     listingStatus.value = params.get('status') || 'active';
     sort.value = params.get('sort') || 'relevance';
-    if (
-      (params.has('location') && location.value !== 'Uganda') ||
-      type.value ||
-      arrangement.value ||
-      listingStatus.value !== 'active' ||
-      sort.value !== 'relevance'
-    ) {
-      advancedFilters.hidden = false;
-      filterToggle.setAttribute('aria-expanded', 'true');
-      filterToggle.innerHTML = 'Fewer filters <span aria-hidden="true">⌃</span>';
-    }
-
     const escapeHtml = (value) =>
       String(value).replace(
         /[&<>'"]/g,
@@ -234,6 +265,7 @@ const initialJobs = activeJobs.filter(
         return (
           (!query || haystack.includes(query)) &&
           matchesLocation &&
+          (!category.value || job.category === category.value) &&
           (!type.value || job.employmentType === type.value) &&
           (!arrangement.value || job.arrangement === arrangement.value) &&
           (selectedStatus === 'all' || job.status === selectedStatus)
@@ -284,26 +316,37 @@ const initialJobs = activeJobs.filter(
       const chips = [
         query ? ['q', `Search: ${keyword.value.trim()}`] : null,
         location.value ? ['location', `Location: ${location.value}`] : null,
+        category.value ? ['category', `Category: ${category.value}`] : null,
         type.value ? ['type', `Type: ${type.value}`] : null,
         arrangement.value ? ['arrangement', `Work mode: ${arrangement.value}`] : null,
         selectedStatus !== 'active' ? ['status', `Status: ${selectedStatus}`] : null,
       ].filter(Boolean);
       activeFilters.hidden = chips.length === 0;
       activeFilters.innerHTML = chips
-        .map(([key, label]) => `<button type="button" class="work-filter-chip" data-filter="${key}" aria-label="Remove ${escapeHtml(label)} filter">${escapeHtml(label)} <span aria-hidden="true">×</span></button>`)
+        .map(
+          ([key, label]) =>
+            `<button type="button" class="work-filter-chip" data-filter="${key}" aria-label="Remove ${escapeHtml(label)} filter">${escapeHtml(label)} <span aria-hidden="true">×</span></button>`,
+        )
         .join('');
       pagination.hidden = pageCount <= 1;
       pagination.querySelector('[data-page-action="previous"]').disabled = currentPage <= 1;
       pagination.querySelector('[data-page-action="next"]').disabled = currentPage >= pageCount;
       const visiblePages = pageCount ? new Set([1, pageCount]) : new Set();
-      for (let page = Math.max(1, currentPage - 1); page <= Math.min(pageCount, currentPage + 1); page += 1) {
+      for (
+        let page = Math.max(1, currentPage - 1);
+        page <= Math.min(pageCount, currentPage + 1);
+        page += 1
+      ) {
         visiblePages.add(page);
       }
       let previousPage = 0;
       paginationPages.innerHTML = [...visiblePages]
         .sort((a, b) => a - b)
         .map((page) => {
-          const gap = page - previousPage > 1 ? '<span class="work-pagination-ellipsis" aria-hidden="true">…</span>' : '';
+          const gap =
+            page - previousPage > 1
+              ? '<span class="work-pagination-ellipsis" aria-hidden="true">…</span>'
+              : '';
           previousPage = page;
           return `${gap}<button class="work-pagination-button${page === currentPage ? ' is-current' : ''}" type="button" data-page="${page}"${page === currentPage ? ' aria-current="page"' : ''}>${page}</button>`;
         })
@@ -312,6 +355,7 @@ const initialJobs = activeJobs.filter(
         const next = new URLSearchParams();
         if (keyword.value.trim()) next.set('q', keyword.value.trim());
         next.set('location', location.value);
+        if (category.value) next.set('category', category.value);
         if (type.value) next.set('type', type.value);
         if (arrangement.value) next.set('arrangement', arrangement.value);
         if (listingStatus.value !== 'active') next.set('status', listingStatus.value);
@@ -340,7 +384,7 @@ const initialJobs = activeJobs.filter(
     activeFilters?.addEventListener('click', (event) => {
       const button = event.target.closest('[data-filter]');
       if (!button) return;
-      const inputs = { q: keyword, location, type, arrangement, status: listingStatus };
+      const inputs = { q: keyword, location, category, type, arrangement, status: listingStatus };
       const input = inputs[button.dataset.filter];
       if (!input) return;
       input.value = button.dataset.filter === 'status' ? 'active' : '';
@@ -364,9 +408,9 @@ const initialJobs = activeJobs.filter(
     });
     sort?.addEventListener('change', () => applyFilters());
     [keyword].forEach((input) => input?.addEventListener('input', () => applyFilters()));
-    [location, type, arrangement, listingStatus].forEach((input) =>
+    [location, category, type, arrangement, listingStatus].forEach((input) =>
       input?.addEventListener('change', () => applyFilters()),
     );
-    applyFilters(false);
+    applyFilters(false, false);
   </script>
 </WorkLayout>

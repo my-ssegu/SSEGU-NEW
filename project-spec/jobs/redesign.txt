@@ -1,0 +1,533 @@
+# SSEGU Jobs — Complete Frontend Redesign Brief
+
+## Project
+**Product:** SSEGU — Jobs & Career Opportunities  
+**Existing URL:** https://ssegu.com/work/jobs/  
+**Redesign direction:** Editorial Job Discovery Platform  
+**Implementation:** Existing SSEGU codebase and technology stack  
+**Scope:** Complete visual and UX redesign of the jobs experience.
+
+---
+
+# 1. Project Vision
+
+Transform SSEGU's existing jobs section into a distinctive, modern Ugandan employment publication.
+
+The current experience feels too generic and resembles conventional job-board templates. The objective is to move away from the familiar recruitment-platform aesthetic and create something that feels like a combination of:
+
+- A premium digital newspaper.
+- An independent editorial publication.
+- A modern job-discovery platform.
+
+SSEGU should feel like a trusted source of employment opportunities and career information in Uganda.
+
+This is not a request to create another LinkedIn clone, SaaS dashboard, or conventional recruitment website.
+
+The result should have its own visual identity and be recognisable as SSEGU.
+
+**Core design concept: THE WORK DESK.**
+
+The experience should communicate opportunity, discovery, credibility and editorial authority.
+
+# 2. Non-Negotiable Requirements
+
+Before implementation:
+
+1. Inspect the existing codebase and understand its architecture.
+2. Inspect the current jobs page and its existing components.
+3. Identify the actual SSEGU brand colours and existing design conventions.
+4. Understand the existing job data structure, fetching mechanisms, routes and filters.
+5. Identify existing SEO metadata, structured data and internal links.
+
+Preserve:
+
+- SSEGU's existing brand identity.
+- Existing colour theme. Do not arbitrarily introduce a completely new palette.
+- Existing URL structure and permalink conventions.
+- Existing job data and ingestion mechanisms.
+- Existing backend integrations and database structure.
+- Existing SEO functionality and metadata.
+- Existing functionality that works correctly.
+
+Do not rebuild the backend, migrate frameworks, replace the CMS, or introduce unnecessary dependencies.
+
+The task is a frontend redesign with any necessary frontend-level improvements.
+
+# 3. Visual Direction
+
+## Design philosophy
+
+Use editorial web design as the primary visual reference.
+
+The interface should feel carefully art-directed rather than assembled from generic UI components.
+
+Design characteristics:
+
+- Strong typography and expressive headlines.
+- Asymmetric layouts and editorial grids.
+- Generous but purposeful whitespace.
+- Thin borders and subtle separators.
+- Restrained use of background surfaces.
+- Clear visual hierarchy.
+- Carefully controlled accent colours.
+- Information-dense sections that remain easy to scan.
+- A balance between editorial character and functional usability.
+
+Avoid:
+- Generic Bootstrap-style layouts.
+- Repetitive rounded job cards.
+- Excessive shadows and gradients.
+- Generic blue recruitment-platform aesthetics.
+- Overly rounded pill-shaped buttons everywhere.
+- Unnecessary decorative illustrations.
+- Excessive use of icons.
+- Large empty hero sections that push useful content below the fold.
+- Generic AI-generated landing-page aesthetics.
+
+## Colour
+
+Preserve the exact existing SSEGU colour identity.
+
+Inspect the existing stylesheets, CSS variables and branding assets to establish the actual palette.
+
+Use the existing primary colour for important actions and accents.
+
+Use neutral surfaces, typography and borders to create contrast and depth.
+
+Do not introduce a competing colour system.
+
+## Typography
+
+Create a clear typographic hierarchy.
+
+Suggested direction:
+- Display typography: Space Grotesk, Sora or a suitable existing display font.
+- Body typography: Inter or an appropriate existing sans-serif.
+- Optional editorial serif for selected secondary headings or feature treatments.
+
+Prefer locally available or existing fonts where practical.
+
+Use expressive headline sizing, readable body text and restrained metadata typography.
+
+# 4. Homepage Design
+
+The jobs landing page should be structured as an editorial discovery experience.
+
+## A. Site navigation
+
+Retain SSEGU's existing main-site identity and navigation conventions.
+
+The jobs experience should feel integrated into SSEGU rather than like a separate recruitment product.
+
+Provide clear navigation to relevant sections such as:
+- News
+- Work
+- Jobs
+- Career resources
+- About
+
+Adapt these to the actual existing site navigation.
+
+## B. Editorial introduction
+
+Create a strong opening section.
+
+Suggested headline:
+
+"Your next opportunity is out there."
+
+Supporting copy:
+
+"Explore jobs, internships, fellowships and career opportunities across Uganda."
+
+Include a prominent job search interface.
+
+Search should support existing search functionality and relevant fields such as:
+- Job title
+- Employer
+- Keywords
+- Location
+
+The search experience should be immediately accessible without dominating the entire screen.
+
+## C. Opportunity statistics
+
+Create a compact statistics section displaying actual available data where supported.
+
+Potential metrics:
+- Open opportunities.
+- Newly published opportunities.
+- Opportunities closing soon.
+
+Important: Never invent statistics or display hardcoded sample values in production.
+
+If the data is unavailable, omit the relevant metric.
+
+## D. Featured opportunity
+
+Create an editorially prominent featured job section.
+
+This should be visually distinct from ordinary listings.
+
+Display:
+- Job title.
+- Organisation.
+- Location.
+- Employment type.
+- Application deadline.
+- A clear link to view the opportunity.
+
+Use an existing featured or promoted designation if available. Do not arbitrarily label jobs as featured.
+
+## E. Latest opportunities
+
+Display recent opportunities in a structured editorial list.
+
+Each listing should communicate:
+
+- Job title.
+- Organisation.
+- Location.
+- Employment type.
+- Experience level, where available.
+- Publication date.
+- Application deadline.
+- Relevant status.
+
+Use strong typographic hierarchy and subtle dividers.
+
+Avoid presenting every listing as an identical floating card.
+
+The list should be visually easy to scan, especially on desktop.
+
+Include a clear route to view all opportunities.
+
+## F. Discovery categories
+
+Provide a visually engaging category discovery section.
+
+Potential categories:
+- Graduate opportunities.
+- Internships.
+- NGO and development.
+- Government and public sector.
+- Finance and administration.
+- Technology.
+- Engineering.
+- Healthcare.
+- Education.
+- Communications.
+
+Use actual supported categories and available data.
+
+Categories should link to appropriately filtered job listings.
+
+## G. Closing soon
+
+Create a dedicated section for opportunities approaching their application deadlines.
+
+Display:
+- Job title.
+- Employer.
+- Deadline.
+- Location.
+- Clear urgency indicator.
+
+Calculate closing status from actual deadline information.
+
+Never display expired jobs as open opportunities.
+
+## H. Career resources
+
+Integrate a small editorial section featuring career-related articles.
+
+Examples:
+- CV and application advice.
+- Interview preparation.
+- Graduate career guidance.
+- Workplace and employment information.
+
+Reuse existing SSEGU editorial content where available.
+
+This section should visually connect the jobs experience with SSEGU's broader editorial platform.
+
+# 5. Job Search and Listings Page
+
+Redesign the actual job results experience.
+
+The listings page should be functional, information-rich and easy to navigate.
+
+## Desktop layout
+
+Use an editorial index or split-view approach.
+
+Recommended structure:
+
+- Compact page heading and search area.
+- Filter toolbar or collapsible filter sidebar.
+- Main results column.
+- Optional selected-job detail panel if the existing architecture supports it cleanly.
+
+Filters should include supported fields such as:
+- Location.
+- Industry/category.
+- Employment type.
+- Experience level.
+- Publication date.
+- Application status.
+
+Avoid overwhelming the user with too many visible controls.
+
+## Listing presentation
+
+Each job result should include:
+
+1. Job title — dominant element.
+2. Organisation — secondary prominent element.
+3. Location.
+4. Employment type.
+5. Publication date.
+6. Application deadline.
+7. Relevant tags or categories.
+
+Use thin dividers, restrained accents and deliberate spacing.
+
+Allow users to scan numerous listings quickly.
+
+Include:
+- Pagination or the existing supported pagination mechanism.
+- Active filter indicators.
+- Clear-filter functionality.
+- Empty search results state.
+- Loading state.
+- Error state.
+
+Ensure that search, filtering and pagination continue to work.
+
+# 6. Individual Job Detail Page
+
+Redesign individual job pages as structured editorial articles.
+
+Suggested layout:
+
+## Header
+
+- Job title.
+- Organisation.
+- Location.
+- Employment type.
+- Application deadline.
+- Application status.
+
+Provide a prominent application button.
+
+## Job information panel
+
+Display available structured information:
+
+- Organisation.
+- Location.
+- Job category.
+- Employment type.
+- Experience requirements.
+- Salary, if published.
+- Application deadline.
+- Publication date.
+
+Do not invent missing information.
+
+## Main article
+
+Use readable editorial typography and a comfortable reading width.
+
+Organise available content into appropriate sections:
+
+- About the organisation.
+- Job overview.
+- Responsibilities.
+- Requirements.
+- Qualifications.
+- Application instructions.
+
+Only render sections supported by the actual job data.
+
+## Application section
+
+Make the application action prominent.
+
+Preserve the existing application URL and external application behaviour.
+
+Where appropriate, clearly communicate whether the application takes place on an external website or through the employer.
+
+## Source and verification information
+
+Introduce a compact listing-information section where the data supports it.
+
+Potential fields:
+- Original source.
+- First discovered date.
+- Last checked date.
+- Application status.
+
+Never fabricate verification claims.
+
+## Related opportunities
+
+Display relevant opportunities based on available categories, organisations or other meaningful relationships.
+
+# 7. Distinctive SSEGU Features
+
+Design the following as part of the overall experience where the current data and routing support them.
+
+### A. The Deadline Desk
+
+A dedicated view of opportunities nearing their closing dates.
+
+### B. First Steps
+
+A curated discovery experience for:
+- Graduate jobs.
+- Internships.
+- Entry-level opportunities.
+- Apprenticeships.
+
+### C. Employer Index
+
+An employer discovery experience with organisation information and associated vacancies.
+
+### D. Career Notes
+
+A connection to SSEGU's employment and career editorial content.
+
+These features should integrate naturally with the existing website. Do not create unnecessary backend systems just to accommodate them.
+
+# 8. Mobile Experience
+
+Mobile is a first-class requirement.
+
+Do not simply shrink the desktop layout.
+
+Implement a dedicated responsive experience.
+
+Requirements:
+
+- Compact navigation.
+- Search accessible near the top.
+- Readable job titles and metadata.
+- Filters presented through an appropriate mobile interaction.
+- No horizontal overflow.
+- Comfortable touch targets.
+- Application buttons easy to reach.
+- Properly formatted long-form job descriptions.
+- Appropriate spacing and typography.
+- Responsive editorial layouts.
+
+The mobile experience must feel intentionally designed.
+
+# 9. SEO and Performance
+
+Preserve and improve existing SEO functionality.
+
+Requirements:
+
+- Preserve existing job URLs.
+- Maintain appropriate page titles and meta descriptions.
+- Preserve canonical URLs.
+- Maintain existing structured data where applicable.
+- Use appropriate JobPosting structured data for eligible vacancies.
+- Ensure expired jobs are handled correctly.
+- Maintain crawlable internal links.
+- Preserve heading hierarchy.
+- Optimise image loading.
+- Avoid unnecessary JavaScript.
+- Avoid introducing large UI dependencies.
+- Maintain good Core Web Vitals.
+
+Do not accidentally remove existing indexed content or change permalink conventions.
+
+# 10. Technical Implementation
+
+Use the existing framework, architecture and styling conventions.
+
+Implementation priorities:
+
+1. Reuse working data-fetching mechanisms.
+2. Reuse existing job models and types.
+3. Reuse existing application routes.
+4. Create reusable frontend components.
+5. Maintain accessibility.
+6. Keep the implementation lightweight.
+7. Avoid unnecessary packages.
+8. Avoid duplicating existing functionality.
+
+Suggested component boundaries:
+
+- JobsHeader
+- JobsHero
+- JobSearch
+- JobsStatistics
+- FeaturedOpportunity
+- OpportunityList
+- OpportunityItem
+- OpportunityFilters
+- OpportunityCategories
+- ClosingSoon
+- CareerResources
+- JobDetails
+- EmployerInformation
+- RelatedOpportunities
+
+These are suggested boundaries, not a requirement to create a component for every section.
+
+Follow the project's existing component architecture.
+
+# 11. Design Quality Requirements
+
+The final result must:
+
+- Look substantially different from a generic job-board template.
+- Have a distinctive editorial personality.
+- Preserve SSEGU's existing brand colours.
+- Feel credible and professional.
+- Have excellent information hierarchy.
+- Be visually balanced without being sterile.
+- Work beautifully on mobile.
+- Maintain consistency across the landing, listings and individual job pages.
+
+Do not settle for a generic hero followed by a grid of cards.
+
+The design should have deliberate composition, rhythm, typography and visual variety.
+
+# 12. Execution Instructions
+
+Execute the redesign in one implementation pass.
+
+Do not stop after producing a proposal, wireframe or design description.
+
+Do not ask for confirmation on minor design decisions. Make sensible decisions based on the existing SSEGU identity and the design direction described here.
+
+Work through the existing codebase and implement the complete frontend experience.
+
+Before finishing:
+
+1. Test the landing page.
+2. Test job search.
+3. Test category filtering.
+4. Test location filtering.
+5. Test individual job pages.
+6. Test application links.
+7. Test pagination.
+8. Test mobile layouts.
+9. Check for broken links and missing assets.
+10. Check browser console errors.
+11. Confirm that existing URLs and SEO metadata remain intact.
+
+Fix issues discovered during testing.
+
+## Final Deliverable
+
+A fully implemented, responsive SSEGU Jobs experience that looks and feels like a distinctive Ugandan employment publication rather than a generic job-board template.
+
+Preserve the existing infrastructure and functionality.
+
+**The guiding principle: Editorial character on the outside. Reliable job-discovery functionality underneath.**
