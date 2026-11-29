@@ -15,6 +15,7 @@ export async function runJobs({
   fetchImpl = fetch,
   adapter = { parse: parseJubaJobsPayload, normalize: normalizeJubaJob },
   slugRegistry,
+  onAcceptedJobs,
 }: {
   source: SourceConfig;
   db?: D1DatabaseLike;
@@ -23,6 +24,7 @@ export async function runJobs({
   fetchImpl?: typeof fetch;
   adapter?: JobAdapter;
   slugRegistry?: Set<string>;
+  onAcceptedJobs?: (jobs: import('./types.ts').NormalizedJob[]) => void;
 }): Promise<RunSummary> {
   const permission = canFetchSource(source, lastRunAt, now);
   const finish = async (summary: RunSummary) => {
@@ -128,6 +130,7 @@ export async function runJobs({
   console.log(`${source.id}: validated ${checked.accepted.length}; deduplicating`);
   const deduped = deduplicateJobs(checked.accepted);
   reserveUniqueJobSlugs(deduped.unique, slugRegistry);
+  onAcceptedJobs?.(deduped.unique);
   const summary: RunSummary = {
     sourceId: source.id,
     outcome:

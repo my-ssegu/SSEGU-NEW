@@ -7,11 +7,22 @@ import { getJobFilterOptions, getPublishedWorkJobs, toWorkJobClientData } from '
 const allJobs = await getPublishedWorkJobs({ status: 'all' });
 const activeJobs = await getPublishedWorkJobs();
 const jobFilters = getJobFilterOptions(allJobs);
-const clientJobs = allJobs.map(toWorkJobClientData);
-const initialJobs = activeJobs.filter(
-  (job) =>
-    job.country?.toUpperCase() === 'UG' || /uganda/i.test(`${job.location} ${job.country ?? ''}`),
-);
+const localWorkCoFirst = (a, b) => {
+  const rank = (job) =>
+    job.sourceId === 'workco-uganda' && job.country?.toUpperCase() === 'UG' && job.arrangement === 'On-site'
+      ? 0
+      : job.sourceId === 'workco-uganda'
+        ? 1
+        : 2;
+  return rank(a) - rank(b) || (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '');
+};
+const clientJobs = allJobs.map(toWorkJobClientData).sort(localWorkCoFirst);
+const initialJobs = activeJobs
+  .filter(
+    (job) =>
+      job.country?.toUpperCase() === 'UG' || /uganda/i.test(`${job.location} ${job.country ?? ''}`),
+  )
+  .sort(localWorkCoFirst);
 ---
 
 <WorkLayout
@@ -279,6 +290,14 @@ const initialJobs = activeJobs.filter(
           if (!b.deadline) return -1;
           return a.deadline.localeCompare(b.deadline);
         });
+      } else {
+        const rank = (job) =>
+          job.sourceId === 'workco-uganda' && job.country.toUpperCase() === 'UG' && job.arrangement === 'On-site'
+            ? 0
+            : job.sourceId === 'workco-uganda'
+              ? 1
+              : 2;
+        matches.sort((a, b) => rank(a) - rank(b) || (b.publishedAt || '').localeCompare(a.publishedAt || ''));
       }
       const pageCount = Math.ceil(matches.length / pageSize);
       currentPage = Math.min(currentPage, Math.max(pageCount, 1));

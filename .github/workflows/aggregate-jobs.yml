@@ -2,12 +2,11 @@ name: Aggregate approved jobs
 
 on:
   schedule:
-    - cron: '15 3 * * *'
+    - cron: '0 23 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: aggregate-jobs-production
@@ -30,18 +29,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Import capped Work.co.ug listings
+      - name: Refresh approved job feeds into JSON
+        run: node --experimental-strip-types scripts/aggregate-jobs-static.mjs
+
+      - name: Import up to 50 Work.co.ug listings
         run: node scripts/import-workco-jobs.mjs
 
       - name: Publish jobs snapshot commit
         id: snapshot
         run: bash scripts/push-work-snapshot.sh src/data/snapshots/jobs.json
-
-      - name: Deploy work section snapshot
-        if: steps.snapshot.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run publish-work-section.yml --ref main
 
       - name: Upload live aggregation evidence
         if: always()

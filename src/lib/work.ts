@@ -721,6 +721,7 @@ export function getJobFilterOptions(jobs: WorkJob[] = workJobs) {
 export function toWorkJobClientData(job: WorkJob) {
   return {
     slug: job.slug,
+    sourceId: job.sourceId ?? '',
     title: job.title,
     employer: job.employer,
     location: job.location,
