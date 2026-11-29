@@ -107,19 +107,33 @@ const {
         document.cookie = `${cookieConsentKey}=${value}; max-age=${cookieConsentDuration / 1000}; path=/; samesite=lax`;
       };
       const requestAds = () => {
-        if (
-          !adsAllowedHost ||
-          !adsenseClient ||
-          document.querySelector('script[data-ssegu-adsense]')
-        )
+        if (!adsAllowedHost || !adsenseClient || window.sseguAdsLoading) return;
+        const existingScript = document.querySelector('script[data-ssegu-adsense]');
+        if (existingScript?.dataset.loaded === 'true') {
+          requestAdSlots();
           return;
+        }
+        if (existingScript) existingScript.remove();
+        window.sseguAdsLoading = true;
         const script = document.createElement('script');
         script.async = true;
         script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`;
         script.crossOrigin = 'anonymous';
         script.dataset.sseguAdsense = 'true';
         script.onload = () => {
-          document.querySelectorAll('.adsbygoogle:not([data-ad-requested])').forEach((ad) => {
+          window.sseguAdsLoading = false;
+          script.dataset.loaded = 'true';
+          requestAdSlots();
+        };
+        script.onerror = () => {
+          window.sseguAdsLoading = false;
+          script.remove();
+          window.setTimeout(requestAds, 5000);
+        };
+        document.head.appendChild(script);
+      };
+      const requestAdSlots = () => {
+        document.querySelectorAll('.adsbygoogle:not([data-ad-requested])').forEach((ad) => {
             ad.setAttribute('data-ad-requested', '1');
             try {
               (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -128,8 +142,6 @@ const {
               console.warn('AdSense could not load this ad slot.', error);
             }
           });
-        };
-        document.head.appendChild(script);
       };
       const consent = readConsent();
       if (adsAllowedHost) requestAds();
@@ -142,6 +154,7 @@ const {
         saveConsent();
         cookieConsent.hidden = true;
       });
+      window.addEventListener('pageshow', requestAds);
     </script>
   </body>
 </html>

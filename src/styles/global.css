@@ -408,9 +408,6 @@ input:focus-visible {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.ad-unit:has(> .ad-slot > ins.adsbygoogle[data-ad-status='unfilled']) {
-  display: none;
-}
 .ad-sidebar {
   width: 100%;
   margin: 0;
