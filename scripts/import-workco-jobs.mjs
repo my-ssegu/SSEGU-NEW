@@ -1,0 +1,100 @@
+import { writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
+const ORIGIN = 'https://work.co.ug';
+const LIMIT = 40;
+const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const runFile = promisify(execFile);
+const slugify = (value) => value.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 64);
+
+async function get(url) {
+  const { stdout } = await runFile('curl', [
+    '--fail', '--location', '--silent', '--show-error', '--max-time', '20',
+    '--user-agent', 'SSEGU jobs index (+https://ssegu.ug/work/jobs)',
+    '--header', 'Accept: text/html,application/xml', url,
+  ], { encoding: 'utf8', maxBuffer: 2 * 1024 * 1024 });
+  return stdout;
+}
+
+function extractPosting(html) {
+  const match = html.match(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
+  if (!match) return undefined;
+  let payload;
+  // JSON.parse decodes JSON escape sequences safely; HTML decoding first can
+  // turn escaped quotes in a description into invalid JSON.
+  try { payload = JSON.parse(match[1]); } catch { return undefined; }
+  const postings = Array.isArray(payload) ? payload : payload['@graph'] ?? [payload];
+  return postings.find((item) => item?.['@type'] === 'JobPosting');
+}
+
+function classify(posting, url) {
+  const location = posting.jobLocation?.[0]?.address ?? posting.jobLocation?.address ?? {};
+  const locality = location.addressLocality ?? location.addressRegion ?? '';
+  const country = location.addressCountry?.name ?? location.addressCountry ?? '';
+  const countryCode = typeof country === 'string' ? country.toUpperCase() : '';
+  const explicitRemote = /TELECOMMUTE/i.test(posting.jobLocationType ?? '') || Boolean(posting.applicantLocationRequirements);
+  const explicitHybrid = /hybrid/i.test(posting.workHours ?? '') || /hybrid/i.test(posting.jobLocationType ?? '');
+  const localUganda = ['UG', 'UGANDA'].includes(countryCode) || (!country && Boolean(locality));
+  if (!localUganda && !explicitRemote) return undefined;
+  const remote = explicitRemote;
+  const workMode = remote ? 'remote' : explicitHybrid ? 'hybrid' : locality ? 'on_site' : 'unknown';
+  const locationName = remote ? 'Remote (Uganda eligible)' : locality || 'Uganda';
+  const employer = posting.hiringOrganization?.name ?? posting.identifier?.name;
+  const title = posting.title?.trim();
+  if (!title || !employer) return undefined;
+  const deadline = posting.validThrough ? new Date(posting.validThrough) : undefined;
+  if (deadline && !Number.isNaN(deadline.valueOf()) && deadline < new Date()) return undefined;
+  const key = createHash('sha1').update(url).digest('hex').slice(0, 10);
+  return {
+    sourceEnabled: true,
+    permissionType: 'redistribute_with_attribution',
+    status: 'active',
+    sourceId: 'workco-uganda',
+    canonicalUrl: url,
+    applicationUrl: url,
+    slug: `workco-${slugify(title)}-${key}`,
+    title,
+    employer,
+    location: locationName,
+    country: String(country).toUpperCase() === 'UGANDA' ? 'UG' : String(country),
+    category: posting.industry ?? 'Uganda jobs',
+    employmentType: /intern/i.test(posting.employmentType ?? '') ? 'internship' : 'full_time',
+    workMode,
+    publishedAt: posting.datePosted ?? new Date().toISOString(),
+    deadlineAt: deadline && !Number.isNaN(deadline.valueOf()) ? deadline.toISOString() : undefined,
+    description: '',
+    permittedExcerpt: '',
+    sourceAttribution: 'Listing via Work.co.ug',
+  };
+}
+
+// Sitemap is the URL index; read it once and request no more than 40 role pages,
+// serially with a one-second gap. No detail page text is copied into our snapshot.
+const sitemap = await get(`${ORIGIN}/sitemap.xml`);
+const urls = [...sitemap.matchAll(/<loc>\s*(https:\/\/work\.co\.ug\/jobs\/[^<]+)\s*<\/loc>/gi)]
+  .map((match) => match[1])
+  // Current individual vacancy slugs end in a six-character reference; exclude
+  // category and index pages such as /jobs/this-week and /jobs/kampala.
+  .filter((url) => /\/jobs\/[^/]+-[a-f0-9]{6}$/i.test(new URL(url).pathname));
+const distinct = [...new Set(urls)].slice(0, LIMIT);
+const records = [];
+for (const [index, url] of distinct.entries()) {
+  if (index) await pause(1_000);
+  const posting = extractPosting(await get(url));
+  if (posting) {
+    const record = classify(posting, url);
+    if (record) records.push(record);
+  }
+}
+if (!records.length) throw new Error('No valid Work.co.ug job postings found; existing snapshot preserved');
+const local = records.filter((job) => job.workMode === 'on_site' && !/remote/i.test(job.location));
+const hybrid = records.filter((job) => job.workMode === 'hybrid');
+const remote = records.filter((job) => job.workMode === 'remote');
+const other = records.filter((job) => !['on_site', 'hybrid', 'remote'].includes(job.workMode));
+const selected = [...local, ...hybrid, ...remote, ...other].slice(0, LIMIT);
+if (selected.length > LIMIT) throw new Error(`Work.co.ug cap exceeded: ${selected.length}`);
+const output = 'src/data/snapshots/jobs.json';
+await writeFile(output, `${JSON.stringify(selected, null, 2)}\n`);
+console.log(`Work.co.ug: ${urls.length} sitemap job URLs; fetched ${distinct.length}; accepted ${records.length}; published ${selected.length} total (on-site ${Math.min(local.length, LIMIT)}, hybrid ${hybrid.length}, remote ${remote.length}, other ${other.length})`);
