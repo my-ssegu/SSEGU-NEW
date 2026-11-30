@@ -89,6 +89,21 @@ export default defineConfig(() => {
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
       {
+        name: 'copy-tv-seo-files',
+        apply: 'build',
+        closeBundle(error?: Error): void {
+          if (error) return;
+          const distDir = path.resolve(__dirname, '../public/tv');
+          fs.mkdirSync(distDir, {recursive: true});
+          for (const file of ['sitemap.xml', 'robots.txt']) {
+            const source = path.resolve(__dirname, 'public', file);
+            if (fs.existsSync(source)) {
+              fs.copyFileSync(source, path.resolve(distDir, file));
+            }
+          }
+        },
+      },
+      {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
         closeBundle(error?: Error): void {
