@@ -417,16 +417,30 @@ function extractPaginationMeta(html: string, currentPage: number, itemCount: num
 }
 
 async function fetchHtml(path: string): Promise<string> {
-  const res = await fetch(`${SOURCE_ORIGIN}${path}`, {
-    headers: {
-      ...BROWSER_HEADERS,
-      Referer: `${SOURCE_ORIGIN}/live-tv`,
-    },
-  });
-  if (!res.ok) {
-    throw new Error(`Catalog upstream returned ${res.status}`);
+  let lastError: unknown;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
+    try {
+      const res = await fetch(`${SOURCE_ORIGIN}${path}`, {
+        headers: {
+          ...BROWSER_HEADERS,
+          Referer: `${SOURCE_ORIGIN}/live-tv`,
+        },
+        signal: controller.signal,
+      });
+      if (!res.ok) throw new Error(`Catalog upstream returned ${res.status}`);
+      const html = await res.text();
+      if (!html || html.length < 500) throw new Error('Catalog upstream returned an incomplete page');
+      return html;
+    } catch (error) {
+      lastError = error;
+      if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 350 * (attempt + 1)));
+    } finally {
+      clearTimeout(timeout);
+    }
   }
-  return res.text();
+  throw lastError instanceof Error ? lastError : new Error('Catalog upstream unavailable');
 }
 
 export async function getAllChannelSlugs(): Promise<ChannelItem[]> {
@@ -638,7 +652,7 @@ export async function getHomeFeed(): Promise<{
 
   const [liveHtml, newsPage, sportsPage, moviesPage, entertainmentPage, allSlugs, dirs] =
     await Promise.all([
-      fetchHtml('/live-tv'),
+      fetchHtml('/live-tv').catch(() => ''),
       browseCatalog({ mode: 'category', slug: 'news', page: 1 }).catch(() => ({
         channels: [] as ChannelItem[],
       })),

@@ -151,33 +151,84 @@ export default function App() {
     }
   }, [recent]);
 
-  // Load initial home & directories
+  // Load the lineup independently from optional directory metadata.
   const loadHome = useCallback(async () => {
     setHomeLoading(true);
     setHomeError(null);
     try {
-      const [homeRes, dirRes] = await Promise.all([
-        fetch(`${API_BASE}/home`),
-        fetch(`${API_BASE}/directories`),
-      ]);
-      if (!homeRes.ok) throw new Error('Unable to fetch Ssegu TV catalog');
-      const homeJson = (await homeRes.json()) as HomeResponse;
-      setHomeData(homeJson);
-      if (dirRes.ok) {
-        const dirJson = (await dirRes.json()) as DirectoriesResponse;
-        setDirectories(dirJson);
+      const cachedHome = (() => {
+        try {
+          const raw = localStorage.getItem('ssegu_tv_home_cache_v1');
+          return raw ? (JSON.parse(raw) as HomeResponse) : null;
+        } catch {
+          return null;
+        }
+      })();
+
+      let homeJson: HomeResponse | null = null;
+      let lastError: unknown;
+      for (let attempt = 0; attempt < 3 && !homeJson; attempt += 1) {
+        try {
+          const controller = new AbortController();
+          const timeout = window.setTimeout(() => controller.abort(), 12000);
+          try {
+            const homeRes = await fetch(`${API_BASE}/home`, {
+              signal: controller.signal,
+              headers: { Accept: 'application/json' },
+            });
+            if (!homeRes.ok) throw new Error(`TV home API returned ${homeRes.status}`);
+            homeJson = (await homeRes.json()) as HomeResponse;
+            if (!homeJson || !Array.isArray(homeJson.featured) || !Array.isArray(homeJson.sections)) {
+              throw new Error('TV home API returned an invalid lineup');
+            }
+          } finally {
+            window.clearTimeout(timeout);
+          }
+        } catch (error) {
+          lastError = error;
+          if (attempt < 2) await new Promise((resolve) => window.setTimeout(resolve, 500 * (attempt + 1)));
+        }
       }
-      // Seed multiview slots with top 4 featured channels if empty
+
+      if (!homeJson) {
+        if (cachedHome?.sections?.length) {
+          homeJson = cachedHome;
+          setHomeError('Showing your last saved lineup. Live updates are temporarily unavailable.');
+        } else {
+          throw lastError || new Error('Unable to fetch Ssegu TV catalog');
+        }
+      } else {
+        try {
+          localStorage.setItem('ssegu_tv_home_cache_v1', JSON.stringify(homeJson));
+        } catch {
+          // Keep the live lineup even when browser storage is unavailable.
+        }
+      }
+
+      setHomeData(homeJson);
+
+      // Directory metadata is optional: a directory outage must never hide the TV lineup.
+      fetch(`${API_BASE}/directories`, { headers: { Accept: 'application/json' } })
+        .then(async (dirRes) => {
+          if (!dirRes.ok) return;
+          const dirJson = (await dirRes.json()) as DirectoriesResponse;
+          setDirectories(dirJson);
+        })
+        .catch(() => {
+          // The directory views can load again on a later visit; home TV remains available.
+        });
+
       setMultiviewSlots((prev) => {
         if (prev.some(Boolean)) return prev;
         return [
-          homeJson.featured[0] || null,
-          homeJson.featured[1] || null,
-          homeJson.featured[2] || null,
-          homeJson.featured[3] || null,
+          homeJson!.featured[0] || null,
+          homeJson!.featured[1] || null,
+          homeJson!.featured[2] || null,
+          homeJson!.featured[3] || null,
         ];
       });
-    } catch {
+    } catch (error) {
+      console.error('[Ssegu TV] Home lineup failed:', error);
       setHomeError('Could not load the live TV lineup. Please try refreshing.');
     } finally {
       setHomeLoading(false);
@@ -1303,19 +1354,15 @@ export default function App() {
                     />
                   ))}
                 </div>
-              ) : homeError ? (
+              ) : homeError && !homeData ? (
                 <div className="p-8 rounded-2xl bg-[#12161F] border border-white/[0.07] text-center space-y-3">
                   <p className="text-sm text-slate-300">{homeError}</p>
-                  <button
-                    type="button"
-                    onClick={loadHome}
-                    className="px-4 py-2 rounded-lg bg-[#0EA5E9] text-white text-xs font-semibold"
-                  >
-                    Reload Channels
-                  </button>
+                  <button type="button" onClick={loadHome} className="px-4 py-2 rounded-lg bg-[#0EA5E9] text-white text-xs font-semibold">Reload Channels</button>
                 </div>
               ) : (
-                homeData?.sections.map((section) => (
+                <>
+                {homeError && <p role="status" className="text-xs text-amber-300">{homeError}</p>}
+                {homeData?.sections.map((section) => (
                   <section key={section.id} className="space-y-4">
                     <div className="flex items-center justify-between gap-4 border-b border-white/[0.06] pb-2.5">
                       <h2 className="text-lg font-bold text-white">{section.title}</h2>
@@ -1346,7 +1393,8 @@ export default function App() {
                       ))}
                     </div>
                   </section>
-                ))
+                ))}
+                </>
               )}
             </div>
           ) : (
