@@ -29,7 +29,7 @@ function resolveBaseUrl(override?: string): string {
   try {
     const parsed = new URL(candidate);
     if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
-      const pathname = parsed.pathname.replace(/\\/+$/, '');
+      const pathname = parsed.pathname.replace(/\/+$/, '');
       const appPath = pathname === '/tv' || pathname.endsWith('/tv')
         ? pathname
         : `${pathname}/tv`;
