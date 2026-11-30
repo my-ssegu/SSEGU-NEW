@@ -22,20 +22,23 @@ function escapeXml(value: string): string {
 }
 
 function resolveBaseUrl(override?: string): string {
-  const candidate =
-    override ||
-    process.env.SITE_URL ||
-    process.env.APP_URL ||
-    'https://ssegutv.app';
+  // This app is deployed under the /tv/ subdirectory on the main domain.
+  // Do not derive the public hostname from SITE_URL/APP_URL: those variables
+  // have previously contained temporary preview hosts.
+  const candidate = override || 'https://ssegu.com/tv';
   try {
     const parsed = new URL(candidate);
     if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
-      return parsed.origin;
+      const pathname = parsed.pathname.replace(/\\/+$/, '');
+      const appPath = pathname === '/tv' || pathname.endsWith('/tv')
+        ? pathname
+        : `${pathname}/tv`;
+      return `${parsed.origin}${appPath}`;
     }
   } catch {
-    // Fall back to default origin if APP_URL is a placeholder like MY_APP_URL
+    // Fall back to the canonical production URL for invalid overrides.
   }
-  return 'https://ssegutv.app';
+  return 'https://ssegu.com/tv';
 }
 
 interface SitemapUrlEntry {
