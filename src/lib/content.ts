@@ -17,6 +17,10 @@ export function stripLegacyArticleLead(body: string) {
 
 export function normalizeArticleBody(body: string) {
   return body
+    .replace(
+      /<ins\b(?=[^>]*(?:\bdata-ad-client\b|\bdata-ad-slot\b|\badsbygoogle\b))[^>]*>[\s\S]*?<\/ins\s*>/gi,
+      '',
+    )
     .replace(/<h([1-6])[^>]*>/gi, '<h$1>')
     .replace(/<p[^>]*>\s*(?:&nbsp;|&#160;|<br\s*\/?>)?\s*<\/p>/gi, '')
     .replace(/(<h[1-6]>)(?:\s*<br\s*\/?>)+/gi, '$1')

@@ -314,17 +314,7 @@ const initialJobs = activeJobs
           return markup;
         })
         .join('');
-      if (document.querySelector('script[data-ssegu-adsense]')) {
-        results.querySelectorAll('.adsbygoogle:not([data-ad-requested])').forEach((ad) => {
-          ad.setAttribute('data-ad-requested', '1');
-          try {
-            (window.adsbygoogle = window.adsbygoogle || []).push({});
-          } catch (error) {
-            ad.removeAttribute('data-ad-requested');
-            console.warn('AdSense could not load this job-listing ad slot.', error);
-          }
-        });
-      }
+      window.sseguRequestAdSlots?.(results);
       emptyState.hidden = matches.length !== 0;
       emptyState.innerHTML = jobs.length
         ? 'No opportunities match those filters. Try removing a filter or broadening your search. <a href="/work/jobs/">Clear filters</a>'

@@ -188,6 +188,6 @@ const structuredData = [
       .filter((_, index) => (index + 1) % 3 === 0)
       .forEach((paragraph) => paragraph.after(inlineAdTemplate.content.cloneNode(true)));
 
-    window.sseguRequestAdSlots?.();
+    window.sseguRequestAdSlots?.(articleBody);
   }
 </script>

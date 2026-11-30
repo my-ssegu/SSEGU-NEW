@@ -23,9 +23,7 @@ const {
         style="display:block"
         data-ad-client={adsenseClient}
         data-ad-slot={adsenseSlot}
-        data-ad-format={
-          format === 'rectangle' ? 'rectangle' : format === 'horizontal' ? 'horizontal' : 'auto'
-        }
+        data-ad-format="auto"
         data-full-width-responsive="true"
       ></ins>
     ) : (
@@ -34,4 +32,14 @@ const {
       </div>
     )}
   </div>
+  {adsenseClient && adsenseSlot && (
+    <script is:inline>
+      (() => {
+        const ad = document.currentScript?.previousElementSibling?.querySelector('.adsbygoogle');
+        if (!ad || !['ssegu.com', 'www.ssegu.com'].includes(window.location.hostname)) return;
+        ad.setAttribute('data-ad-requested', '1');
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      })();
+    </script>
+  )}
 </aside>
