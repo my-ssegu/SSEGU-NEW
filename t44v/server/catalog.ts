@@ -1,4 +1,5 @@
-const SOURCE_ORIGIN = process.env.BROADCAST_SOURCE_ORIGIN || 'https://tvivu.com';
+const runtimeProcess = (globalThis as typeof globalThis & { process?: { env?: Record<string, string | undefined> } }).process;
+const SOURCE_ORIGIN = runtimeProcess?.env?.BROADCAST_SOURCE_ORIGIN || 'https://tvivu.com';
 
 const BROWSER_HEADERS: Record<string, string> = {
   'User-Agent':

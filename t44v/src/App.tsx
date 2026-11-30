@@ -37,6 +37,9 @@ import type {
   SearchResponse,
 } from './types';
 
+const APP_BASE = '/tv';
+const API_BASE = import.meta.env.DEV ? '/api' : '/api/tv';
+
 const FAVORITES_STORAGE_KEY = 'ssegu_tv_favorites_v1';
 const RECENT_STORAGE_KEY = 'ssegu_tv_recent_v1';
 
@@ -154,8 +157,8 @@ export default function App() {
     setHomeError(null);
     try {
       const [homeRes, dirRes] = await Promise.all([
-        fetch('/api/home'),
-        fetch('/api/directories'),
+        fetch(`${API_BASE}/home`),
+        fetch(`${API_BASE}/directories`),
       ]);
       if (!homeRes.ok) throw new Error('Unable to fetch Ssegu TV catalog');
       const homeJson = (await homeRes.json()) as HomeResponse;
@@ -221,7 +224,7 @@ export default function App() {
     const timer = setTimeout(async () => {
       setSearchLoading(true);
       try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(trimmed)}`);
+        const res = await fetch(`${API_BASE}/search?q=${encodeURIComponent(trimmed)}`);
         if (res.ok) {
           const data = (await res.json()) as SearchResponse;
           setSearchResults(data);
@@ -257,7 +260,7 @@ export default function App() {
     });
     if (activeSlug) qs.set('slug', activeSlug);
 
-    fetch(`/api/browse?${qs.toString()}`)
+    fetch(`${API_BASE}/browse?${qs.toString()}`)
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error('Failed'))))
       .then((data: BrowseResponse) => {
         if (!cancelled) {
@@ -294,7 +297,7 @@ export default function App() {
       return next.slice(0, 36);
     });
 
-    fetch(`/api/channels/${encodeURIComponent(channel.slug)}`)
+    fetch(`${API_BASE}/channels/${encodeURIComponent(channel.slug)}`)
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error('Not found'))))
       .then((data: ChannelDetailResponse) => {
         setPlayerDetail(data);
@@ -306,8 +309,8 @@ export default function App() {
         setPlayerLoading(false);
       });
 
-    if (window.location.pathname !== `/watch/${channel.slug}`) {
-      window.history.replaceState(null, '', `/watch/${encodeURIComponent(channel.slug)}`);
+    if (window.location.pathname !== `${APP_BASE}/watch/${channel.slug}`) {
+      window.history.replaceState(null, '', `${APP_BASE}/watch/${encodeURIComponent(channel.slug)}`);
     }
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -315,7 +318,7 @@ export default function App() {
 
   // Hydrate route from URL path on initial mount (supports all sitemap.xml URLs)
   useEffect(() => {
-    const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+    const pathname = window.location.pathname.replace(/^\/tv(?=\/|$)/, '').replace(/\/+$/, '') || '/';
     const watchMatch = pathname.match(/^\/watch\/([a-z0-9-]+)$/i);
     if (watchMatch) {
       const slug = watchMatch[1].toLowerCase();
@@ -473,7 +476,7 @@ export default function App() {
                     ].includes(nextNav)
                   ? `/${nextNav}`
                   : '/';
-      window.history.replaceState(null, '', nextPath);
+      window.history.replaceState(null, '', `${APP_BASE}${nextPath === '/' ? '/' : nextPath}`);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     },
     [autoPip, playerViewActive, selectedSlug]
@@ -481,7 +484,7 @@ export default function App() {
 
   const handleSurpriseMe = async () => {
     try {
-      const res = await fetch('/api/surprise');
+      const res = await fetch(`${API_BASE}/surprise`);
       if (res.ok) {
         const data = (await res.json()) as { channel: ChannelItem };
         if (data.channel) {

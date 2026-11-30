@@ -3,6 +3,8 @@ import { Expand, Loader2, Plus, Radio, RefreshCw, Volume2, VolumeX, X } from 'lu
 import { useEffect, useRef, useState } from 'react';
 import type { ChannelDetailResponse, ChannelItem, StreamSource } from '../types';
 
+const API_BASE = import.meta.env.DEV ? '/api' : '/api/tv';
+
 interface MultiviewGridProps {
   slots: (ChannelItem | null)[];
   availableChannels: ChannelItem[];
@@ -47,7 +49,7 @@ function MultiviewTile({
     setStreamIdx(0);
     setUseRelay(false);
 
-    fetch(`/api/channels/${encodeURIComponent(channel.slug)}`)
+    fetch(`${API_BASE}/channels/${encodeURIComponent(channel.slug)}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error('Failed'))))
       .then((data: ChannelDetailResponse) => {
         if (!cancelled) {
@@ -82,7 +84,7 @@ function MultiviewTile({
     }
 
     const url = useRelay
-      ? `/api/stream-proxy?url=${encodeURIComponent(current.url)}`
+      ? `${API_BASE}/stream-proxy?slug=${encodeURIComponent(channel.slug)}&url=${encodeURIComponent(current.url)}`
       : current.url;
 
     const advance = () => {

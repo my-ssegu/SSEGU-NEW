@@ -30,6 +30,8 @@ import {
   useState,
 } from 'react';
 import type { ChannelDetailResponse, ChannelItem } from '../types';
+
+const API_BASE = import.meta.env.DEV ? '/api' : '/api/tv';
 import { countryCodeToFlag, countryCodeToName } from '../utils/channelVisuals';
 import { ChannelMark } from './ChannelMark';
 
@@ -236,7 +238,7 @@ export const LivePlayer = forwardRef<LivePlayerHandle, LivePlayerProps>(function
     );
 
     const playbackUrl = useRelay
-      ? `/api/stream-proxy?url=${encodeURIComponent(activeStream.url)}`
+      ? `${API_BASE}/stream-proxy?slug=${encodeURIComponent(channel?.slug || '')}&url=${encodeURIComponent(activeStream.url)}`
       : activeStream.url;
 
     const tryPlay = () => {

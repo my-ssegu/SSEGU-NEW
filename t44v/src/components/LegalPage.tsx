@@ -2,6 +2,8 @@ import { ArrowLeft, CheckCircle2, Mail, Send, ShieldAlert } from 'lucide-react';
 import { useState } from 'react';
 import type { ActiveNav } from '../types';
 
+const API_BASE = import.meta.env.DEV ? '/api' : '/api/tv';
+
 export type LegalSection = 'takedown' | 'contact' | 'privacy' | 'disclosure' | 'terms';
 
 interface LegalPageProps {
@@ -23,7 +25,7 @@ export function LegalPage({ section, onNavigate }: LegalPageProps) {
     setSubmitting(true);
     setSubmitError(null);
     try {
-      const res = await fetch('/api/inquiries', {
+      const res = await fetch(`${API_BASE}/inquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
