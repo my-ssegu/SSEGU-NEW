@@ -9,7 +9,7 @@ import {
 
 interface PagesFunctionContext {
   request: Request;
-  params: { path?: string };
+  params: { path?: string[] };
 }
 
 const JSON_HEADERS = {
@@ -162,7 +162,7 @@ async function streamProxy(request: Request) {
 
 export async function onRequest(context: PagesFunctionContext) {
   const { request } = context;
-  const parts = (context.params.path || '').split('/').filter(Boolean);
+  const parts = context.params.path || [];
   const route = parts[0] || '';
   const url = new URL(request.url);
 
