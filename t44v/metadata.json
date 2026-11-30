@@ -1,0 +1,6 @@
+{
+  "name": "Ssegu TV",
+  "description": "Watch thousands of live television channels worldwide — news, sports, movies, music, and regional broadcasts in one sleek streaming hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
