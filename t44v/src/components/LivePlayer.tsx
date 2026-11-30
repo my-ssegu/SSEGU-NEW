@@ -241,15 +241,20 @@ export const LivePlayer = forwardRef<LivePlayerHandle, LivePlayerProps>(function
       ? `${API_BASE}/stream-proxy?slug=${encodeURIComponent(channel?.slug || '')}&url=${encodeURIComponent(activeStream.url)}`
       : activeStream.url;
 
+    let settled = false;
+    let manifestTimer: ReturnType<typeof setTimeout> | undefined;
+    const failAttempt = () => {
+      if (settled) return;
+      settled = true;
+      if (manifestTimer) clearTimeout(manifestTimer);
+      advanceFallback();
+    };
     const tryPlay = () => {
       video.play().catch(() => {
-        if (!video.muted) {
-          video.muted = true;
-          setMuted(true);
-          video.play().catch(() => {
-            setStatus('paused');
-          });
-        }
+        // Autoplay policy is not evidence of a dead feed. Keep the valid
+        // stream selected and let the viewer start it with the Play control.
+        setStatus('paused');
+        setStatusMessage('Broadcast connected. Press Play to start viewing.');
       });
     };
 
@@ -258,16 +263,23 @@ export const LivePlayer = forwardRef<LivePlayerHandle, LivePlayerProps>(function
         enableWorker: true,
         lowLatencyMode: true,
         backBufferLength: 30,
-        manifestLoadingTimeOut: 9000,
-        levelLoadingTimeOut: 9000,
-        fragLoadingTimeOut: 10000,
+        manifestLoadingTimeOut: 15000,
+        levelLoadingTimeOut: 15000,
+        fragLoadingTimeOut: 15000,
+        manifestLoadingMaxRetry: 2,
+        levelLoadingMaxRetry: 2,
+        fragLoadingMaxRetry: 2,
       });
       hlsRef.current = hls;
+      manifestTimer = setTimeout(failAttempt, 18000);
 
       hls.loadSource(playbackUrl);
       hls.attachMedia(video);
 
       hls.on(Hls.Events.MANIFEST_PARSED, (_event, data) => {
+        if (settled) return;
+        settled = true;
+        if (manifestTimer) clearTimeout(manifestTimer);
         const parsedLevels = data.levels.map((lvl, idx) => ({
           index: idx,
           label: lvl.height ? `${lvl.height}p` : `Track ${idx + 1}`,
@@ -280,24 +292,34 @@ export const LivePlayer = forwardRef<LivePlayerHandle, LivePlayerProps>(function
       hls.on(Hls.Events.ERROR, (_event, data) => {
         if (data.fatal) {
           hls.destroy();
-          hlsRef.current = null;
-          advanceFallback();
+          if (hlsRef.current === hls) hlsRef.current = null;
+          failAttempt();
         }
       });
 
       return () => {
+        if (manifestTimer) clearTimeout(manifestTimer);
         hls.destroy();
-        hlsRef.current = null;
+        if (hlsRef.current === hls) hlsRef.current = null;
       };
     } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
       video.src = playbackUrl;
-      const onMeta = () => tryPlay();
-      const onErr = () => advanceFallback();
+      manifestTimer = setTimeout(failAttempt, 18000);
+      const onMeta = () => {
+        if (settled) return;
+        settled = true;
+        if (manifestTimer) clearTimeout(manifestTimer);
+        tryPlay();
+      };
+      const onErr = () => failAttempt();
       video.addEventListener('loadedmetadata', onMeta);
       video.addEventListener('error', onErr);
       return () => {
+        if (manifestTimer) clearTimeout(manifestTimer);
         video.removeEventListener('loadedmetadata', onMeta);
         video.removeEventListener('error', onErr);
+        video.removeAttribute('src');
+        video.load();
       };
     } else {
       setStatus('error');
