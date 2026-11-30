@@ -202,34 +202,11 @@ const structuredData = [
   const inlineAdTemplate = document.querySelector('#article-inline-ad-template');
   if (articleBody && inlineAdTemplate) {
     const paragraphs = [...articleBody.querySelectorAll('p')];
-    const adCount = Math.min(2, Math.floor(paragraphs.length / 8));
-    const insertionIndexes = new Set(
-      Array.from({ length: adCount }, (_, index) =>
-        Math.min(
-          paragraphs.length - 1,
-          Math.floor(((index + 1) * paragraphs.length) / (adCount + 1)),
-        ),
-      ),
-    );
+    paragraphs
+      .filter((_, index) => (index + 1) % 3 === 0)
+      .forEach((paragraph) => paragraph.after(inlineAdTemplate.content.cloneNode(true)));
 
-    insertionIndexes.forEach((paragraphIndex) => {
-      const ad = inlineAdTemplate.content.cloneNode(true);
-      paragraphs[paragraphIndex]?.after(ad);
-    });
-
-    if (document.querySelector('script[data-ssegu-adsense]')) {
-      document
-        .querySelectorAll('.article-body .adsbygoogle:not([data-ad-requested])')
-        .forEach((ad) => {
-          ad.setAttribute('data-ad-requested', '1');
-          try {
-            (window.adsbygoogle = window.adsbygoogle || []).push({});
-          } catch (error) {
-            ad.removeAttribute('data-ad-requested');
-            console.warn('AdSense could not load this inline ad slot.', error);
-          }
-        });
-    }
+    window.sseguRequestAdSlots?.();
   }
   document.querySelectorAll('img[data-fallback-src]').forEach((image) => {
     image.addEventListener(
