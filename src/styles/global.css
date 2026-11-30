@@ -389,6 +389,7 @@ input:focus-visible {
   align-items: center;
   justify-content: center;
   width: 100%;
+  min-height: 100px;
   overflow: hidden;
 }
 .ad-slot .adsbygoogle {
@@ -567,7 +568,7 @@ input:focus-visible {
   margin: 0;
 }
 .supporting-column > .ad-sidebar .ad-slot {
-  min-height: 0 !important;
+  min-height: 250px !important;
 }
 .supporting-stories > .story-card {
   height: 100%;
@@ -1549,7 +1550,7 @@ input:focus-visible {
   padding-inline: 0.75rem;
 }
 .article-top-stories > .ad-sidebar .ad-slot {
-  min-height: 120px !important;
+  min-height: 250px !important;
 }
 .article-body > div {
   display: contents;
@@ -1561,7 +1562,7 @@ input:focus-visible {
   text-align: center;
 }
 .article-body .ad-article .ad-slot {
-  min-height: 60px;
+  min-height: 100px;
 }
 .article-body p {
   margin: 0 0 1.25rem;

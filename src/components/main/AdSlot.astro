@@ -10,7 +10,7 @@ interface Props {
 const {
   placement = 'section',
   format = 'auto',
-  minHeight = placement === 'sidebar' ? 250 : 90,
+  minHeight = format === 'rectangle' ? 250 : 100,
 } = Astro.props;
 ---
 

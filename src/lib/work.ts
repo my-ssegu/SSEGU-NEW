@@ -155,7 +155,7 @@ function getWorkTags(entry: CollectionEntry<'work-articles'>) {
 export function fromWorkEntry(entry: CollectionEntry<'work-articles'>): WorkArticle {
   return {
     slug: entry.data.slug,
-    title: entry.data.title,
+    title: entry.data.title.replace(/\s*\|\s*ssegu\s*$/i, '').trim(),
     description: entry.data.metaDescription ?? entry.data.excerpt,
     category: workCategoryLabel(referenceId(entry.data.categories[0]) || 'career-advice'),
     tags: getWorkTags(entry),
