@@ -1,3 +1,17 @@
+/tv/watch/* /tv/index.html 200
+/tv/country/* /tv/index.html 200
+/tv/category/* /tv/index.html 200
+/tv/language/* /tv/index.html 200
+/tv/trending* /tv/index.html 200
+/tv/countries* /tv/index.html 200
+/tv/categories* /tv/index.html 200
+/tv/languages* /tv/index.html 200
+/tv/multiview* /tv/index.html 200
+/tv/takedown* /tv/index.html 200
+/tv/contact* /tv/index.html 200
+/tv/privacy* /tv/index.html 200
+/tv/disclosure* /tv/index.html 200
+/tv/terms* /tv/index.html 200
 # Generated from the reviewed Phase 8 redirect map.
 # Cloudflare Pages preserves query strings for these exact-path rules.
 /2023/10/earn-1732-per-video-watching-tiktok.html /earn-1732-per-video-watching-tiktok/ 301
