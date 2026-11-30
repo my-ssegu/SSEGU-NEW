@@ -1,0 +1,105 @@
+---
+---
+
+<section class="tv-module" aria-labelledby="tv-module-title">
+  <div class="tv-module-copy">
+    <p class="tv-module-kicker">● SSEGU Live</p>
+    <h2 id="tv-module-title">Your world. Live on screen.</h2>
+    <p>Explore live television from Uganda and around the world — news, sports, movies, music and more.</p>
+    <a class="tv-module-cta" href="/tv/">Explore Ssegu TV <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="tv-module-cards" aria-hidden="true">
+    <div class="tv-tile tile-uganda"><span>LIVE</span><strong>Uganda</strong><small>Local channels</small></div>
+    <div class="tv-tile tile-world"><span>LIVE</span><strong>World News</strong><small>Global broadcasts</small></div>
+    <div class="tv-tile tile-sports"><span>LIVE</span><strong>Sports</strong><small>Live events</small></div>
+  </div>
+</section>
+
+<style>
+  .tv-module {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: clamp(24px, 4vw, 42px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
+    align-items: center;
+    gap: 28px;
+    overflow: hidden;
+    color: #f8fafc;
+    background: radial-gradient(circle at 85% 20%, #164e63 0, transparent 36%), linear-gradient(125deg, #101827, #172d4b);
+  }
+  .tv-module-kicker {
+    margin: 0 0 8px;
+    color: #67e8f9;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .tv-module h2 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(1.65rem, 3vw, 2.5rem);
+    line-height: 1.1;
+  }
+  .tv-module-copy > p:not(.tv-module-kicker) {
+    max-width: 540px;
+    margin: 12px 0 20px;
+    color: #cbd5e1;
+    line-height: 1.65;
+  }
+  .tv-module-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 16px;
+    border-radius: 8px;
+    background: #0891b2;
+    color: white;
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .tv-module-cta:hover { background: #0e7490; }
+  .tv-module-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    transform: rotate(-3deg);
+  }
+  .tv-tile {
+    min-height: 150px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgb(255 255 255 / 16%);
+    border-radius: 12px;
+    box-shadow: 0 14px 32px rgb(0 0 0 / 20%);
+  }
+  .tv-tile span {
+    align-self: flex-start;
+    padding: 3px 6px;
+    border-radius: 4px;
+    background: #e11d48;
+    color: white;
+    font-size: .58rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+  }
+  .tv-tile strong { font-size: .95rem; }
+  .tv-tile small { color: #dbeafe; font-size: .68rem; }
+  .tile-uganda { background: linear-gradient(145deg, #166534, #0f172a); }
+  .tile-world { background: linear-gradient(145deg, #1d4ed8, #111827); }
+  .tile-sports { background: linear-gradient(145deg, #9a3412, #1f2937); }
+  @media (max-width: 720px) {
+    .tv-module { grid-template-columns: 1fr; }
+    .tv-module-cards { max-width: 440px; width: 100%; margin: 0 auto; transform: none; }
+    .tv-tile { min-height: 118px; }
+  }
+  @media (max-width: 420px) {
+    .tv-module-cards { gap: 6px; }
+    .tv-tile { min-height: 104px; padding: 8px; }
+    .tv-tile strong { font-size: .8rem; }
+    .tv-tile small { font-size: .6rem; }
+  }
+</style>
