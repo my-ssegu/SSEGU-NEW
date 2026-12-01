@@ -46,7 +46,7 @@ export const GET: APIRoute = async () => {
     ...publishedPathways.map(({ data }) => `/work/career-pathways/${data.slug}/`),
     '/work/cv-resources/',
     '/work/employers/',
-    ...publishedJobs.filter(isPublishableWorkJob).map((job) => `/work/jobs/${job.slug}/`),
+    ...publishedJobs.filter((job) => isPublishableWorkJob(job)).map((job) => `/work/jobs/${job.slug}/`),
     ...workArticles.map((article) => `/work/career-advice/${article.slug}/`),
     ...publishedCourses
       .filter(isPublishableWorkCourse)
