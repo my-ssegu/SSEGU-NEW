@@ -20,14 +20,14 @@ const {
     {adsenseClient && adsenseSlot ? (
       <ins
         class="adsbygoogle"
-        style="display:block"
+        style={`display:block; min-height:${minHeight}px`}
         data-ad-client={adsenseClient}
         data-ad-slot={adsenseSlot}
         data-ad-format="auto"
         data-full-width-responsive="true"
       ></ins>
     ) : (
-      <div class="ad-slot-placeholder" aria-hidden="true">
+      <div class="ad-slot-placeholder" style={`min-height:${minHeight}px`} aria-hidden="true">
         Ad space
       </div>
     )}
