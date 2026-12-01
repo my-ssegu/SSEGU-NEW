@@ -2604,6 +2604,15 @@
   border-radius: 12px;
   background: #fff;
   box-shadow: 0 8px 28px rgb(8 47 120 / 18%);
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 180ms ease, visibility 180ms ease;
+}
+
+.work-social-dock.is-hidden-on-scroll {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .work-social-dock-title {
@@ -2645,6 +2654,12 @@
 
 .work-social-telegram {
   background: #168acb;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-social-dock {
+    transition: none;
+  }
 }
 
 @media (max-width: 640px) {

@@ -231,6 +231,35 @@ const nav = [
         .forEach((link) => link.addEventListener('click', closeWorkMenu));
     </script>
     <script is:inline>
+      const workSocialDock = document.querySelector('.work-social-dock');
+      let previousScrollY = window.scrollY;
+      let scrollDirection = 0;
+
+      window.addEventListener(
+        'scroll',
+        () => {
+          const currentScrollY = window.scrollY;
+          const movement = currentScrollY - previousScrollY;
+
+          if (currentScrollY <= 80) {
+            workSocialDock?.classList.remove('is-hidden-on-scroll');
+            workSocialDock?.setAttribute('aria-hidden', 'false');
+            scrollDirection = 0;
+          } else if (Math.abs(movement) >= 8) {
+            const nextDirection = Math.sign(movement);
+            if (nextDirection !== scrollDirection) {
+              workSocialDock?.classList.toggle('is-hidden-on-scroll', nextDirection > 0);
+              workSocialDock?.setAttribute('aria-hidden', String(nextDirection > 0));
+              scrollDirection = nextDirection;
+            }
+          }
+
+          previousScrollY = currentScrollY;
+        },
+        { passive: true },
+      );
+    </script>
+    <script is:inline>
       const cookieConsentKey = 'ssegu-cookie-notice';
       const cookieConsentDuration = 7 * 24 * 60 * 60 * 1000;
       const cookieConsent = document.querySelector('[data-cookie-consent]');
