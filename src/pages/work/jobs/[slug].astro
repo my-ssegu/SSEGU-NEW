@@ -26,6 +26,9 @@ const allJobs = await getPublishedWorkJobs({ status: 'all' });
 const relatedJobs = allJobs
   .filter((item) => item.slug !== job.slug && item.status === 'active')
   .slice(0, 2);
+const shareUrl = absoluteUrl(`/work/jobs/${job.slug}/`);
+const shareText = encodeURIComponent(`${job.title} at ${job.employer}`);
+const encodedShareUrl = encodeURIComponent(shareUrl);
 const eligible = isEligibleWorkJob(job);
 const displayStatus = getWorkJobStatus(job);
 const qualifications = job.qualifications ?? [];
@@ -169,6 +172,53 @@ const structuredData = [
               Back to jobs
             </a>
           </div>
+          <section class="work-job-share" aria-labelledby="work-job-share-title">
+            <div>
+              <h2 id="work-job-share-title">Share this opportunity</h2>
+              <p>Know someone who may be a good fit? Send them this listing.</p>
+            </div>
+            <div class="work-job-share-links">
+              <button
+                class="work-job-share-native"
+                type="button"
+                data-job-share
+                data-share-title={`${job.title} | SSEGU Work`}
+                data-share-url={shareUrl}
+                hidden
+              >
+                Share…
+              </button>
+              <a
+                href={`https://wa.me/?text=${shareText}%20${encodedShareUrl}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >WhatsApp</a>
+              <a
+                href={`https://t.me/share/url?url=${encodedShareUrl}&text=${shareText}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >Telegram</a>
+              <a
+                href={`https://www.facebook.com/sharer/sharer.php?u=${encodedShareUrl}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >Facebook</a>
+              <a
+                href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedShareUrl}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn</a>
+              <a
+                href={`https://x.com/intent/post?url=${encodedShareUrl}&text=${shareText}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >X</a>
+              <button class="work-job-share-copy" type="button" data-copy-job-link={shareUrl}>
+                Copy link
+              </button>
+            </div>
+            <p class="work-job-share-feedback" data-job-share-feedback aria-live="polite"></p>
+          </section>
         </article>
         <section class="work-next-step" aria-labelledby="job-next-step-title">
           <div>
@@ -241,3 +291,34 @@ const structuredData = [
     </div>
   </div>
 </WorkLayout>
+
+<script is:inline>
+  const nativeShareButton = document.querySelector('[data-job-share]');
+  const shareFeedback = document.querySelector('[data-job-share-feedback]');
+  if (nativeShareButton && navigator.share) {
+    nativeShareButton.hidden = false;
+    nativeShareButton.addEventListener('click', async () => {
+      try {
+        await navigator.share({
+          title: nativeShareButton.dataset.shareTitle,
+          url: nativeShareButton.dataset.shareUrl,
+        });
+      } catch (error) {
+        if (error?.name !== 'AbortError') {
+          console.warn('Could not open the system share menu.', error);
+        }
+      }
+    });
+  }
+
+  document.querySelector('[data-copy-job-link]')?.addEventListener('click', async (event) => {
+    const button = event.currentTarget;
+    const url = button.dataset.copyJobLink;
+    try {
+      await navigator.clipboard.writeText(url);
+      shareFeedback.textContent = 'Link copied.';
+    } catch {
+      window.prompt('Copy this job link', url);
+    }
+  });
+</script>
