@@ -202,9 +202,14 @@ const structuredData = [
   const inlineAdTemplate = document.querySelector('#article-inline-ad-template');
   if (articleBody && inlineAdTemplate) {
     const paragraphs = [...articleBody.querySelectorAll('p')];
-    paragraphs
-      .filter((_, index) => (index + 1) % 3 === 0)
-      .forEach((paragraph) => paragraph.after(inlineAdTemplate.content.cloneNode(true)));
+    // Keep article-body advertising to three placements, with a fourth only
+    // for especially long articles. Spread them across the paragraph flow.
+    const adCount = paragraphs.length >= 16 ? 4 : 3;
+
+    for (let slot = 0; slot < adCount; slot += 1) {
+      const paragraphIndex = Math.ceil(((slot + 1) * paragraphs.length) / (adCount + 1)) - 1;
+      paragraphs[paragraphIndex]?.after(inlineAdTemplate.content.cloneNode(true));
+    }
 
     window.sseguRequestAdSlots?.(articleBody);
   }
