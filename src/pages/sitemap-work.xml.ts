@@ -3,10 +3,11 @@ import { getCollection } from 'astro:content';
 import {
   cvResources,
   getCourseDirectory,
-  isEligibleWorkJob,
   getPublishedWorkArticles,
   getPublishedWorkCourses,
   getPublishedWorkJobs,
+  isPublishableWorkJob,
+  isPublishableWorkCourse,
   workPageCount,
 } from '../lib/work';
 import { sitemapXml } from '../lib/sitemap';
@@ -45,11 +46,11 @@ export const GET: APIRoute = async () => {
     ...publishedPathways.map(({ data }) => `/work/career-pathways/${data.slug}/`),
     '/work/cv-resources/',
     '/work/employers/',
-    ...publishedJobs
-      .filter((job) => isEligibleWorkJob(job))
-      .map((job) => `/work/jobs/${job.slug}/`),
+    ...publishedJobs.filter(isPublishableWorkJob).map((job) => `/work/jobs/${job.slug}/`),
     ...workArticles.map((article) => `/work/career-advice/${article.slug}/`),
-    ...publishedCourses.map((course) => `/work/courses/${course.slug}/`),
+    ...publishedCourses
+      .filter(isPublishableWorkCourse)
+      .map((course) => `/work/courses/${course.slug}/`),
     ...cvResources.map((resource) => `/work/cv-resources/${resource.slug}/`),
   ];
   return new Response(sitemapXml(paths), {

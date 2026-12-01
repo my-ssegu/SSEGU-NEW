@@ -5,5 +5,4 @@ Disallow: /search
 Disallow: /api/
 
 Sitemap: https://ssegu.com/sitemap-index.xml
-Sitemap: https://ssegu.com/sitemap.xml
 Sitemap: https://ssegu.com/tv/sitemap.xml

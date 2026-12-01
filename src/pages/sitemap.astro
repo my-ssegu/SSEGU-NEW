@@ -52,6 +52,11 @@ const pages = [
     <h2>Courses</h2>
     <ul>{courses.map((course) => <li><a href={`/work/courses/${course.slug}/`}>{course.title}</a></li>)}</ul>
 
-    <p><a href="/sitemap.xml" download>Download the consolidated XML sitemap</a></p>
+    <h2>XML sitemaps</h2>
+    <ul>
+      <li><a href="/sitemap-news.xml">News sitemap</a></li>
+      <li><a href="/sitemap-work.xml">Work sitemap</a></li>
+      <li><a href="/sitemap-index.xml">Sitemap index</a></li>
+    </ul>
   </div>
 </MainLayout>
