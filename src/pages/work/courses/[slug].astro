@@ -1,6 +1,7 @@
 ---
 import WorkLayout from '../../../layouts/WorkLayout.astro';
 import WorkAside from '../../../components/work/WorkAside.astro';
+import AdSlot from '../../../components/main/AdSlot.astro';
 import { breadcrumbJsonLd } from '../../../lib/seo';
 import {
   courseStatusLabel,
@@ -60,6 +61,7 @@ const structuredData = [
     </nav>
     <div class="work-detail-layout">
       <div class="work-detail-main">
+        <AdSlot placement="section" format="horizontal" minHeight={100} />
         <article class="work-detail-card">
           <div class="work-detail-heading">
             <div>
@@ -81,8 +83,6 @@ const structuredData = [
           </div>
           <div class="work-detail-body">
             <p class="work-eyebrow">{course.category ?? course.subject ?? 'Skills course'}</p>
-            {(course.approvalStatus !== 'approved' || course.publicationStatus !== 'published') && <p class="work-course-attribution"><strong>Research draft — not approved for publication.</strong> Important details, Uganda access, payment terms or job-market fit may still be unverified. Check the linked provider for current information.</p>}
-            {course.approvalStatus === 'approved' && course.publicationStatus === 'published' && course.researchStatus !== 'verified' && <p class="work-course-attribution">Editorially approved for publication. Some provider details, Uganda access, payment terms or job-market evidence may still need checking; confirm current terms with the provider.</p>}
             <h2>About this course</h2>
             <p>{course.description}</p>
             <p>
@@ -143,6 +143,7 @@ const structuredData = [
             </a>
           </div>
         </article>
+        <AdSlot placement="section" format="horizontal" minHeight={100} />
         <section class="work-next-step" aria-labelledby="course-next-step-title">
           <div>
             <p class="work-eyebrow">Put learning into practice</p>
