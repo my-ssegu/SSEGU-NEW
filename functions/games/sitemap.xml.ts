@@ -23,8 +23,6 @@ export async function onRequest({ request }: PagesFunctionContext): Promise<Resp
 
   try {
     const origin = new URL(request.url).origin;
-    // Read the deployed Games catalogue itself. This keeps the sitemap in sync
-    // with every game added, renamed, or removed from the GAMES array.
     const pageResponse = await fetch(new URL('/games/', origin), {
       headers: { Accept: 'text/html' },
       cf: { cacheTtl: 0, cacheEverything: false },
@@ -38,7 +36,7 @@ export async function onRequest({ request }: PagesFunctionContext): Promise<Resp
     }
 
     const html = await pageResponse.text();
-    const catalogueMatch = html.match(/var\\s+GAMES\\s*=\\s*\\[([\\s\\S]*?)\\];/);
+    const catalogueMatch = html.match(/var\s+GAMES\s*=\s*\[([\s\S]*?)\];/);
     if (!catalogueMatch) {
       return new Response('Games catalogue could not be parsed.', {
         status: 503,
@@ -47,7 +45,7 @@ export async function onRequest({ request }: PagesFunctionContext): Promise<Resp
     }
 
     const games: Array<{ id: string; name: string }> = [];
-    const gamePattern = /\\{\\s*id\\s*:\\s*"([^"]+)"\\s*,\\s*name\\s*:\\s*"([^"]+)"/g;
+    const gamePattern = /\{\s*id\s*:\s*"([^"]+)"\s*,\s*name\s*:\s*"([^"]+)"/g;
     let match: RegExpExecArray | null;
     while ((match = gamePattern.exec(catalogueMatch[1])) !== null) {
       games.push({ id: match[1], name: match[2] });
@@ -66,10 +64,10 @@ export async function onRequest({ request }: PagesFunctionContext): Promise<Resp
       : null;
 
     const urls = [
-      `  <url><loc>${xmlEscape(origin + '/games/')}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}<changefreq>daily</changefreq><priority>1.0</priority></url>`,
+      \`  <url><loc>\${xmlEscape(origin + '/games/')}</loc>\${lastmod ? \`<lastmod>\${lastmod}</lastmod>\` : ''}<changefreq>daily</changefreq><priority>1.0</priority></url>\`,
       ...games.map((game) => {
         const loc = origin + '/games/?game=' + encodeURIComponent(game.id);
-        return `  <url><loc>${xmlEscape(loc)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}<changefreq>weekly</changefreq><priority>0.7</priority></url>`;
+        return \`  <url><loc>\${xmlEscape(loc)}</loc>\${lastmod ? \`<lastmod>\${lastmod}</lastmod>\` : ''}<changefreq>weekly</changefreq><priority>0.7</priority></url>\`;
       }),
     ];
 
@@ -78,7 +76,7 @@ export async function onRequest({ request }: PagesFunctionContext): Promise<Resp
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
       ...urls,
       '</urlset>',
-    ].join('\\n');
+    ].join('\n');
 
     return new Response(request.method === 'HEAD' ? null : xml, {
       status: 200,
