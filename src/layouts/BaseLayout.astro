@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import SeoHead from '../components/shared/SeoHead.astro';
 import CookieConsent from '../components/shared/CookieConsent.astro';
+import GoogleAnalytics from '../components/shared/GoogleAnalytics.astro';
 import type { JsonLd } from '../lib/seo';
 import { adsenseClient } from '../lib/adsense';
 
@@ -86,6 +87,7 @@ const {
       </script>
     )}
     <title>{title}</title>
+    <GoogleAnalytics />
   </head>
   <body>
     <a class="skip-link" href="#main-content">
@@ -131,20 +133,21 @@ const {
           return null;
         }
       };
-      const saveConsent = () => {
+      const saveConsent = (analytics) => {
         const value = encodeURIComponent(
-          JSON.stringify({ dismissed: true, expires: Date.now() + cookieConsentDuration }),
+          JSON.stringify({ dismissed: true, analytics, expires: Date.now() + cookieConsentDuration }),
         );
         document.cookie = `${cookieConsentKey}=${value}; max-age=${cookieConsentDuration / 1000}; path=/; samesite=lax`;
       };
       const consent = readConsent();
-      if (adsAllowedHost && !consent && cookieConsent) cookieConsent.hidden = false;
+      if (adsAllowedHost && (!consent || typeof consent.analytics !== 'boolean') && cookieConsent) cookieConsent.hidden = false;
       cookieConsent?.querySelector('[data-cookie-accept]')?.addEventListener('click', () => {
-        saveConsent();
+        saveConsent(true);
+        window.dispatchEvent(new Event('ssegu:analytics-consent'));
         cookieConsent.hidden = true;
       });
       cookieConsent?.querySelector('[data-cookie-decline]')?.addEventListener('click', () => {
-        saveConsent();
+        saveConsent(false);
         cookieConsent.hidden = true;
       });
     </script>

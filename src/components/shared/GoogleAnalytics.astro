@@ -1,0 +1,158 @@
+---
+const measurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID;
+---
+
+{measurementId && (
+  <script is:inline data-ssegu-ga={measurementId}>
+    (() => {
+      const script = document.currentScript;
+      const measurementId = script?.dataset.sseguGa;
+      if (!measurementId) return;
+
+      const consentCookieName = 'ssegu-cookie-notice';
+      const readAnalyticsConsent = () => {
+        const value = document.cookie
+          .split('; ')
+          .find((entry) => entry.startsWith(`${consentCookieName}=`))
+          ?.split('=')[1];
+        if (!value) return null;
+        try {
+          const consent = JSON.parse(decodeURIComponent(value));
+          return consent.expires > Date.now() ? consent.analytics === true : null;
+        } catch {
+          return null;
+        }
+      };
+
+      let loaded = false;
+      const dataLayer = (window.dataLayer = window.dataLayer || []);
+      window.gtag = window.gtag || function gtag() {
+        dataLayer.push(arguments);
+      };
+
+      const clean = (value, limit = 120) =>
+        String(value ?? '')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .slice(0, limit);
+
+      const track = (eventName, parameters = {}) => {
+        if (!loaded) return;
+        window.gtag('event', eventName, parameters);
+      };
+
+      const load = () => {
+        if (loaded) return;
+        loaded = true;
+        window.gtag('consent', 'update', { analytics_storage: 'granted' });
+        window.gtag('js', new Date());
+        window.gtag('config', measurementId, {
+          page_title: document.title,
+          page_location: window.location.href,
+        });
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+        document.head.appendChild(tag);
+      };
+
+      if (readAnalyticsConsent() === true) load();
+      window.addEventListener('ssegu:analytics-consent', load);
+
+      const sentScrollMilestones = new Set();
+      const sendScrollDepth = () => {
+        if (!loaded) return;
+        const documentHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (documentHeight <= 0) return;
+        const percent = Math.min(100, Math.round((window.scrollY / documentHeight) * 100));
+        [25, 50, 75, 90].forEach((milestone) => {
+          if (percent >= milestone && !sentScrollMilestones.has(milestone)) {
+            sentScrollMilestones.add(milestone);
+            track('scroll_depth', { percent_scrolled: milestone });
+          }
+        });
+      };
+      window.addEventListener('scroll', sendScrollDepth, { passive: true });
+
+      document.addEventListener('click', (event) => {
+        const element = event.target instanceof Element
+          ? event.target.closest('a, button, [role="button"]')
+          : null;
+        if (!element) return;
+        const link = element.closest('a');
+        const href = link?.href || element.dataset.analyticsUrl;
+        const label = clean(
+          element.dataset.analyticsLabel || element.getAttribute('aria-label') || element.textContent,
+        );
+        const base = {
+          link_text: label || undefined,
+          element_id: element.id || undefined,
+          page_path: window.location.pathname,
+        };
+
+        if (element.dataset.analyticsEvent) {
+          track(clean(element.dataset.analyticsEvent, 40), {
+            ...base,
+            analytics_label: clean(element.dataset.analyticsLabel),
+          });
+          return;
+        }
+        if (!href) {
+          track('element_click', { ...base, element_type: element.tagName.toLowerCase() });
+          return;
+        }
+        const url = new URL(href, window.location.href);
+        const isDownload = /\.(pdf|docx?|xlsx?|csv|zip|rar|png|jpe?g|gif|webp|avif)$/i.test(url.pathname);
+        const isExternal = url.origin !== window.location.origin;
+        const eventName = isDownload ? 'file_download' : isExternal ? 'outbound_click' : 'link_click';
+        track(eventName, {
+          ...base,
+          link_url: clean(url.href, 500),
+          link_domain: url.hostname,
+          link_text: label || undefined,
+          ...(isDownload ? { file_name: clean(url.pathname.split('/').pop()) } : {}),
+        });
+      });
+
+      document.addEventListener('submit', (event) => {
+        const form = event.target;
+        if (!(form instanceof HTMLFormElement)) return;
+        const searchInput = form.querySelector('input[type="search"], input[name="q"], input[name="search"]');
+        track(searchInput ? 'search' : 'form_submit', {
+          form_id: form.id || undefined,
+          form_name: form.getAttribute('name') || undefined,
+          form_action: clean(form.action, 500),
+          ...(searchInput ? { search_term: clean(searchInput.value) } : {}),
+        });
+      });
+
+      const initializeMediaTracking = () => {
+        document.querySelectorAll('video, audio').forEach((media) => {
+          const progress = new Set();
+          const mediaTitle = () => clean(media.getAttribute('title') || media.currentSrc);
+          media.addEventListener('play', () => track('media_start', { media_title: mediaTitle() }), { once: true });
+          media.addEventListener('timeupdate', () => {
+            if (!media.duration) return;
+            const percent = Math.floor((media.currentTime / media.duration) * 100);
+            [25, 50, 75].forEach((milestone) => {
+              if (percent >= milestone && !progress.has(milestone)) {
+                progress.add(milestone);
+                track('media_progress', { percent_played: milestone, media_title: mediaTitle() });
+              }
+            });
+          });
+          media.addEventListener('ended', () => track('media_complete', { media_title: mediaTitle() }));
+        });
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initializeMediaTracking, { once: true });
+      } else {
+        initializeMediaTracking();
+      }
+
+      [30, 60, 180].forEach((seconds) => {
+        window.setTimeout(() => track('engagement', { seconds_engaged: seconds }), seconds * 1000);
+      });
+    })();
+  </script>
+)}
