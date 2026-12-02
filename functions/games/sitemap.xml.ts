@@ -64,10 +64,10 @@ export async function onRequest({ request }: PagesFunctionContext): Promise<Resp
       : null;
 
     const urls = [
-      \`  <url><loc>\${xmlEscape(origin + '/games/')}</loc>\${lastmod ? \`<lastmod>\${lastmod}</lastmod>\` : ''}<changefreq>daily</changefreq><priority>1.0</priority></url>\`,
+      `  <url><loc>${xmlEscape(origin + '/games/')}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}<changefreq>daily</changefreq><priority>1.0</priority></url>`,
       ...games.map((game) => {
         const loc = origin + '/games/?game=' + encodeURIComponent(game.id);
-        return \`  <url><loc>\${xmlEscape(loc)}</loc>\${lastmod ? \`<lastmod>\${lastmod}</lastmod>\` : ''}<changefreq>weekly</changefreq><priority>0.7</priority></url>\`;
+        return `  <url><loc>${xmlEscape(loc)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}<changefreq>weekly</changefreq><priority>0.7</priority></url>`;
       }),
     ];
 
