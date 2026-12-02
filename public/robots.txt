@@ -6,3 +6,4 @@ Disallow: /api/
 
 Sitemap: https://ssegu.com/sitemap-index.xml
 Sitemap: https://ssegu.com/tv/sitemap.xml
+Sitemap: https://ssegu.com/games/sitemap.xml
