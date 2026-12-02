@@ -630,6 +630,23 @@ img{max-width:100%;display:block}
   buildGrid();
   renderFilters();
 
+  // Support direct, crawlable game URLs from the Games sitemap.
+  // Example: /games/?game=subway-surfers
+  try {
+    var requestedGameId = new URLSearchParams(window.location.search).get("game");
+    if (requestedGameId) {
+      var requestedGame = GAMES.find(function (g) { return g.id === requestedGameId; });
+      if (requestedGame) {
+        document.title = requestedGame.name + " — SSEGU Arcade";
+        var description = document.querySelector('meta[name="description"]');
+        if (description) description.setAttribute("content", "Play " + requestedGame.name + " free online at SSEGU Arcade.");
+        setTimeout(function () { showAdThenPlay(requestedGame); }, 0);
+      }
+    }
+  } catch (e) {
+    console.warn("[SSEGU Games] Could not resolve direct game URL:", e);
+  }
+
   function initPageAds() {
     pushAds();
     setTimeout(pushAds, 500);
