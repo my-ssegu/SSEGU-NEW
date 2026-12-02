@@ -2,18 +2,18 @@
 
 ## Cloudflare Pages
 
-The application is configured for static Astro output. Use:
+The application is configured for static Astro output. The Cloudflare build also compiles the two nested Vite applications before building Astro. Use:
 
 ```text
 Root directory: /
-Build command: npm run build
+Build command: cd firimu-app && npm ci --legacy-peer-deps && npm install --no-save --legacy-peer-deps 'esbuild@^0.28.0' && npm run build && cd .. && rm -rf public/tv && cd t44v && npm ci --legacy-peer-deps && npm run build -- --base=/tv/ --outDir=../public/tv --emptyOutDir && cd .. && npm run build && npx wrangler pages functions build functions --outdir=/tmp/pages-functions-check --compatibility-date=2026-11-07
 Build output directory: dist
 Node.js version: 22.23.2
 ```
 
 The current project is `ssegu-new` at `https://ssegu-new.pages.dev/`. No DNS or Work-site settings are changed by this repository.
 
-`wrangler.toml` declares `pages_build_output_dir = "./dist"`, but the connected Git build still needs the dashboard Build command. In Cloudflare, open **Workers & Pages → ssegu-new → Settings → Builds & deployments**, then set the root directory to `/`, the build command to `npm run build`, and the output directory to `dist`. Add the production environment variable `NODE_VERSION=22.23.2` if the dashboard does not read `.nvmrc`. Save, then trigger a new deployment from `main`.
+`wrangler.toml` declares `pages_build_output_dir = "./dist"`, but the connected Git build still needs the dashboard Build command. In Cloudflare, open **Workers & Pages → ssegu-new → Settings → Builds & deployments**, then set the root directory to `/`, the build command to the command above, and the output directory to `dist`. Add the production environment variable `NODE_VERSION=22.23.2` if the dashboard does not read `.nvmrc`. Save, then trigger a new deployment from `main`.
 
 The error `No build command specified. Skipping build step` means Cloudflare skipped Astro entirely; it is expected that `dist/` does not exist until `npm run build` runs.
 
