@@ -24,8 +24,9 @@ function SseguApp() {
 
   const navigate = useCallback((to: string) => {
     const normalized = to.startsWith('/') ? to : `/${to}`;
-    if (normalized !== window.location.pathname) {
-      window.history.pushState({}, '', normalized);
+    const target = normalized === '/' ? '/radio/' : `/radio${normalized}`;
+    if (target !== window.location.pathname) {
+      window.history.pushState({}, '', target);
     }
     setPath(normalized);
     window.scrollTo({ top: 0, behavior: 'auto' });
