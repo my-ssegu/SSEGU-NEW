@@ -51,7 +51,7 @@ export function Header({ currentPath, navigate, onTuneLive, globalSearch, onGlob
           </button>
 
           <a
-            href="/"
+            href="/radio/"
             onClick={(e) => {
               e.preventDefault();
               setMobileMenuOpen(false);
