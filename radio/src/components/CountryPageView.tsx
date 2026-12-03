@@ -30,7 +30,7 @@ export function CountryPageView({ countryCode, countries, navigate }: CountryPag
     setSelectedTag('All');
     setQuery('');
 
-    fetch(`/api/stations?country=${encodeURIComponent(upperCode)}`)
+    fetch(`/radio/api/stations?country=${encodeURIComponent(upperCode)}`)
       .then((res) => {
         if (!res.ok) throw new Error('Failed');
         return res.json();

@@ -15,7 +15,7 @@ import type { CountrySummary, RadioStation } from './types.ts';
 
 function SseguApp() {
   const { playStation } = usePlayer();
-  const [path, setPath] = useState<string>(() => window.location.pathname || '/');
+  const [path, setPath] = useState<string>(() => window.location.pathname.replace(/^\/radio/, '') || '/');
   const [countries, setCountries] = useState<CountrySummary[]>([]);
   const [loadingCountries, setLoadingCountries] = useState(true);
   const [initialUgandaStations, setInitialUgandaStations] = useState<RadioStation[]>([]);
@@ -24,8 +24,9 @@ function SseguApp() {
 
   const navigate = useCallback((to: string) => {
     const normalized = to.startsWith('/') ? to : `/${to}`;
-    if (normalized !== window.location.pathname) {
-      window.history.pushState({}, '', normalized);
+    const target = normalized === '/' ? '/radio/' : `/radio${normalized}`;
+    if (target !== window.location.pathname) {
+      window.history.pushState({}, '', target);
     }
     setPath(normalized);
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -33,14 +34,14 @@ function SseguApp() {
 
   useEffect(() => {
     const onPopState = () => {
-      setPath(window.location.pathname || '/');
+      setPath(window.location.pathname.replace(/^\/radio/, '') || '/');
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   useEffect(() => {
-    fetch('/api/countries')
+    fetch('/radio/api/countries')
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data.countries)) {
@@ -50,7 +51,7 @@ function SseguApp() {
       .catch(() => {})
       .finally(() => setLoadingCountries(false));
 
-    fetch('/api/stations?country=UG')
+    fetch('/radio/api/stations?country=UG')
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data.stations)) {
