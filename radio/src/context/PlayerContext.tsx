@@ -77,9 +77,9 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
     const handleError = () => {
       const station = currentStationRef.current;
-      if (station && !triedProxyRef.current && !audio.src.includes('/api/stream')) {
+      if (station && !triedProxyRef.current && !audio.src.includes('/radio/api/stream')) {
         triedProxyRef.current = true;
-        audio.src = `/api/stream?url=${encodeURIComponent(station.streamUrl)}`;
+        audio.src = `/radio/api/stream?url=${encodeURIComponent(station.streamUrl)}`;
         audio.load();
         audio.play().catch(() => {
           setStatus('error');
@@ -171,7 +171,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       const needsProxy = station.streamUrl.startsWith('http://') && !station.hls;
       triedProxyRef.current = needsProxy;
       const targetSrc = needsProxy
-        ? `/api/stream?url=${encodeURIComponent(station.streamUrl)}`
+        ? `/radio/api/stream?url=${encodeURIComponent(station.streamUrl)}`
         : station.streamUrl;
 
       audio.pause();
@@ -180,7 +180,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       audio.play().catch(() => {
         if (!triedProxyRef.current) {
           triedProxyRef.current = true;
-          audio.src = `/api/stream?url=${encodeURIComponent(station.streamUrl)}`;
+          audio.src = `/radio/api/stream?url=${encodeURIComponent(station.streamUrl)}`;
           audio.load();
           audio.play().catch(() => {
             setStatus('error');
