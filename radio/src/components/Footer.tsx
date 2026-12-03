@@ -22,13 +22,13 @@ export function Footer({ navigate }: FooterProps) {
             <a href="/radio/country/UG" onClick={(e) => handleLink(e, '/country/UG')} className="hover:text-white transition-colors whitespace-nowrap">
               Uganda
             </a>
-            <a href="/country/KE" onClick={(e) => handleLink(e, '/country/KE')} className="hover:text-white transition-colors whitespace-nowrap">
+            <a href="/radio/country/KE" onClick={(e) => handleLink(e, '/country/KE')} className="hover:text-white transition-colors whitespace-nowrap">
               Kenya
             </a>
-            <a href="/country/TZ" onClick={(e) => handleLink(e, '/country/TZ')} className="hover:text-white transition-colors whitespace-nowrap">
+            <a href="/radio/country/TZ" onClick={(e) => handleLink(e, '/country/TZ')} className="hover:text-white transition-colors whitespace-nowrap">
               Tanzania
             </a>
-            <a href="/country/RW" onClick={(e) => handleLink(e, '/country/RW')} className="hover:text-white transition-colors whitespace-nowrap">
+            <a href="/radio/country/RW" onClick={(e) => handleLink(e, '/country/RW')} className="hover:text-white transition-colors whitespace-nowrap">
               Rwanda
             </a>
             <a href="/radio/countries" onClick={(e) => handleLink(e, '/countries')} className="hover:text-white transition-colors whitespace-nowrap">
