@@ -1596,3 +1596,7 @@
 # Firimu React SPA routes (scoped to /firimu only)
 /firimu /firimu/ 301
 /firimu/* /firimu/index.html 200
+
+# Radio React SPA routes (scoped to /radio only)
+/radio /radio/ 301
+/radio/* /radio/index.html 200
