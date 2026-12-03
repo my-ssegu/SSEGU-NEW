@@ -15,7 +15,7 @@ import type { CountrySummary, RadioStation } from './types.ts';
 
 function SseguApp() {
   const { playStation } = usePlayer();
-  const [path, setPath] = useState<string>(() => window.location.pathname.replace(/^\\/radio/, '') || '/');
+  const [path, setPath] = useState<string>(() => window.location.pathname.replace(/^\/radio/, '') || '/');
   const [countries, setCountries] = useState<CountrySummary[]>([]);
   const [loadingCountries, setLoadingCountries] = useState(true);
   const [initialUgandaStations, setInitialUgandaStations] = useState<RadioStation[]>([]);
@@ -33,7 +33,7 @@ function SseguApp() {
 
   useEffect(() => {
     const onPopState = () => {
-      setPath(window.location.pathname.replace(/^\\/radio/, '') || '/');
+      setPath(window.location.pathname.replace(/^\/radio/, '') || '/');
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
