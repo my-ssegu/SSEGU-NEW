@@ -1,0 +1,6 @@
+{
+  "name": "Ssegu",
+  "description": "Ssegu — Live radio stations organized by country with dedicated station pages and real-time audio streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
