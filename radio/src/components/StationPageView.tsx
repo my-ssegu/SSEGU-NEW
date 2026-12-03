@@ -63,7 +63,7 @@ export function StationPageView({ stationKey, countryHint, navigate }: StationPa
     window.scrollTo({ top: 0, behavior: 'auto' });
 
     const query = countryHint ? `?country=${encodeURIComponent(countryHint.toUpperCase())}` : '';
-    fetch(`/api/stations/${encodeURIComponent(stationKey)}${query}`)
+    fetch(`/radio/api/stations/${encodeURIComponent(stationKey)}${query}`)
       .then((res) => {
         if (!res.ok) throw new Error('Not found');
         return res.json();
