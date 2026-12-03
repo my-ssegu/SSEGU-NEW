@@ -55,7 +55,7 @@ export function Sidebar({ currentPath, navigate }: SidebarProps) {
     <aside className="hidden lg:flex flex-col w-64 shrink-0 bg-[#0f1116] border-r border-[#202430] h-screen sticky top-0 select-none">
       <div className="h-16 px-5 flex items-center border-b border-[#202430]">
         <a
-          href="/"
+          href="/radio/"
           onClick={(e) => {
             e.preventDefault();
             navigate('/');
