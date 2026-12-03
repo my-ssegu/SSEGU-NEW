@@ -60,7 +60,7 @@ export function HomeView({
         const params = new URLSearchParams();
         params.set('country', globalSearch.trim() && selectedCountry === 'UG' ? 'ALL' : selectedCountry);
         if (globalSearch.trim()) params.set('q', globalSearch.trim());
-        const res = await fetch(`/api/stations?${params.toString()}`);
+        const res = await fetch(`/radio/api/stations?${params.toString()}`);
         if (!res.ok) throw new Error('Failed to load stations');
         const data = await res.json();
         if (!cancelled) {
@@ -131,7 +131,7 @@ export function HomeView({
       code: 'UG',
       title: 'Uganda',
       subtitle: 'Kampala, Mbarara, Gulu & Jinja broadcasts',
-      image: '/src/assets/images/uganda_kampala_skyline_1796301544229.jpg',
+      image: '/radio/src/assets/images/uganda_kampala_skyline_1796301544229.jpg',
       alt: 'Kampala skyline across green hills at golden hour',
       count: countryMap.get('UG')?.stationCount || 140,
     },
@@ -139,7 +139,7 @@ export function HomeView({
       code: 'KE',
       title: 'Kenya',
       subtitle: 'Nairobi urban hits & Mombasa coastal radio',
-      image: '/src/assets/images/east_africa_broadcast_1796301543682.jpg',
+      image: '/radio/src/assets/images/east_africa_broadcast_1796301543682.jpg',
       alt: 'East African vinyl listening room and broadcast monitors',
       count: countryMap.get('KE')?.stationCount || 50,
     },
@@ -147,7 +147,7 @@ export function HomeView({
       code: 'GB',
       title: 'United Kingdom',
       subtitle: 'London talk, news & global networks',
-      image: '/src/assets/images/global_shortwave_tuner_1796301544717.jpg',
+      image: '/radio/src/assets/images/global_shortwave_tuner_1796301544717.jpg',
       alt: 'Brushed aluminum FM radio receiver dial on stone desk',
       count: countryMap.get('GB')?.stationCount || 1800,
     },
@@ -239,7 +239,7 @@ export function HomeView({
 
         <div className="lg:col-span-5 relative min-h-[240px] lg:min-h-[340px] bg-zinc-900 overflow-hidden">
           <img
-            src="/src/assets/images/ssegu_hero_studio_1796301544094.jpg"
+            src="/radio/src/assets/images/ssegu_hero_studio_1796301544094.jpg"
             alt="Independent FM radio studio desk with analog mixing console and condenser microphone"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover lg:h-full"
