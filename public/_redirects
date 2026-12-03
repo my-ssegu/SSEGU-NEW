@@ -1,3 +1,5 @@
+# Generated from the reviewed Phase 8 redirect map.
+# Cloudflare Pages preserves query strings for these exact-path rules.
 /tv/watch/* /tv/index.html 200
 /tv/country/* /tv/index.html 200
 /tv/category/* /tv/index.html 200
@@ -12,8 +14,6 @@
 /tv/privacy* /tv/index.html 200
 /tv/disclosure* /tv/index.html 200
 /tv/terms* /tv/index.html 200
-# Generated from the reviewed Phase 8 redirect map.
-# Cloudflare Pages preserves query strings for these exact-path rules.
 /2023/10/earn-1732-per-video-watching-tiktok.html /earn-1732-per-video-watching-tiktok/ 301
 /2023/10/earn-up-to-us300-day-watching-videos-or.html /earn-up-to-us300-day-watching-videos-or/ 301
 /2023/10/get-paid-249-every-min-watching-google.html /get-paid-249-every-min-watching-google/ 301
@@ -558,6 +558,7 @@
 /2024/08/the-10-biggest-bank-heists-in-history.html /the-10-biggest-bank-heists-in-history/ 301
 /2024/08/the-art-of-self-expression-embracing.html /the-art-of-self-expression-embracing/ 301
 /2024/08/the-art-of-storytelling-in-craft-show.html /the-art-of-storytelling-in-craft-show/ 301
+/2024/08/the-art-of-storytelling-in-craft-show /the-art-of-storytelling-in-craft-show/ 301
 /2024/08/the-art-of-upcycling-creative.html /the-art-of-upcycling-creative/ 301
 /2024/08/the-joy-of-creating-exploring-diy-kits.html /the-joy-of-creating-exploring-diy-kits/ 301
 /2024/08/the-power-of-visual-storytelling-in.html /the-power-of-visual-storytelling-in/ 301
@@ -1592,7 +1593,6 @@
 /posts/jobs-in-zanzibar-tanzania.html /work/career-advice/jobs-in-zanzibar-tanzania/ 301
 /posts/jobs-in-ziguinchor-senegal.html /work/career-advice/jobs-in-ziguinchor-senegal/ 301
 /posts/jobs-in-zimbabwe.html /work/career-advice/jobs-in-zimbabwe/ 301
-
 # Firimu React SPA routes (scoped to /firimu only)
 /firimu /firimu/ 301
 /firimu/* /firimu/index.html 200

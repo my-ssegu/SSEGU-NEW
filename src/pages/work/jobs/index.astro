@@ -7,6 +7,16 @@ import { getJobFilterOptions, getPublishedWorkJobs, toWorkJobClientData } from '
 const allJobs = await getPublishedWorkJobs({ status: 'all' });
 const activeJobs = await getPublishedWorkJobs();
 const jobFilters = getJobFilterOptions(allJobs);
+const europeanCountries = [
+  'Austria', 'Belgium', 'Croatia', 'Cyprus', 'Czechia', 'Denmark', 'Estonia', 'Finland',
+  'France', 'Germany', 'Greece', 'Hungary', 'Iceland', 'Ireland', 'Italy', 'Latvia',
+  'Lithuania', 'Luxembourg', 'Malta', 'Netherlands', 'Norway', 'Poland', 'Portugal',
+  'Romania', 'Slovakia', 'Slovenia', 'Spain', 'Sweden', 'Switzerland', 'United Kingdom',
+];
+const otherDestinationCountries = [
+  'Australia', 'Bahrain', 'Canada', 'Israel', 'Japan', 'Kuwait', 'New Zealand', 'Oman',
+  'Qatar', 'Saudi Arabia', 'Singapore', 'South Korea', 'United Arab Emirates', 'United States',
+];
 const localWorkCoFirst = (a, b) => {
   const rank = (job) =>
     job.sourceId === 'workco-uganda' && job.country?.toUpperCase() === 'UG' && job.arrangement === 'On-site'
@@ -80,11 +90,17 @@ const initialJobs = activeJobs
                   <option value="Uganda">
                     Uganda, including remote jobs open to Ugandan applicants
                   </option>
-                  {jobFilters.locations
-                    .filter((option) => option.toLowerCase() !== 'uganda')
-                    .map((option) => (
-                      <option value={option}>{option}</option>
-                    ))}
+                  <optgroup label="Europe">
+                    {europeanCountries.map((country) => <option value={country}>{country}</option>)}
+                  </optgroup>
+                  <optgroup label="Other common destinations">
+                    {otherDestinationCountries.map((country) => <option value={country}>{country}</option>)}
+                  </optgroup>
+                  <optgroup label="Other listed locations">
+                    {jobFilters.locations
+                      .filter((option) => !/uganda/i.test(option))
+                      .map((option) => <option value={option}>{option}</option>)}
+                  </optgroup>
                 </select>
               </div>
               <div>
@@ -272,7 +288,10 @@ const initialJobs = activeJobs
           !location.value ||
           (location.value === 'Uganda'
             ? job.country.toUpperCase() === 'UG' || /uganda/i.test(`${job.location} ${job.country}`)
-            : job.location === location.value);
+            : job.location === location.value ||
+              job.country.toLowerCase() === location.value.toLowerCase() ||
+              job.location.toLowerCase().includes(location.value.toLowerCase()) ||
+              job.country.toLowerCase().includes(location.value.toLowerCase()));
         return (
           (!query || haystack.includes(query)) &&
           matchesLocation &&
