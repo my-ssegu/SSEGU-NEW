@@ -19,7 +19,7 @@ export function Footer({ navigate }: FooterProps) {
           </div>
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-zinc-400">
-            <a href="/country/UG" onClick={(e) => handleLink(e, '/country/UG')} className="hover:text-white transition-colors whitespace-nowrap">
+            <a href="/radio/country/UG" onClick={(e) => handleLink(e, '/country/UG')} className="hover:text-white transition-colors whitespace-nowrap">
               Uganda
             </a>
             <a href="/country/KE" onClick={(e) => handleLink(e, '/country/KE')} className="hover:text-white transition-colors whitespace-nowrap">
@@ -31,7 +31,7 @@ export function Footer({ navigate }: FooterProps) {
             <a href="/country/RW" onClick={(e) => handleLink(e, '/country/RW')} className="hover:text-white transition-colors whitespace-nowrap">
               Rwanda
             </a>
-            <a href="/countries" onClick={(e) => handleLink(e, '/countries')} className="hover:text-white transition-colors whitespace-nowrap">
+            <a href="/radio/countries" onClick={(e) => handleLink(e, '/countries')} className="hover:text-white transition-colors whitespace-nowrap">
               All Countries
             </a>
             <a href="https://ssegu.com/tv/" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors whitespace-nowrap">
@@ -65,21 +65,21 @@ export function Footer({ navigate }: FooterProps) {
               Contact
             </a>
             <a
-              href="/privacy-policy"
+              href="/radio/privacy-policy"
               onClick={(e) => handleLink(e, '/privacy-policy')}
               className="hover:text-emerald-400 transition-colors whitespace-nowrap"
             >
               Privacy Policy
             </a>
             <a
-              href="/terms-and-conditions"
+              href="/radio/terms-and-conditions"
               onClick={(e) => handleLink(e, '/terms-and-conditions')}
               className="hover:text-emerald-400 transition-colors whitespace-nowrap"
             >
               Terms &amp; Conditions
             </a>
             <a
-              href="/affiliate-disclosure"
+              href="/radio/affiliate-disclosure"
               onClick={(e) => handleLink(e, '/affiliate-disclosure')}
               className="hover:text-emerald-400 transition-colors whitespace-nowrap"
             >
