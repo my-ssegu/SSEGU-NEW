@@ -1,6 +1,7 @@
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { randomInt } from 'node:crypto';
 import { parse as parseYaml } from 'yaml';
 
 const kind = process.argv[2];
@@ -20,6 +21,7 @@ const state = existsSync(statePath)
   ? JSON.parse(await readFile(statePath, 'utf8'))
   : { version: 1, postedJobs: [], articleHistory: [], lastArticleSlug: null };
 state.postedJobs ??= [];
+state.knownJobUrls ??= [];
 state.articleHistory ??= [];
 state.lastArticleSlug ??= null;
 
@@ -35,6 +37,8 @@ function kampalaDate() {
 
 const todayParts = kampalaDate();
 const today = `${todayParts.year}-${todayParts.month}-${todayParts.day}`;
+const expiringThroughParts = new Date(Date.UTC(+todayParts.year, +todayParts.month - 1, +todayParts.day + 7));
+const expiringThrough = expiringThroughParts.toISOString().slice(0, 10);
 
 function htmlToText(value = '') {
   return value
@@ -47,20 +51,38 @@ function htmlToText(value = '') {
     .trim();
 }
 
-async function sendMessage(text) {
-  const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+async function sendTelegram(method, payload) {
+  const response = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ chat_id: chatId, text, disable_web_page_preview: false }),
+    body: JSON.stringify({ chat_id: chatId, ...payload }),
   });
   const result = await response.json().catch(() => ({}));
   if (!response.ok || !result.ok) {
     if (response.status === 401) {
       throw new Error('Telegram rejected the bot token (401 Unauthorized). Replace the TELEGRAM_BOT_TOKEN repository secret with the current token from BotFather.');
     }
+    if (response.status === 400 && /chat not found/i.test(result.description ?? '')) {
+      throw new Error('Telegram cannot find this destination chat. Check TELEGRAM_CHAT_ID (a numeric chat ID or @username for a public channel), and ensure the bot has been added to the channel or group.');
+    }
     throw new Error(`Telegram sendMessage failed (${response.status}): ${result.description ?? 'unknown error'}`);
   }
 }
+
+async function saveState() {
+  await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`);
+}
+
+function shuffle(values) {
+  const shuffled = [...values];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swap = randomInt(index + 1);
+    [shuffled[index], shuffled[swap]] = [shuffled[swap], shuffled[index]];
+  }
+  return shuffled;
+}
+
+const wait = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 
 let changed = false;
 
@@ -68,34 +90,87 @@ if (kind === 'jobs') {
   const jobsPath = join(root, 'src/data/snapshots/jobs.json');
   const records = JSON.parse(await readFile(jobsPath, 'utf8'));
   const alreadyPosted = new Set(state.postedJobs);
-  const candidates = records
-    .filter((job) =>
-      job.sourceEnabled &&
-      job.status === 'active' &&
-      job.permissionType !== 'permission_required' &&
-      job.slug && job.title && job.employer && job.location && job.canonicalUrl &&
-      (!job.deadlineAt || job.deadlineAt.slice(0, 10) >= today),
-    )
-    .filter((job) => !alreadyPosted.has(job.canonicalUrl))
-    .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''));
+  const eligibleJobs = records.filter((job) =>
+    job.sourceEnabled &&
+    job.status === 'active' &&
+    job.permissionType !== 'permission_required' &&
+    job.slug && job.title && job.employer && job.location && job.canonicalUrl &&
+    (!job.deadlineAt || job.deadlineAt.slice(0, 10) >= today),
+  );
+  const knownJobUrls = new Set(state.knownJobUrls);
 
-  const job = candidates[0];
-  if (job) {
-    const url = `https://ssegu.com/work/jobs/${encodeURIComponent(job.slug)}/`;
-    const message = [
-      '💼 New job on SSEGU Work',
-      '',
-      job.title,
-      `${job.employer} · ${job.location}`,
-      '',
-      `View details: ${url}`,
-    ].join('\n');
-    await sendMessage(message);
-    state.postedJobs.push(job.canonicalUrl);
-    changed = true;
-    console.log(`Posted job: ${job.slug}`);
+  // On rollout, treat the existing inventory as the baseline. This avoids
+  // announcing the entire historical snapshot as newly collected jobs.
+  if (state.jobBatchInitialized !== true) {
+    for (const job of eligibleJobs) knownJobUrls.add(job.canonicalUrl);
+    state.knownJobUrls = [...knownJobUrls];
+    state.jobBatchInitialized = true;
+    await saveState();
+    console.log(`Initialized job-posting baseline with ${eligibleJobs.length} existing jobs.`);
+  }
+
+  const freshJobs = eligibleJobs
+    .filter((job) => !knownJobUrls.has(job.canonicalUrl) && !alreadyPosted.has(job.canonicalUrl))
+    .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''));
+  const selectedUrls = new Set(freshJobs.map((job) => job.canonicalUrl));
+  const expiringJobs = eligibleJobs
+    .filter((job) => {
+      const deadline = job.deadlineAt?.slice(0, 10);
+      return deadline && deadline >= today && deadline <= expiringThrough &&
+        !alreadyPosted.has(job.canonicalUrl) && !selectedUrls.has(job.canonicalUrl);
+    })
+    .sort((a, b) => a.deadlineAt.localeCompare(b.deadlineAt));
+  for (const job of expiringJobs) selectedUrls.add(job.canonicalUrl);
+
+  const localJobs = shuffle(eligibleJobs.filter((job) =>
+    job.sourceId === 'workco-uganda' &&
+    job.country === 'UG' &&
+    !/remote/i.test(`${job.workMode ?? ''} ${job.location ?? ''}`) &&
+    !alreadyPosted.has(job.canonicalUrl) &&
+    !selectedUrls.has(job.canonicalUrl),
+  )).slice(0, 10);
+
+  const groups = [
+    { label: '🆕 FRESH OPPORTUNITY', jobs: freshJobs },
+    { label: '⏳ EXPIRING SOON', jobs: expiringJobs },
+    { label: '🇺🇬 UGANDA LOCAL OPPORTUNITY · WORK.CO.UG', jobs: localJobs },
+  ];
+  let sentCount = 0;
+  for (const group of groups) {
+    for (const job of group.jobs) {
+      if (sentCount) await wait(3_100);
+      const url = `https://ssegu.com/work/jobs/${encodeURIComponent(job.slug)}/`;
+      const summary = htmlToText(job.permittedExcerpt ?? job.description ?? '').slice(0, 260);
+      const caption = [
+        group.label,
+        `💼 ${job.title}`,
+        `${job.employer} · ${job.location}`,
+        summary,
+        `View job on SSEGU Work: ${url}`,
+      ]
+        .filter(Boolean)
+        .join('\n\n')
+        .slice(0, 1024);
+      await sendTelegram('sendPhoto', {
+        photo: 'https://ssegu.com/uploads/ssegu-work-share.png',
+        caption,
+      });
+      alreadyPosted.add(job.canonicalUrl);
+      state.postedJobs = [...alreadyPosted];
+      await saveState();
+      sentCount += 1;
+      console.log(`Posted ${group.label}: ${job.slug}`);
+    }
+  }
+
+  for (const job of eligibleJobs) knownJobUrls.add(job.canonicalUrl);
+  state.knownJobUrls = [...knownJobUrls];
+  await saveState();
+
+  if (sentCount) {
+    console.log(`Posted ${freshJobs.length} fresh, ${expiringJobs.length} expiring soon, and ${localJobs.length} randomly selected local Work.co.ug jobs.`);
   } else {
-    console.log('No eligible unposted jobs found.');
+    console.log('No eligible unposted jobs found for today.');
   }
 }
 
@@ -113,6 +188,7 @@ if (kind === 'articles') {
       slug: frontmatter.slug,
       title: htmlToText(frontmatter.title),
       excerpt: htmlToText(frontmatter.metaDescription ?? frontmatter.excerpt ?? ''),
+      image: frontmatter.image ?? '/uploads/article-technology.webp',
     });
   }
 
@@ -128,9 +204,16 @@ if (kind === 'articles') {
 
   if (article) {
     const url = `https://ssegu.com/work/career-advice/${encodeURIComponent(article.slug)}/`;
-    const excerpt = article.excerpt ? `${article.excerpt.slice(0, 280)}${article.excerpt.length > 280 ? '…' : ''}\n\n` : '';
-    const message = ['📚 From SSEGU Work', '', article.title, '', excerpt + `Read: ${url}`].join('\n');
-    await sendMessage(message);
+    const caption = [
+      `📚 ${article.title}`,
+      article.excerpt.slice(0, 300),
+      `Read the full article: ${url}`,
+    ]
+      .filter(Boolean)
+      .join('\n\n')
+      .slice(0, 1024);
+    const imageUrl = new URL(article.image, 'https://ssegu.com/').toString();
+    await sendTelegram('sendPhoto', { photo: imageUrl, caption });
     state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
     state.lastArticleSlug = article.slug;
     changed = true;
@@ -141,5 +224,5 @@ if (kind === 'articles') {
 }
 
 if (changed) {
-  await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`);
+  await saveState();
 }
