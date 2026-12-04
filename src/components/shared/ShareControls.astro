@@ -33,11 +33,15 @@ const encodedUrl = encodeURIComponent(url);
       data-share-image={image}
       hidden
     >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3 3 0 0 0 0-1.39l7.05-4.11A3 3 0 1 0 15 5c0 .23.03.46.08.68L8.03 9.79a3 3 0 1 0 0 4.42l7.12 4.16c-.05.2-.07.41-.07.63a2.92 2.92 0 1 0 2.92-2.92Z" />
+      </svg>
       Share image + link
     </button>
     <a
       class="share-social is-whatsapp"
       href={`https://wa.me/?text=${encodedTitle}%20${encodedUrl}`}
+      data-share-social
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Share on WhatsApp"
@@ -50,6 +54,7 @@ const encodedUrl = encodeURIComponent(url);
     <a
       class="share-social is-telegram"
       href={`https://t.me/share/url?url=${encodedUrl}&text=${encodedTitle}`}
+      data-share-social
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Share on Telegram"
@@ -62,6 +67,7 @@ const encodedUrl = encodeURIComponent(url);
     <a
       class="share-social is-facebook"
       href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
+      data-share-social
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Share on Facebook"
@@ -74,6 +80,7 @@ const encodedUrl = encodeURIComponent(url);
     <a
       class="share-social is-linkedin"
       href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`}
+      data-share-social
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Share on LinkedIn"
@@ -86,6 +93,7 @@ const encodedUrl = encodeURIComponent(url);
     <a
       class="share-social is-x"
       href={`https://x.com/intent/post?url=${encodedUrl}&text=${encodedTitle}`}
+      data-share-social
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Share on X"
@@ -96,6 +104,9 @@ const encodedUrl = encodeURIComponent(url);
       </svg>
     </a>
     <button class="share-copy" type="button" data-copy-share-link={url}>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M8 3h10a2 2 0 0 1 2 2v12h-2V5H8V3Zm-2 4h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v10h10V9H6Z" />
+      </svg>
       Copy link
     </button>
   </div>
@@ -116,33 +127,34 @@ const encodedUrl = encodeURIComponent(url);
         .catch(() => null)
     : null;
 
-  if (nativeShareButton && navigator.share) {
-    nativeShareButton.hidden = false;
-    nativeShareButton.addEventListener('click', async () => {
+  if (shareImagePromise && navigator.share && typeof File !== 'undefined') {
+    shareImagePromise.then((imageBlob) => {
+      if (!imageBlob) return;
+      const extension = imageBlob.type.split('/')[1]?.split(';')[0] || 'jpg';
+      const imageFile = new File([imageBlob], `ssegu-article-image.${extension}`, {
+        type: imageBlob.type || 'image/jpeg',
+      });
+      if (!navigator.canShare?.({ files: [imageFile] })) return;
+
       const title = nativeShareButton.dataset.shareTitle;
       const url = nativeShareButton.dataset.shareUrl;
-      try {
-        if (shareImagePromise && typeof File !== 'undefined') {
-          const imageBlob = await shareImagePromise;
-          if (imageBlob) {
-            const extension = imageBlob.type.split('/')[1]?.split(';')[0] || 'jpg';
-            const imageFile = new File([imageBlob], `ssegu-article-image.${extension}`, {
-              type: imageBlob.type || 'image/jpeg',
-            });
-            if (navigator.canShare?.({ files: [imageFile] })) {
-              await navigator.share({ title, text: `${title}\n${url}`, files: [imageFile] });
-              return;
-            }
+      const invokeNativeShare = () => {
+        navigator.share({ title, text: `${title}\n${url}`, files: [imageFile] }).catch((error) => {
+          if (error?.name !== 'AbortError') {
+            console.warn('Could not open the system share menu.', error);
+            if (shareFeedback) shareFeedback.textContent = 'Could not share. Please try another option.';
           }
-        }
-        await navigator.share({ title, text: `${title}\n${url}`, url });
-        if (shareFeedback) shareFeedback.textContent = 'This app shared the link only.';
-      } catch (error) {
-        if (error?.name !== 'AbortError') {
-          console.warn('Could not open the system share menu.', error);
-          if (shareFeedback) shareFeedback.textContent = 'Could not share. Please try another option.';
-        }
-      }
+        });
+      };
+
+      nativeShareButton.hidden = false;
+      nativeShareButton.addEventListener('click', invokeNativeShare);
+      shareSection.querySelectorAll('[data-share-social]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+          event.preventDefault();
+          invokeNativeShare();
+        });
+      });
     });
   }
 

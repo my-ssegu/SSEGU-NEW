@@ -2884,6 +2884,14 @@ input:focus-visible {
   display: none !important;
 }
 
+.share-section-links button svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin-right: 0.45rem;
+  fill: currentColor;
+}
+
 .share-section-links a:hover,
 .share-section-links button:hover,
 .share-section-links a:focus-visible,
