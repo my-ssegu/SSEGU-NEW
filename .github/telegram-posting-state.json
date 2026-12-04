@@ -1,6 +1,13 @@
 {
   "version": 1,
-  "postedJobs": [],
-  "articleHistory": [],
-  "lastArticleSlug": null
+  "postedJobs": [
+    "https://remoteok.com/remote-jobs/remote-product-partnerships-manager-one-1138514"
+  ],
+  "articleHistory": [
+    {
+      "slug": "10-countries-where-ugandans-can-find",
+      "postedAt": "2026-12-04T21:18:28.674Z"
+    }
+  ],
+  "lastArticleSlug": "10-countries-where-ugandans-can-find"
 }
