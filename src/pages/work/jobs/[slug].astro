@@ -3,6 +3,7 @@ import WorkLayout from '../../../layouts/WorkLayout.astro';
 import AdSlot from '../../../components/main/AdSlot.astro';
 import WorkJobCard from '../../../components/work/WorkJobCard.astro';
 import WorkJobSource from '../../../components/work/WorkJobSource.astro';
+import ShareControls from '../../../components/shared/ShareControls.astro';
 import {
   formatWorkDate,
   getWorkJobStatus,
@@ -27,8 +28,6 @@ const relatedJobs = allJobs
   .filter((item) => item.slug !== job.slug && item.status === 'active')
   .slice(0, 2);
 const shareUrl = absoluteUrl(`/work/jobs/${job.slug}/`);
-const shareText = encodeURIComponent(`${job.title} at ${job.employer}`);
-const encodedShareUrl = encodeURIComponent(shareUrl);
 const eligible = isEligibleWorkJob(job);
 const displayStatus = getWorkJobStatus(job);
 const qualifications = job.qualifications ?? [];
@@ -115,6 +114,13 @@ const structuredData = [
               </span>
             )}
           </div>
+          <ShareControls
+            title={`${job.title} at ${job.employer}`}
+            url={shareUrl}
+            image="/uploads/ssegu-work-share.png"
+            heading="Share this opportunity"
+            description="Know someone who may be a good fit? Send them this listing."
+          />
           {job.description && (
             <div class="work-detail-body work-job-detail-copy">
               <h2>About this opportunity</h2>
@@ -173,57 +179,6 @@ const structuredData = [
               Back to jobs
             </a>
           </div>
-          <section class="work-job-share" aria-labelledby="work-job-share-title">
-            <div>
-              <h2 id="work-job-share-title">Share this opportunity</h2>
-              <p>Know someone who may be a good fit? Send them this listing.</p>
-            </div>
-            <div class="work-job-share-links">
-              <button
-                class="work-job-share-native"
-                type="button"
-                data-job-share
-                data-share-title={`${job.title} | SSEGU Work`}
-                data-share-url={shareUrl}
-                data-share-image="/uploads/ssegu-work-share.png"
-                hidden
-              >
-                Share image + link
-              </button>
-              <a
-                href={`https://wa.me/?text=${shareText}%20${encodedShareUrl}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >WhatsApp</a>
-              <a
-                href={`https://t.me/share/url?url=${encodedShareUrl}&text=${shareText}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >Telegram</a>
-              <a
-                href={`https://www.facebook.com/sharer/sharer.php?u=${encodedShareUrl}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >Facebook</a>
-              <a
-                href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedShareUrl}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >LinkedIn</a>
-              <a
-                href={`https://x.com/intent/post?url=${encodedShareUrl}&text=${shareText}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >X</a>
-              <button class="work-job-share-copy" type="button" data-copy-job-link={shareUrl}>
-                Copy link
-              </button>
-              <a href="/uploads/ssegu-work-share.png" download="ssegu-work-logo.png">
-                Download share image
-              </a>
-            </div>
-            <p class="work-job-share-feedback" data-job-share-feedback aria-live="polite"></p>
-          </section>
         </article>
         <section class="work-next-step" aria-labelledby="job-next-step-title">
           <div>
@@ -296,54 +251,3 @@ const structuredData = [
     </div>
   </div>
 </WorkLayout>
-
-<script is:inline>
-  const nativeShareButton = document.querySelector('[data-job-share]');
-  const shareFeedback = document.querySelector('[data-job-share-feedback]');
-  const shareImageUrl = nativeShareButton?.dataset.shareImage;
-  const shareImagePromise = shareImageUrl
-    ? fetch(shareImageUrl).then((response) => {
-        if (!response.ok) throw new Error('Could not load the Work share image.');
-        return response.blob();
-      }).catch(() => null)
-    : null;
-  if (nativeShareButton && navigator.share) {
-    nativeShareButton.hidden = false;
-    nativeShareButton.addEventListener('click', async () => {
-      try {
-        const title = nativeShareButton.dataset.shareTitle;
-        const url = nativeShareButton.dataset.shareUrl;
-        if (shareImagePromise && typeof File !== 'undefined') {
-          const imageBlob = await shareImagePromise;
-          if (imageBlob) {
-            const imageFile = new File([imageBlob], 'ssegu-work-logo.png', { type: 'image/png' });
-            if (navigator.canShare?.({ files: [imageFile] })) {
-              await navigator.share({ title, text: `${title}\n${url}`, files: [imageFile] });
-              return;
-            }
-          }
-        }
-        await navigator.share({ title, text: url, url });
-        if (shareFeedback) {
-          shareFeedback.textContent = 'This app shared the link only. Download the share image to attach it manually.';
-        }
-      } catch (error) {
-        if (error?.name !== 'AbortError') {
-          console.warn('Could not open the system share menu.', error);
-          if (shareFeedback) shareFeedback.textContent = 'Could not share the image. Download it and attach it with the job link.';
-        }
-      }
-    });
-  }
-
-  document.querySelector('[data-copy-job-link]')?.addEventListener('click', async (event) => {
-    const button = event.currentTarget;
-    const url = button.dataset.copyJobLink;
-    try {
-      await navigator.clipboard.writeText(url);
-      shareFeedback.textContent = 'Link copied.';
-    } catch {
-      window.prompt('Copy this job link', url);
-    }
-  });
-</script>

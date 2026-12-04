@@ -1,6 +1,7 @@
 ---
 import MainLayout from '../layouts/MainLayout.astro';
 import TopStories from '../components/main/TopStories.astro';
+import ShareControls from '../components/shared/ShareControls.astro';
 import {
   formatDate,
   getPublishedArticles,
@@ -151,6 +152,13 @@ const structuredData = [
             height="675"
           />
         </picture>
+        <ShareControls
+          title={article.title}
+          url={canonical}
+          image={article.image}
+          heading="Share this story"
+          description="Share this article with someone who may find it useful."
+        />
         <div class="article-body">
           {hasNormalizedBody ? (
             <div set:html={cleanedBody} />

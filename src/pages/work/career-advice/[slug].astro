@@ -1,6 +1,7 @@
 ---
 import WorkLayout from '../../../layouts/WorkLayout.astro';
 import WorkAside from '../../../components/work/WorkAside.astro';
+import ShareControls from '../../../components/shared/ShareControls.astro';
 import AdSlot from '../../../components/main/AdSlot.astro';
 import { formatWorkDate, fromWorkEntry, workArticles } from '../../../lib/work';
 import { absoluteUrl, articleJsonLd, breadcrumbJsonLd } from '../../../lib/seo';
@@ -123,6 +124,12 @@ const structuredData = [
             height="675"
             loading="eager"
             decoding="async"
+          />
+          <ShareControls
+            title={article.title}
+            url={absoluteUrl(`/work/career-advice/${article.slug}/`)}
+            image={article.image}
+            heading="Share this article"
           />
           <div class="work-detail-body">
             {hasNormalizedBody ? (

@@ -2836,3 +2836,86 @@ input:focus-visible {
     gap: 0.625rem;
   }
 }
+.share-section {
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid #d9e0e7;
+  border-bottom: 1px solid #d9e0e7;
+}
+
+.share-section-heading h2 {
+  margin: 0;
+  color: #102b46;
+  font-size: 1rem;
+}
+
+.share-section-heading p {
+  margin: 0.2rem 0 0.75rem;
+  color: #526171;
+  font-size: 0.88rem;
+}
+
+.share-section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.share-section-links a,
+.share-section-links button {
+  display: inline-flex;
+  min-width: 42px;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d4dce5;
+  border-radius: 7px;
+  background: #fff;
+  color: #102b46;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 750;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.share-section-links [hidden] {
+  display: none !important;
+}
+
+.share-section-links a:hover,
+.share-section-links button:hover,
+.share-section-links a:focus-visible,
+.share-section-links button:focus-visible {
+  border-color: #2671b8;
+  background: #f1f7fc;
+}
+
+.share-section-links a.share-social {
+  width: 42px;
+  padding: 0.5rem;
+}
+
+.share-social svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.share-section-links a.share-social.is-whatsapp { color: #128c7e; }
+.share-section-links a.share-social.is-telegram { color: #229ed9; }
+.share-section-links a.share-social.is-facebook { color: #0866ff; }
+.share-section-links a.share-social.is-linkedin { color: #0a66c2; }
+.share-section-links a.share-social.is-x { color: #111; }
+
+.share-feedback:empty {
+  display: none;
+}
+
+.share-feedback {
+  margin: 0.6rem 0 0;
+  color: #526171;
+  font-size: 0.82rem;
+}
