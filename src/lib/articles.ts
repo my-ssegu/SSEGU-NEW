@@ -29,6 +29,7 @@ export const categories = [
   'technology',
   'education',
   'lifestyle',
+  'reviews',
   'travel',
   'sports',
 ] as const;

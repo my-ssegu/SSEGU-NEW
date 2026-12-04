@@ -1,0 +1,7 @@
+{
+  "name": "Reviews",
+  "slug": "reviews",
+  "description": "Reviews and practical evaluations of products, services and experiences.",
+  "navigationVisible": true,
+  "displayOrder": 6
+}
