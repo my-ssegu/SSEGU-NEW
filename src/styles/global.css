@@ -2892,6 +2892,15 @@ input:focus-visible {
   fill: currentColor;
 }
 
+.share-section-links button.share-icon-only {
+  width: 42px;
+  padding: 0.5rem;
+}
+
+.share-section-links button.share-icon-only svg {
+  margin-right: 0;
+}
+
 .share-section-links a:hover,
 .share-section-links button:hover,
 .share-section-links a:focus-visible,

@@ -25,12 +25,14 @@ const encodedUrl = encodeURIComponent(url);
   </div>
   <div class="share-section-links">
     <button
-      class="share-native"
+      class="share-native share-icon-only"
       type="button"
       data-content-share
       data-share-title={title}
       data-share-url={url}
       data-share-image={image}
+      aria-label="Share image and link"
+      title="Share image and link"
       hidden
     >
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -103,7 +105,13 @@ const encodedUrl = encodeURIComponent(url);
         <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.7 5.6 22H2.5l7.3-8.4L1.8 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z" />
       </svg>
     </a>
-    <button class="share-copy" type="button" data-copy-share-link={url}>
+    <button
+      class="share-copy share-icon-only"
+      type="button"
+      data-copy-share-link={url}
+      aria-label="Copy link"
+      title="Copy link"
+    >
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="M8 3h10a2 2 0 0 1 2 2v12h-2V5H8V3Zm-2 4h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v10h10V9H6Z" />
       </svg>
