@@ -2186,6 +2186,9 @@ input:focus-visible {
     display: none;
     flex-direction: column;
     width: 100%;
+    max-height: calc(100dvh - 50px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: #fff;
     border-top: 1px solid var(--line);
   }
@@ -2308,6 +2311,9 @@ input:focus-visible {
     flex-basis: 100%;
     flex-direction: column;
     width: 100%;
+    max-height: calc(100dvh - 50px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: #fff;
     border-top: 1px solid var(--line);
   }

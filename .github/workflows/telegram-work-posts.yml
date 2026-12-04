@@ -1,0 +1,67 @@
+name: Share SSEGU Work posts on Telegram
+
+on:
+  schedule:
+    # GitHub cron uses UTC: 06:00 and 08:00 in Uganda/Kenya (EAT, UTC+3).
+    - cron: '0 3 * * *'
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+    inputs:
+      post:
+        description: Which Work content to share
+        type: choice
+        options:
+          - both
+          - jobs
+          - articles
+        default: both
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-work-posts
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository and posting history
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Post a job
+        if: (github.event_name == 'schedule' && github.event.schedule == '0 3 * * *') || (github.event_name == 'workflow_dispatch' && (inputs.post == 'jobs' || inputs.post == 'both'))
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/post-work-to-telegram.mjs jobs
+
+      - name: Post a work article
+        if: (github.event_name == 'schedule' && github.event.schedule == '0 5 * * *') || (github.event_name == 'workflow_dispatch' && (inputs.post == 'articles' || inputs.post == 'both'))
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/post-work-to-telegram.mjs articles
+
+      - name: Save posting history
+        if: always() && !cancelled()
+        run: |
+          git add .github/telegram-posting-state.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: update Telegram Work posting history"
+            git push
+          fi
