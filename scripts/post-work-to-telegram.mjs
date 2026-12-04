@@ -55,6 +55,9 @@ async function sendMessage(text) {
   });
   const result = await response.json().catch(() => ({}));
   if (!response.ok || !result.ok) {
+    if (response.status === 401) {
+      throw new Error('Telegram rejected the bot token (401 Unauthorized). Replace the TELEGRAM_BOT_TOKEN repository secret with the current token from BotFather.');
+    }
     throw new Error(`Telegram sendMessage failed (${response.status}): ${result.description ?? 'unknown error'}`);
   }
 }
