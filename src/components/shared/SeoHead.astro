@@ -46,6 +46,14 @@ const resolvedImage = image ? absoluteUrl(image) : undefined;
 <meta property="og:type" content={type} />
 <meta property="og:url" content={resolvedCanonical} />
 {resolvedImage && <meta property="og:image" content={resolvedImage} />}
+{resolvedImage?.endsWith('/uploads/ssegu-work-share.png') && (
+  <>
+    <meta property="og:image:secure_url" content={resolvedImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+  </>
+)}
 <meta name="twitter:card" content={resolvedImage ? 'summary_large_image' : 'summary'} />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
