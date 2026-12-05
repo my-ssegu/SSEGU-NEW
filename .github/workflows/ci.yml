@@ -42,6 +42,14 @@ jobs:
         working-directory: firimu-app
         run: bun run lint
 
+      - name: Install radio dependencies
+        working-directory: radio
+        run: npm install --ignore-scripts
+
+      - name: Type check radio app
+        working-directory: radio
+        run: npm run lint
+
       - name: Type check SSEGU site
         run: npm run check
 
