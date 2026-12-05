@@ -35,6 +35,7 @@ const nav = [
   { label: 'Technology', href: '/category/technology/', menu: true },
   { label: 'Education', href: '/category/education/', menu: true },
   { label: 'Lifestyle', href: '/category/lifestyle/', menu: true },
+  { label: 'Entertainment', href: '/category/entertainment/', menu: true },
   { label: 'Reviews', href: '/', menu: true },
   { label: 'Apps', href: '/apps/' },
 ];
@@ -117,17 +118,20 @@ const currentPath = Astro.url.pathname;
         </a>
         <div class="nav-dropdown">
           <div class="nav-dropdown-heading">
-            <a
-              class:list:active={currentPath.startsWith('/entertainment/') || ['/firimu/', '/games/', '/tv/', '/radio/'].some((path) => currentPath.startsWith(path))}
-              href="/entertainment/"
+            <button
+              class="nav-parent-toggle"
+              class:list:active={['/firimu/', '/games/', '/tv/', '/radio/'].some((path) =>
+                currentPath.startsWith(path),
+              )}
+              type="button"
+              aria-expanded="false"
+              aria-controls="media-submenu"
             >
-              Entertainment
-            </a>
-            <button class="nav-submenu-toggle" type="button" aria-expanded="false" aria-controls="entertainment-submenu" aria-label="Show Entertainment pages">
+              Media
               <span aria-hidden="true">⌄</span>
             </button>
           </div>
-          <div id="entertainment-submenu" class="nav-submenu" aria-label="Entertainment pages">
+          <div id="media-submenu" class="nav-submenu" aria-label="Media pages">
             <a href="/firimu/">Firimu</a>
             <a href="/games/">Games</a>
             <a href="/tv/">Live TV</a>
@@ -216,15 +220,12 @@ const currentPath = Astro.url.pathname;
 
     const menuButton = document.querySelector('.menu-toggle');
     const nav = document.querySelector('#primary-nav');
-    const entertainmentMenu = document.querySelector('.nav-dropdown');
-    const entertainmentToggle = document.querySelector('.nav-submenu-toggle');
-    const entertainmentSubmenu = document.querySelector('.nav-submenu');
-    entertainmentToggle?.addEventListener('click', () => {
-      const open = entertainmentToggle.getAttribute('aria-expanded') === 'true';
-      entertainmentToggle.setAttribute('aria-expanded', String(!open));
-      entertainmentToggle.setAttribute('aria-label', open ? 'Show Entertainment pages' : 'Hide Entertainment pages');
-      entertainmentMenu?.classList.toggle('is-open', !open);
-      if (entertainmentSubmenu) entertainmentSubmenu.hidden = open;
+    const mediaMenu = document.querySelector('.nav-dropdown');
+    const mediaToggle = document.querySelector('.nav-parent-toggle');
+    mediaToggle?.addEventListener('click', () => {
+      const open = mediaToggle.getAttribute('aria-expanded') === 'true';
+      mediaToggle.setAttribute('aria-expanded', String(!open));
+      mediaMenu?.classList.toggle('is-open', !open);
     });
     menuButton?.addEventListener('click', () => {
       const open = menuButton.getAttribute('aria-expanded') === 'true';

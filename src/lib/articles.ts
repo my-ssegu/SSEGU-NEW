@@ -29,6 +29,7 @@ export const categories = [
   'technology',
   'education',
   'lifestyle',
+  'entertainment',
   'reviews',
   'travel',
   'sports',
@@ -151,6 +152,19 @@ const categorySignals: Record<string, string[]> = {
 };
 
 const ignoredTags = new Set(['ssegu', 'bbc', 'facebook', 'twitter', 'youtube']);
+const entertainmentTagSignals = [
+  'entertainment',
+  'celebrity',
+  'gossip',
+  'music',
+  'film',
+  'movie',
+  'television',
+  'tv',
+  'radio',
+  'game',
+  'concert',
+];
 
 function cleanText(value: string) {
   return value
@@ -276,7 +290,16 @@ async function getAllPublishedArticles() {
 export async function getPublishedArticles(category?: string) {
   const allArticles = await getAllPublishedArticles();
   return [...allArticles]
-    .filter((article) => !category || article.categories.includes(category))
+    .filter((article) => {
+      if (!category) return true;
+      if (category === 'entertainment') {
+        return article.tags.some((tag) => {
+          const normalizedTag = tag.toLowerCase();
+          return entertainmentTagSignals.some((signal) => normalizedTag.includes(signal));
+        });
+      }
+      return article.categories.includes(category);
+    })
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }
 
