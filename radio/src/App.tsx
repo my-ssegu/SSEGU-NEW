@@ -13,6 +13,41 @@ import { RecentView } from './components/RecentView.tsx';
 import { LegalPageView } from './components/LegalPageView.tsx';
 import type { CountrySummary, RadioStation } from './types.ts';
 
+
+function TopAd() {
+  useEffect(() => {
+    const scriptUrl = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7777536386845474';
+    if (!document.querySelector(`script[src="${scriptUrl}"]`)) {
+      const script = document.createElement('script');
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.src = scriptUrl;
+      document.head.appendChild(script);
+    }
+
+    try {
+      const adsWindow = window as Window & { adsbygoogle?: unknown[] };
+      adsWindow.adsbygoogle = adsWindow.adsbygoogle || [];
+      adsWindow.adsbygoogle.push({});
+    } catch (error) {
+      console.error('AdSense ad could not be initialized', error);
+    }
+  }, []);
+
+  return (
+    <div className="w-full max-w-5xl mx-auto px-4 sm:px-6 pt-4" aria-label="Advertisement">
+      <ins
+        className="adsbygoogle"
+        style={{ display: 'block' }}
+        data-ad-client="ca-pub-7777536386845474"
+        data-ad-slot="9970802556"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
+    </div>
+  );
+}
+
 function SseguApp() {
   const { playStation } = usePlayer();
   const [path, setPath] = useState<string>(() => window.location.pathname.replace(/^\/radio/, '') || '/');
@@ -195,6 +230,7 @@ function SseguApp() {
           globalSearch={globalSearch}
           onGlobalSearch={setGlobalSearch}
         />
+        <TopAd />
         <div className="flex-1">{renderRoute()}</div>
         <Footer navigate={navigate} />
       </div>
