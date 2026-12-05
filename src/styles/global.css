@@ -3015,6 +3015,13 @@ input:focus-visible {
 }
 
 @media (max-width: 850px) {
+  .nav-wrap,
+  .nav-inner,
+  .primary-nav {
+    height: auto;
+    overflow: visible;
+  }
+
   .nav-dropdown {
     width: 100%;
   }
