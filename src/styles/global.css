@@ -3030,12 +3030,15 @@ input:focus-visible {
   .nav-parent-toggle {
     display: inline-flex;
     width: 100%;
+    min-height: 46px;
+    padding: 0.8rem 1rem;
     align-items: center;
     justify-content: space-between;
     border: 0;
     background: transparent;
     color: var(--indigo);
-    font-size: 1.25rem;
+    font-size: 0.88rem;
+    font-weight: 700;
   }
 
   .nav-parent-toggle span {
