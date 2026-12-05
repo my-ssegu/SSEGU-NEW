@@ -1,6 +1,10 @@
 # Telegram posting for SSEGU Work
 
-The `Share SSEGU Work posts on Telegram` GitHub Actions workflow posts one eligible job at 06:00 EAT and one published Work article at 08:00 EAT each day. GitHub Actions cron runs in UTC, so the workflow uses 03:00 and 05:00 UTC. GitHub may start scheduled workflows a little after the requested time.
+The `Share SSEGU Work posts on Telegram` workflow has six daily posting slots. Jobs run at 06:00, 12:00 and 18:00 EAT; articles run at 08:00, 14:00 and 20:00 EAT. The content types never post at the same time. GitHub Actions cron uses UTC (jobs at 03:00, 09:00 and 15:00; articles at 05:00, 11:00 and 17:00 UTC); scheduled runs may start a little late.
+
+Each job slot can publish up to ten regular jobs, for a maximum of 30 regular jobs per day across all three slots. The selection draws from all eligible active job sources and countries, prioritizes newly collected listings, and then fills from other available jobs. Expiring-soon jobs are a separate stream and do not use the regular-job quota. Jobs are not repeated after posting. Expiring jobs are posted once as they enter the seven-day deadline window.
+
+Each article slot can publish up to ten published Work articles, with a maximum of 30 articles per day across all three slots. Selection favors newer articles while spreading posts across available categories. An article is not repeated within 21 days; the fourth week can therefore begin rotating through articles posted during the first week. Each article post includes its feature image, title, excerpt (or meta description), and article link.
 
 Before enabling it, add these repository secrets under **Settings → Secrets and variables → Actions**:
 
@@ -9,8 +13,6 @@ Before enabling it, add these repository secrets under **Settings → Secrets an
 
 Add the bot to the channel as an administrator with permission to post. The workflow reads jobs from `src/data/snapshots/jobs.json` and published articles from `src/content/work-articles`. It ignores expired or permission-restricted jobs. Job links and article links point to the SSEGU Work site.
 
-At 06:00 EAT, the workflow posts every newly collected eligible job as a **Fresh Opportunity**, then any not-yet-posted jobs expiring within the next seven days, then up to ten randomly selected, unposted, non-remote Uganda jobs from Work.co.ug. It keeps each job to one post across these groups and future runs. On the first run after this batch behavior is enabled, it records the existing inventory as a baseline to avoid flooding the channel with historical listings. Each job post uses the Work job sharing image (`/uploads/ssegu-work-share.png`) with its title, employer, location, a short summary and a link to the job page.
+On its first run, the workflow records the current job inventory as a baseline to avoid labeling historical listings as newly collected. Posting history is stored in `.github/telegram-posting-state.json` and committed by the workflow, so it needs repository `contents: write` permission.
 
-Article posts use each article's feature image, title, short summary and a link to the article page; they rotate through published Work articles and do not repeat the same article within 21 days. Posting history is stored in `.github/telegram-posting-state.json` and committed by the workflow, so the workflow needs repository `contents: write` permission.
-
-Use **Actions → Share SSEGU Work posts on Telegram → Run workflow** to send a job, an article, or both manually.
+Use **Actions → Share SSEGU Work posts on Telegram → Run workflow** to send jobs, articles, or both manually.

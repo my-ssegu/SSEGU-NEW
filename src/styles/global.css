@@ -275,6 +275,32 @@ input:focus-visible {
   display: flex;
   align-items: stretch;
 }
+.nav-dropdown {
+  position: relative;
+}
+.nav-submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 30;
+  display: none;
+  min-width: 12rem;
+  padding: 0.35rem 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--purple);
+  box-shadow: 0 8px 20px rgb(20 10 40 / 14%);
+}
+.nav-dropdown:hover .nav-submenu,
+.nav-dropdown:focus-within .nav-submenu {
+  display: block;
+}
+.nav-submenu a {
+  display: flex;
+  min-height: 42px;
+  padding: 0.7rem 1rem;
+  white-space: nowrap;
+}
 .primary-nav a,
 .nav-placeholder,
 .menu-toggle {
@@ -2194,6 +2220,23 @@ input:focus-visible {
   }
   .primary-nav.is-open {
     display: flex;
+  }
+  .nav-dropdown {
+    width: 100%;
+  }
+  .nav-submenu {
+    position: static;
+    display: block;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    border-left: 2px solid var(--purple);
+    box-shadow: none;
+    margin-left: 1rem;
+  }
+  .nav-submenu a {
+    min-height: 40px;
+    padding-left: 1.5rem;
   }
   .nav-inner {
     height: auto;

@@ -115,12 +115,21 @@ const currentPath = Astro.url.pathname;
         <a class="nav-work" href="/work/">
           Jobs
         </a>
-        <a href="/firimu/">Firimu</a>
-        <a href="/games/">Games</a>
-        <a class="nav-live-tv" href="/tv/">
-          <span aria-hidden="true">●</span> Live TV
-        </a>
-        <a href="/radio/">Radio</a>
+        <div class="nav-dropdown">
+          <a
+            class:list:active={currentPath.startsWith('/entertainment/') || ['/firimu/', '/games/', '/tv/', '/radio/'].some((path) => currentPath.startsWith(path))}
+            href="/entertainment/"
+            aria-haspopup="true"
+          >
+            Entertainment <span class="nav-caret" aria-hidden="true">⌄</span>
+          </a>
+          <div class="nav-submenu" aria-label="Entertainment pages">
+            <a href="/firimu/">Firimu</a>
+            <a href="/games/">Games</a>
+            <a href="/tv/">Live TV</a>
+            <a href="/radio/">Radio</a>
+          </div>
+        </div>
       </nav>
     </div>
   </div>

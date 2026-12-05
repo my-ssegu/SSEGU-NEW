@@ -1,7 +1,6 @@
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { randomInt } from 'node:crypto';
 import { parse as parseYaml } from 'yaml';
 
 const kind = process.argv[2];
@@ -26,12 +25,16 @@ state.articleHistory ??= [];
 state.lastArticleSlug ??= null;
 
 function kampalaDate() {
+  return kampalaDateFor(new Date());
+}
+
+function kampalaDateFor(date) {
   const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Africa/Kampala',
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
-  }).formatToParts(new Date());
+  }).formatToParts(date);
   return Object.fromEntries(parts.map(({ type, value }) => [type, value]));
 }
 
@@ -71,15 +74,6 @@ async function sendTelegram(method, payload) {
 
 async function saveState() {
   await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`);
-}
-
-function shuffle(values) {
-  const shuffled = [...values];
-  for (let index = shuffled.length - 1; index > 0; index -= 1) {
-    const swap = randomInt(index + 1);
-    [shuffled[index], shuffled[swap]] = [shuffled[swap], shuffled[index]];
-  }
-  return shuffled;
 }
 
 const wait = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
@@ -122,27 +116,38 @@ if (kind === 'jobs') {
     .sort((a, b) => a.deadlineAt.localeCompare(b.deadlineAt));
   for (const job of expiringJobs) selectedUrls.add(job.canonicalUrl);
 
-  const localJobs = shuffle(eligibleJobs.filter((job) =>
-    job.sourceId === 'workco-uganda' &&
-    job.country === 'UG' &&
-    !/remote/i.test(`${job.workMode ?? ''} ${job.location ?? ''}`) &&
-    !alreadyPosted.has(job.canonicalUrl) &&
-    !selectedUrls.has(job.canonicalUrl),
-  )).slice(0, 10);
+  const todaysStandardPosts = (state.jobHistory ?? []).filter((entry) =>
+    entry.type === 'standard' && kampalaDateFor(entry.postedAt) === today,
+  );
+  const standardCapacity = Math.max(0, 30 - todaysStandardPosts.length);
+  const standardCandidates = [
+    ...freshJobs.map((job) => ({ job, label: '🆕 FRESH OPPORTUNITY' })),
+    ...eligibleJobs.filter((job) => !alreadyPosted.has(job.canonicalUrl) && !selectedUrls.has(job.canonicalUrl))
+      .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
+      .map((job) => ({ job, label: '💼 JOB OPPORTUNITY' })),
+  ];
+  const standardJobs = [];
+  const standardSeen = new Set();
+  for (const candidate of standardCandidates) {
+    if (standardSeen.has(candidate.job.canonicalUrl)) continue;
+    standardSeen.add(candidate.job.canonicalUrl);
+    if (standardJobs.length >= Math.min(10, standardCapacity)) break;
+    standardJobs.push(candidate);
+  }
 
   const groups = [
-    { label: '🆕 FRESH OPPORTUNITY', jobs: freshJobs },
-    { label: '⏳ EXPIRING SOON', jobs: expiringJobs },
-    { label: '🇺🇬 UGANDA LOCAL OPPORTUNITY · WORK.CO.UG', jobs: localJobs },
+    { type: 'standard', jobs: standardJobs },
+    { type: 'expiring', jobs: expiringJobs.map((job) => ({ job, label: '⏳ EXPIRING SOON' })) },
   ];
   let sentCount = 0;
   for (const group of groups) {
-    for (const job of group.jobs) {
+    for (const item of group.jobs) {
       if (sentCount) await wait(3_100);
+      const { job, label } = item;
       const url = `https://ssegu.com/work/jobs/${encodeURIComponent(job.slug)}/`;
       const summary = htmlToText(job.permittedExcerpt ?? job.description ?? '').slice(0, 260);
       const caption = [
-        group.label,
+        label,
         `💼 ${job.title}`,
         `${job.employer} · ${job.location}`,
         summary,
@@ -156,10 +161,12 @@ if (kind === 'jobs') {
         caption,
       });
       alreadyPosted.add(job.canonicalUrl);
+      state.jobHistory ??= [];
+      state.jobHistory.push({ url: job.canonicalUrl, type: group.type, postedAt: new Date().toISOString() });
       state.postedJobs = [...alreadyPosted];
       await saveState();
       sentCount += 1;
-      console.log(`Posted ${group.label}: ${job.slug}`);
+      console.log(`Posted ${label}: ${job.slug}`);
     }
   }
 
@@ -168,7 +175,7 @@ if (kind === 'jobs') {
   await saveState();
 
   if (sentCount) {
-    console.log(`Posted ${freshJobs.length} fresh, ${expiringJobs.length} expiring soon, and ${localJobs.length} randomly selected local Work.co.ug jobs.`);
+    console.log(`Posted ${standardJobs.length} regular jobs and ${expiringJobs.length} expiring-soon jobs.`);
   } else {
     console.log('No eligible unposted jobs found for today.');
   }
@@ -189,6 +196,8 @@ if (kind === 'articles') {
       title: htmlToText(frontmatter.title),
       excerpt: htmlToText(frontmatter.metaDescription ?? frontmatter.excerpt ?? ''),
       image: frontmatter.image ?? '/uploads/article-technology.webp',
+      categories: Array.isArray(frontmatter.categories) ? frontmatter.categories : [],
+      publishedAt: String(frontmatter.publishedAt ?? ''),
     });
   }
 
@@ -197,12 +206,22 @@ if (kind === 'articles') {
     (entry) => entry.slug && Date.parse(entry.postedAt) >= cutoff,
   );
   const recent = new Set(state.articleHistory.map((entry) => entry.slug));
-  const ordered = articles.sort((a, b) => a.slug.localeCompare(b.slug));
+  const todaysArticles = state.articleHistory.filter((entry) => kampalaDateFor(entry.postedAt) === today);
+  const articleCapacity = Math.max(0, 30 - todaysArticles.length);
+  const ordered = articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug));
   const lastIndex = ordered.findIndex((article) => article.slug === state.lastArticleSlug);
   const rotated = [...ordered.slice(lastIndex + 1), ...ordered.slice(0, lastIndex + 1)];
-  const article = rotated.find((candidate) => !recent.has(candidate.slug));
+  const unseen = rotated.filter((candidate) => !recent.has(candidate.slug));
+  const selected = [];
+  const seenCategories = new Set();
+  while (selected.length < Math.min(10, articleCapacity) && unseen.length) {
+    const index = unseen.findIndex((candidate) => candidate.categories.every((category) => !seenCategories.has(category)));
+    const [article] = unseen.splice(index < 0 ? 0 : index, 1);
+    selected.push(article);
+    for (const category of article.categories) seenCategories.add(category);
+  }
 
-  if (article) {
+  for (const article of selected) {
     const url = `https://ssegu.com/work/career-advice/${encodeURIComponent(article.slug)}/`;
     const caption = [
       `📚 ${article.title}`,
@@ -216,11 +235,14 @@ if (kind === 'articles') {
     await sendTelegram('sendPhoto', { photo: imageUrl, caption });
     state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
     state.lastArticleSlug = article.slug;
+    // Keep history current during this batch so one article cannot be selected twice.
+    if (!state.articleHistory.some((entry) => entry.slug === article.slug)) {
+      state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
+    }
     changed = true;
     console.log(`Posted work article: ${article.slug}`);
-  } else {
-    console.log('No work article is eligible for rotation yet (21-day repeat interval).');
   }
+  if (!selected.length) console.log('No work articles are eligible for rotation yet (21-day repeat interval).');
 }
 
 if (changed) {
