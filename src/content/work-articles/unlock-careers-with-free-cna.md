@@ -1,5 +1,5 @@
 ---
-title: 'Unlock Careers with Free CNA Certification Online | SSEGU'
+title: 'Unlock Careers with Free CNA Certification Online'
 slug: unlock-careers-with-free-cna
 excerpt: 'Embark on a transformative journey into the healthcare sector by leveraging free online CNA certification courses to jumpstart your career. Exploring the Wor...'
 author: editorial-desk

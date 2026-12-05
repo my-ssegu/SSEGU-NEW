@@ -1,5 +1,5 @@
 ---
-title: 'Move Abroad WITHOUT a JOB offer (OPPORTUNITY CARD VISA) | EASIEST ROUTE TO GERMANY 2026 | ssegu | SSEGU'
+title: 'Move Abroad WITHOUT a JOB offer (OPPORTUNITY CARD VISA) | EASIEST ROUTE TO GERMANY 2026'
 slug: move-abroad-without-job-offer
 excerpt: 'Are you considering moving to germany? This video breaks down Germany'
 author: editorial-desk

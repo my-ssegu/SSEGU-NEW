@@ -1,5 +1,5 @@
 ---
-title: 'Factory Jobs With Visa Sponsorship for Foreign Workers | SSEGU'
+title: 'Factory Jobs With Visa Sponsorship for Foreign Workers'
 slug: factory-jobs-with-visa-sponsorship-for
 excerpt: 'This guide explains which countries are hiring, what factory jobs qualify, how visa sponsorship works, salary expectations, and how to apply so you ge'
 author: editorial-desk

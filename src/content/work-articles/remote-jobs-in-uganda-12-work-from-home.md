@@ -1,5 +1,5 @@
 ---
-title: 'Remote Jobs in Uganda: 12 Work From Home Jobs for Ugandans in 2026 | SSEGU'
+title: 'Remote Jobs in Uganda: 12 Work From Home Jobs for Ugandans in 2026'
 slug: remote-jobs-in-uganda-12-work-from-home
 excerpt: 'Looking for remote jobs in Uganda? Here are 12 realistic work from home jobs Ugandans can do, where to find them, and how to avoid online job scams.'
 author: editorial-desk

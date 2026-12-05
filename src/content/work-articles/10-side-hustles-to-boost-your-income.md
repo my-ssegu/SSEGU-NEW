@@ -1,5 +1,5 @@
 ---
-title: '10 Side Hustles to Boost Your Income | SSEGU'
+title: '10 Side Hustles to Boost Your Income'
 slug: 10-side-hustles-to-boost-your-income
 excerpt: 'The gig economy offers numerous opportunities to earn extra income. With platforms like Uber, Lyft, and TaskRabbit, you can work flexible hours and ch'
 author: editorial-desk

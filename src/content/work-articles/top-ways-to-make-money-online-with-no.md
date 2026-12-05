@@ -1,5 +1,5 @@
 ---
-title: 'Top Ways to Make Money Online with No Investment | SSEGU'
+title: 'Top Ways to Make Money Online with No Investment'
 slug: top-ways-to-make-money-online-with-no
 excerpt: 'Top Ways to Make Money Online with No Investment,'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'I get clicks for my affiliate links but no sales. Why? | SSEGU'
+title: 'I get clicks for my affiliate links but no sales. Why?'
 slug: i-get-clicks-for-my-affiliate-links-but
 excerpt: 'To understand why you are getting clicks for your affiliate links but not seeing any sales, it is important to first understand your audience. Your au'
 author: editorial-desk

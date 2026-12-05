@@ -1,5 +1,5 @@
 ---
-title: 'Amazon Career Opportunities - How to find and apply for jobs at Amazon. | SSEGU'
+title: 'Amazon Career Opportunities - How to find and apply for jobs at Amazon.'
 slug: amazon-career-opportunities-how-to-find
 excerpt: 'Exploring Amazon'
 author: editorial-desk

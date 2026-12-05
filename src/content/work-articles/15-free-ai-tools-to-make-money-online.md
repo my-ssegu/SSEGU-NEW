@@ -1,5 +1,5 @@
 ---
-title: '15 Free AI Tools To Make Money Online With Zero Experience | SSEGU'
+title: '15 Free AI Tools To Make Money Online With Zero Experience'
 slug: 15-free-ai-tools-to-make-money-online
 excerpt: 'You do not need a degree. You do not need money. You do not need experience. In 2027, you need 1 thing: AI + action. AI will do 80% of the work. You'
 author: editorial-desk

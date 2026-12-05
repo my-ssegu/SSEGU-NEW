@@ -1,5 +1,5 @@
 ---
-title: 'The Ultimate Step-by-Step Guide to Monetize Your Social Media Platforms – No Experience or Investment Needed! | SSEGU'
+title: 'The Ultimate Step-by-Step Guide to Monetize Your Social Media Platforms – No Experience or Investment Needed!'
 slug: make-money-watching-youtube-videos-in
 excerpt: 'Are you spending hours scrolling through your social media feed? What if I told you that instead of just consuming content, you could actually earn'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Future-Proof Your Marketing Career: Skills Needed in the Age of AI and Automation | SSEGU'
+title: 'Future-Proof Your Marketing Career: Skills Needed in the Age of AI and Automation'
 slug: future-proof-your-marketing-career
 excerpt: 'In this digital era, it'
 author: editorial-desk

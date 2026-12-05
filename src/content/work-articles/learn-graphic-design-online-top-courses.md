@@ -1,5 +1,5 @@
 ---
-title: 'Learn Graphic Design Online: Top Courses for Every Skill Level | SSEGU'
+title: 'Learn Graphic Design Online: Top Courses for Every Skill Level'
 slug: learn-graphic-design-online-top-courses
 excerpt: 'If you'
 author: editorial-desk

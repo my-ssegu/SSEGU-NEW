@@ -1,5 +1,5 @@
 ---
-title: 'Warehouse Jobs With Visa Sponsorship for Foreign Workers: Complete Guide | SSEGU'
+title: 'Warehouse Jobs With Visa Sponsorship for Foreign Workers: Complete Guide'
 slug: warehouse-jobs-with-visa-sponsorship
 excerpt: 'For international job seekers, the biggest advantage is the possibility of finding an employer willing to sponsor a work visa or provide assistance wi'
 author: editorial-desk

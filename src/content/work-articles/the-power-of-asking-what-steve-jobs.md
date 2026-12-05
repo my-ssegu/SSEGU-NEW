@@ -1,5 +1,5 @@
 ---
-title: 'The Power of Asking: What Steve Jobs Taught Us About Opportunity | SSEGU'
+title: 'The Power of Asking: What Steve Jobs Taught Us About Opportunity'
 slug: the-power-of-asking-what-steve-jobs
 excerpt: 'Introduction to the Concept of Asking Success in any endeavor is frequently perceived as a function of intelligence, diligent work, or financial backing. How...'
 author: editorial-desk

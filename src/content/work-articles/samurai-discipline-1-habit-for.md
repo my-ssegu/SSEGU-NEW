@@ -1,5 +1,5 @@
 ---
-title: 'Samurai Discipline: The #1 Habit For Consistent Freelance Income in 2027 | SSEGU'
+title: 'Samurai Discipline: The #1 Habit For Consistent Freelance Income in 2027'
 slug: samurai-discipline-1-habit-for
 excerpt: 'Most freelancers have feast or famine income. $8k one month, $0 the next. Not because they lack skill. Because they lack discipline.'
 author: editorial-desk

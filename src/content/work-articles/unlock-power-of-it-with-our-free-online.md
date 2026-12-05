@@ -1,5 +1,5 @@
 ---
-title: 'Unlock the power of IT with our free online course on the ITIL framework! 🖥️ | SSEGU'
+title: 'Unlock the power of IT with our free online course on the ITIL framework! 🖥️'
 slug: unlock-power-of-it-with-our-free-online
 excerpt: 'ITIL framework, IT service management, online course, ITIL certification, information technology, IT skills, professional development, digital transf'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Effective Communication Skills for Success: A Complete Guide to Improving Personal and Professional Relationships | SSEGU'
+title: 'Effective Communication Skills for Success: A Complete Guide to Improving Personal and Professional Relationships'
 slug: effective-communication-skills-for
 excerpt: 'This comprehensive guide explores the essential communication skills you need for success, practical techniques to improve your conversations, common'
 author: editorial-desk

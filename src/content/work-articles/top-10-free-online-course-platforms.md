@@ -1,5 +1,5 @@
 ---
-title: 'Top 10 Free Online Course Platforms | SSEGU'
+title: 'Top 10 Free Online Course Platforms'
 slug: top-10-free-online-course-platforms
 excerpt: 'Here are the top 10 platforms where you can find free courses, including niche offerings like Discudemy free courses and free online CNA courses with'
 author: editorial-desk

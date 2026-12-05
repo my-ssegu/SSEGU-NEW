@@ -1,5 +1,5 @@
 ---
-title: 'Hunt for Socialite Don Chris, The Man Behind a Massive Job Scam | SSEGU'
+title: 'Hunt for Socialite Don Chris, The Man Behind a Massive Job Scam'
 slug: hunt-for-socialite-don-chris-man-behind
 excerpt: 'Kampala’s well-known socialite, Christian Asiimwe, affectionately called Don Chris, is currently on the run after being accused of defrauding over 100'
 author: editorial-desk

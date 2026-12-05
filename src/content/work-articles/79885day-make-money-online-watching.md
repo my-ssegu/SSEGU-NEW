@@ -1,5 +1,5 @@
 ---
-title: '$798.85/Day: How to Make Money Online WATCHING YouTube Videos (No Website or Affiliate Marketing Needed) | SSEGU'
+title: '$798.85/Day: How to Make Money Online WATCHING YouTube Videos (No Website or Affiliate Marketing Needed)'
 slug: 79885day-make-money-online-watching
 excerpt: 'Can you imagine making nearly $800 a day just by watching YouTube videos? Yes! It sounds too good to be true, but in 2024, it’s entirely possible –'
 author: editorial-desk

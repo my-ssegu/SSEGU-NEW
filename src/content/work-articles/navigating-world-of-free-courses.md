@@ -1,5 +1,5 @@
 ---
-title: 'Navigating the World of Free Courses | SSEGU'
+title: 'Navigating the World of Free Courses'
 slug: navigating-world-of-free-courses
 excerpt: 'The digital revolution has made education more accessible than ever before. With a plethora of free courses available online, you can now enhance your skills...'
 author: editorial-desk

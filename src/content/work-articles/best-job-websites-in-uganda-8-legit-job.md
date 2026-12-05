@@ -1,5 +1,5 @@
 ---
-title: 'Best Job Websites in Uganda: 8 Legit Job Sites to Find Work in 2026 | SSEGU'
+title: 'Best Job Websites in Uganda: 8 Legit Job Sites to Find Work in 2026'
 slug: best-job-websites-in-uganda-8-legit-job
 excerpt: 'Here are the best job websites for private, NGO, government, graduate and professional jobs, plus tips for avoiding recruitment scams'
 author: editorial-desk

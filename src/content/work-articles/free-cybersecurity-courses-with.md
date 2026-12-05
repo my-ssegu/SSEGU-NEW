@@ -1,5 +1,5 @@
 ---
-title: 'Free Cybersecurity Courses With Certificates | SSEGU'
+title: 'Free Cybersecurity Courses With Certificates'
 slug: free-cybersecurity-courses-with
 excerpt: 'The good news is that you do not always need to spend thousands of dollars to begin learning cybersecurity. Several reputable organizations provide fr'
 author: editorial-desk

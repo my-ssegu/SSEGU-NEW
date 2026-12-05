@@ -1,5 +1,5 @@
 ---
-title: 'Cleaner Jobs With Visa Sponsorship for Foreign Workers | SSEGU'
+title: 'Cleaner Jobs With Visa Sponsorship for Foreign Workers'
 slug: cleaner-jobs-with-visa-sponsorship-for
 excerpt: 'If you are hardworking, reliable, and have experience in housekeeping, janitorial, or commercial cleaning, you can legally work abroad with full visa'
 author: editorial-desk

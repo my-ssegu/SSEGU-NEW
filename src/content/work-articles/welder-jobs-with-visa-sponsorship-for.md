@@ -1,5 +1,5 @@
 ---
-title: 'Welder Jobs With Visa Sponsorship for Foreign Workers | SSEGU'
+title: 'Welder Jobs With Visa Sponsorship for Foreign Workers'
 slug: welder-jobs-with-visa-sponsorship-for
 excerpt: 'If you have experience in MIG, TIG, Stick, or pipe welding, you can legally work abroad with full visa support. Many employers will handle your work p'
 author: editorial-desk

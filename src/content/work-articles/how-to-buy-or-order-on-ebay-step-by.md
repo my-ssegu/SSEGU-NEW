@@ -1,5 +1,5 @@
 ---
-title: 'How To Buy Or Order On eBay: Step-by-Step Guide for Beginners those is #Ug | SSEGU'
+title: 'How To Buy Or Order On eBay: Step-by-Step Guide for Beginners those is #Ug'
 slug: how-to-buy-or-order-on-ebay-step-by
 excerpt: 'How To Buy Or Order On eBay: Step-by-Step Guide for Beginners eBay is one of the world'
 author: editorial-desk

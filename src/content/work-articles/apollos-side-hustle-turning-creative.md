@@ -1,5 +1,5 @@
 ---
-title: 'Apollo’s Side Hustle: Turning Creative Skills Into Online Income in 2027 | SSEGU'
+title: 'Apollo’s Side Hustle: Turning Creative Skills Into Online Income in 2027'
 slug: apollos-side-hustle-turning-creative
 excerpt: 'This is your Apollo’s Side Hustle guide. Learn how to turn your creative skills into real online income using tools that are free and clients who are'
 author: editorial-desk

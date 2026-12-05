@@ -1,5 +1,5 @@
 ---
-title: 'Israel Sharpens Combat Skills in Lebanon Drill: Ready for Any Challenge | SSEGU'
+title: 'Israel Sharpens Combat Skills in Lebanon Drill: Ready for Any Challenge'
 slug: israel-sharpens-combat-skills-in
 excerpt: 'Ready for Any Challenge, Israel Northern Command, readiness drill, combat proficiency, Lebanon front, Israeli army, military exercises, defense strat'
 author: editorial-desk

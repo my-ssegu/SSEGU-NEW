@@ -1,5 +1,5 @@
 ---
-title: 'Free Financial Management Courses With Certificates | SSEGU'
+title: 'Free Financial Management Courses With Certificates'
 slug: free-financial-management-courses-with
 excerpt: 'The best part is you can learn financial management for free online and get a certificate to prove it. Top universities, Google, Coursera, edX, and fi'
 author: editorial-desk

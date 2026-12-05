@@ -1,5 +1,5 @@
 ---
-title: 'Benefits of Obtaining a Free Certification | SSEGU'
+title: 'Benefits of Obtaining a Free Certification'
 slug: benefits-of-obtaining-free-certification
 excerpt: 'Are you considering a career in spiritual coaching or counseling? If so, you may have come across the option of obtaining a free spiritual counselor certific...'
 author: editorial-desk

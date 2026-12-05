@@ -1,5 +1,5 @@
 ---
-title: 'How Remote Work is Redefining Team Collaboration in Marketing | SSEGU'
+title: 'How Remote Work is Redefining Team Collaboration in Marketing'
 slug: how-remote-work-is-redefining-team
 excerpt: 'In today'
 author: editorial-desk

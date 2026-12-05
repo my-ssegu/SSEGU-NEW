@@ -1,5 +1,5 @@
 ---
-title: 'Engineering Jobs With Visa Sponsorship for International Applicants | SSEGU'
+title: 'Engineering Jobs With Visa Sponsorship for International Applicants'
 slug: engineering-jobs-with-visa-sponsorship
 excerpt: 'Immigration rules also change regularly. For example, the UK'
 author: editorial-desk

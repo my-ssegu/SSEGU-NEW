@@ -1,5 +1,5 @@
 ---
-title: 'Highest-Paying Jobs in Uganda in 2026: Salaries & Careers | SSEGU'
+title: 'Highest-Paying Jobs in Uganda in 2026: Salaries & Careers'
 slug: highest-paying-jobs-in-uganda-in-2026
 excerpt: 'the highest-paying jobs in Uganda 2026, including medicine, technology, finance, engineering, law and management, + qualifications and salary factors'
 author: editorial-desk

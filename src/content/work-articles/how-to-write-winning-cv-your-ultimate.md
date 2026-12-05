@@ -1,5 +1,5 @@
 ---
-title: 'How to Write a Winning CV: Your Ultimate Guide to Landing Your Dream Job | SSEGU'
+title: 'How to Write a Winning CV: Your Ultimate Guide to Landing Your Dream Job'
 slug: how-to-write-winning-cv-your-ultimate
 excerpt: 'Struggling to write a winning CV for your Dream Job? Let us help you out by writing a stand-out professional CV for free'
 author: editorial-desk

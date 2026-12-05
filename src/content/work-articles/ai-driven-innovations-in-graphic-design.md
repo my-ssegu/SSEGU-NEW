@@ -1,5 +1,5 @@
 ---
-title: 'AI-Driven Innovations in Graphic Design for Freelancers | SSEGU'
+title: 'AI-Driven Innovations in Graphic Design for Freelancers'
 slug: ai-driven-innovations-in-graphic-design
 excerpt: 'Explore how AI is transforming the graphic design landscape and offering new opportunities for freelancers.'
 author: editorial-desk

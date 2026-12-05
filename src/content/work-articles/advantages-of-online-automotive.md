@@ -1,5 +1,5 @@
 ---
-title: 'Advantages of online automotive certification programs | SSEGU'
+title: 'Advantages of online automotive certification programs'
 slug: advantages-of-online-automotive
 excerpt: 'These online programs offer a flexible, cost-effective path to enhancing your skills. They cater to both novices and seasoned professionals, providing'
 author: editorial-desk

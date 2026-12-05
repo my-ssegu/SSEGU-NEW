@@ -1,5 +1,5 @@
 ---
-title: 'Navigating Online Course Accreditation | SSEGU'
+title: 'Navigating Online Course Accreditation'
 slug: navigating-online-course-accreditation
 excerpt: 'Unlock the secrets to selecting accredited online courses that elevate your education and career prospects. Deciphering the World of Online Course Accreditat...'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Top 10 Countries Offering Visa Sponsorship Jobs | SSEGU'
+title: 'Top 10 Countries Offering Visa Sponsorship Jobs'
 slug: top-10-countries-offering-visa
 excerpt: 'In an increasingly globalized world, the prospect of working abroad has become more appealing and accessible to many job seekers. Countries around the'
 author: editorial-desk

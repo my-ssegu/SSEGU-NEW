@@ -1,5 +1,5 @@
 ---
-title: 'Security Jobs With Visa Sponsorship for International Applicants | SSEGU'
+title: 'Security Jobs With Visa Sponsorship for International Applicants'
 slug: security-jobs-with-visa-sponsorship-for
 excerpt: 'If you have experience in security, policing, military, or customer service, you can legally work abroad with full visa support. This guide covers whi'
 author: editorial-desk

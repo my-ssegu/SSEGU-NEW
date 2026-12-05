@@ -1,5 +1,5 @@
 ---
-title: 'Farm and Agricultural Jobs With Visa Sponsorship | SSEGU'
+title: 'Farm and Agricultural Jobs With Visa Sponsorship'
 slug: farm-and-agricultural-jobs-with-visa
 excerpt: 'This guide covers which countries hire foreign farm workers, what jobs qualify, requirements, salary, how visa sponsorship works, and how to apply so'
 author: editorial-desk

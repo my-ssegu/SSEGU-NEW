@@ -1,5 +1,5 @@
 ---
-title: 'Unlock the power of ITIL with our FREE online course! 🖥️💡 | SSEGU'
+title: 'Unlock the power of ITIL with our FREE online course! 🖥️💡'
 slug: unlock-power-of-itil-with-our-free
 excerpt: 'In today'
 author: editorial-desk

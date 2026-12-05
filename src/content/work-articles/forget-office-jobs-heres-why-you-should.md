@@ -1,5 +1,5 @@
 ---
-title: 'Forget Office Jobs! Here’s Why You Should Invest in Agribusiness | SSEGU'
+title: 'Forget Office Jobs! Here’s Why You Should Invest in Agribusiness'
 slug: forget-office-jobs-heres-why-you-should
 excerpt: 'Why Youth in Uganda Should Invest in Agribusiness Let’s be honest—when most young Ugandans think about farming, the first thing that comes to mind is'
 author: editorial-desk

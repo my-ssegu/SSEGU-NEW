@@ -1,5 +1,5 @@
 ---
-title: '5 Ways to Make Money in 2026 (with AI) | ssegu | SSEGU'
+title: '5 Ways to Make Money in 2026 (with AI)'
 slug: 5-ways-to-make-money-in-2026-with-ai
 excerpt: 'Most people fail at making money with AI in 2026 because they pick the wrong path or stay stuck in build mode. I run a profitable AI business'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Working in Switzerland: A Practical Guide for Expats Seeking Jobs in 2026 | ssegu | SSEGU'
+title: 'Working in Switzerland: A Practical Guide for Expats Seeking Jobs in 2026'
 slug: working-in-switzerland-practical-guide
 excerpt: 'Switzerland remains one of the world’s most attractive destinations for skilled professionals. With competitive salaries, modern infrastructure, low u'
 author: editorial-desk

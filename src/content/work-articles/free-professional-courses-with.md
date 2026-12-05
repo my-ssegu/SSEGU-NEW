@@ -1,5 +1,5 @@
 ---
-title: 'Free Professional Courses With Certificates to Boost Your Career | SSEGU'
+title: 'Free Professional Courses With Certificates to Boost Your Career'
 slug: free-professional-courses-with
 excerpt: 'The fastest way to prove it is free professional courses with certificates. Google, Microsoft, Harvard, IBM, and top universities now offer free cours'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Optimizing Freelance Projects with AI-Powered Workflows | SSEGU'
+title: 'Optimizing Freelance Projects with AI-Powered Workflows'
 slug: optimizing-freelance-projects-with-ai
 excerpt: 'Once upon a time, in a bustling city filled with glimmering lights and endless possibilities, a freelance graphic designer named Emily found herself overwhel...'
 author: editorial-desk

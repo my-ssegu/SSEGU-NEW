@@ -1,5 +1,5 @@
 ---
-title: 'Top 5 Legitimate Ways to Make Money Online | SSEGU'
+title: 'Top 5 Legitimate Ways to Make Money Online'
 slug: top-5-legitimate-ways-to-make-money
 excerpt: 'Freelancing is a great way to earn real money online. With freelancing, you can offer your skills and services to clients all over the world. Whether'
 author: editorial-desk

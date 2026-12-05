@@ -1,5 +1,5 @@
 ---
-title: "Free Online IT Courses With Certificates: A Beginner's Guide | SSEGU"
+title: "Free Online IT Courses With Certificates: A Beginner's Guide"
 slug: free-online-it-courses-with
 excerpt: 'However, there is an important difference between a free course and a free certificate. Some platforms allow you to study course materials without pay'
 author: editorial-desk

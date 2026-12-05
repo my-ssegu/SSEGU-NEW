@@ -1,5 +1,5 @@
 ---
-title: 'Countries Offering Jobs With Visa Sponsorship for Foreign Workers | SSEGU'
+title: 'Countries Offering Jobs With Visa Sponsorship for Foreign Workers'
 slug: countries-offering-jobs-with-visa
 excerpt: 'This guide covers the top countries offering jobs with visa sponsorship for foreign workers, which industries are hiring, salary, requirements, and ho'
 author: editorial-desk

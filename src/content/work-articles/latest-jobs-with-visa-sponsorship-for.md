@@ -1,5 +1,5 @@
 ---
-title: 'Latest Jobs With Visa Sponsorship for International Applicants in 2026 | SSEGU'
+title: 'Latest Jobs With Visa Sponsorship for International Applicants in 2026'
 slug: latest-jobs-with-visa-sponsorship-for
 excerpt: 'Finding a job abroad is a major goal for many international applicants, but securing employment is only one part of the process. If you are not alread'
 author: editorial-desk

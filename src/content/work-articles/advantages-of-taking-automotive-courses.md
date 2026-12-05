@@ -1,5 +1,5 @@
 ---
-title: 'Advantages of Taking Automotive Courses Online | SSEGU'
+title: 'Advantages of Taking Automotive Courses Online'
 slug: advantages-of-taking-automotive-courses
 excerpt: 'The automotive industry is a dynamic and evolving field. To keep pace, continuous learning is essential. Online automotive courses have emerged as a popular ...'
 author: editorial-desk

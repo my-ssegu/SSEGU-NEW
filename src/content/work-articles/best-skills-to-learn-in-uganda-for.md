@@ -1,5 +1,5 @@
 ---
-title: 'Best Skills to Learn in Uganda for Online Jobs in 2026 | SSEGU'
+title: 'Best Skills to Learn in Uganda for Online Jobs in 2026'
 slug: best-skills-to-learn-in-uganda-for
 excerpt: 'the best skills to learn in Uganda for online jobs, including writing, WordPress, coding, digital marketing, design, data and virtual assistance'
 author: editorial-desk

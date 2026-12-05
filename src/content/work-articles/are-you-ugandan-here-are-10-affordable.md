@@ -1,5 +1,5 @@
 ---
-title: 'Are you Ugandan? Here are 10 Affordable Side Hustles you can Start on, Without Quiting your Job | SSEGU'
+title: 'Are you Ugandan? Here are 10 Affordable Side Hustles you can Start on, Without Quiting your Job'
 slug: are-you-ugandan-here-are-10-affordable
 excerpt: 'Bills, money, income...if you are a Ugandan out there, the necessity for money needs no explanation. I mean, there'
 author: editorial-desk

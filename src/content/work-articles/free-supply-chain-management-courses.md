@@ -1,5 +1,5 @@
 ---
-title: 'Free Supply Chain Management Courses With Certificates | SSEGU'
+title: 'Free Supply Chain Management Courses With Certificates'
 slug: free-supply-chain-management-courses
 excerpt: 'Every business in 2026 needs to be seen on social media. Brands are hiring social media marketers to grow on Instagram, TikTok, LinkedIn, YouTube, and'
 author: editorial-desk

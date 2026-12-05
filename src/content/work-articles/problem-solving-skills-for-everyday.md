@@ -1,5 +1,5 @@
 ---
-title: 'Problem-Solving Skills for Everyday Life: A Complete Guide to Making Better Decisions | SSEGU'
+title: 'Problem-Solving Skills for Everyday Life: A Complete Guide to Making Better Decisions'
 slug: problem-solving-skills-for-everyday
 excerpt: 'This beginner-friendly guide explains the importance of problem-solving, the essential steps involved, common mistakes to avoid, and practical techniq'
 author: editorial-desk

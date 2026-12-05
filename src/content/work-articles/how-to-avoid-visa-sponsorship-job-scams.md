@@ -1,5 +1,5 @@
 ---
-title: 'How to Avoid Visa Sponsorship Job Scams | SSEGU'
+title: 'How to Avoid Visa Sponsorship Job Scams'
 slug: how-to-avoid-visa-sponsorship-job-scams
 excerpt: 'In 2026, Google, Microsoft, Harvard, and top universities offer free online courses for beginners with no experience required. You get video lessons,'
 author: editorial-desk

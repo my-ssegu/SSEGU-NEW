@@ -1,5 +1,5 @@
 ---
-title: 'High-Paying Part-Time Jobs You Can Do from Anywhere | SSEGU'
+title: 'High-Paying Part-Time Jobs You Can Do from Anywhere'
 slug: high-paying-part-time-jobs-you-can-do
 excerpt: 'If you have excellent communication skills and enjoy helping others, remote customer service representative positions are a great option for high-payi'
 author: editorial-desk

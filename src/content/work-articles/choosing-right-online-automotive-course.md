@@ -1,5 +1,5 @@
 ---
-title: 'Choosing the Right Online Automotive Course | SSEGU'
+title: 'Choosing the Right Online Automotive Course'
 slug: choosing-right-online-automotive-course
 excerpt: 'The automotive industry is a vast and dynamic field, requiring a continuous learning curve for enthusiasts and professionals alike. With the advent of online...'
 author: editorial-desk

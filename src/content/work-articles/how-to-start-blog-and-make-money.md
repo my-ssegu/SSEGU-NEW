@@ -1,5 +1,5 @@
 ---
-title: 'How to Start a Blog and Make Money: A Complete Step-by-Step Guide | SSEGU'
+title: 'How to Start a Blog and Make Money: A Complete Step-by-Step Guide'
 slug: how-to-start-blog-and-make-money
 excerpt: 'Many beginners jump into blogging without a clear roadmap, only to quit after a few months when they do not see any traffic or revenue. Success does n'
 author: editorial-desk

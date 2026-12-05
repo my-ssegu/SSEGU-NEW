@@ -1,5 +1,5 @@
 ---
-title: 'Top online programs for automotive certification | SSEGU'
+title: 'Top online programs for automotive certification'
 slug: top-online-programs-for-automotive
 excerpt: 'automotive a/c certification online,automotive courses,automotive certification online,'
 author: editorial-desk

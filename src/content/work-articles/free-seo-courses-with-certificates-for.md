@@ -1,5 +1,5 @@
 ---
-title: 'Free SEO Courses With Certificates for Beginners | SSEGU'
+title: 'Free SEO Courses With Certificates for Beginners'
 slug: free-seo-courses-with-certificates-for
 excerpt: 'The best part is you can learn SEO for free online and get a certificate to prove it. Google, HubSpot, Semrush, and top universities now offer free SE'
 author: editorial-desk

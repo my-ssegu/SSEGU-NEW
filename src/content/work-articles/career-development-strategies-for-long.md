@@ -1,5 +1,5 @@
 ---
-title: 'Career Development Strategies for Long-Term Success: A Complete Guide to Building a Rewarding Career | SSEGU'
+title: 'Career Development Strategies for Long-Term Success: A Complete Guide to Building a Rewarding Career'
 slug: career-development-strategies-for-long
 excerpt: 'This comprehensive guide explores proven career development strategies that can help you build a fulfilling, stable, and successful professional life.'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: "I Thought Online Jobs Were Easy—Then I Got a Gig and It's not as Charming as i Believed | SSEGU"
+title: "I Thought Online Jobs Were Easy—Then I Got a Gig and It's not as Charming as i Believed"
 slug: i-thought-online-jobs-were-easythen-i
 excerpt: 'I still remember the first time I came across an ad for an online job.'
 author: editorial-desk

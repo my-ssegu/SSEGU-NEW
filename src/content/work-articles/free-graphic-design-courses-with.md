@@ -1,5 +1,5 @@
 ---
-title: 'Free Graphic Design Courses With Certificates | SSEGU'
+title: 'Free Graphic Design Courses With Certificates'
 slug: free-graphic-design-courses-with
 excerpt: 'Top platforms like Google, Adobe, Canva, Coursera, and LinkedIn now offer free graphic design courses with certificates. You can learn Photoshop, Illu'
 author: editorial-desk

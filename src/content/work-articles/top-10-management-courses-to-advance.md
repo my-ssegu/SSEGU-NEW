@@ -1,5 +1,5 @@
 ---
-title: 'Top 10 Management Courses to Advance Your Career | SSEGU'
+title: 'Top 10 Management Courses to Advance Your Career'
 slug: top-10-management-courses-to-advance
 excerpt: 'Strategic management,Management courses,Leadership skills,Project Management Professional (PMP),Digital marketing management,Career advancement, faceb'
 author: editorial-desk

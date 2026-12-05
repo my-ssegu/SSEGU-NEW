@@ -251,7 +251,7 @@ if (kind === 'articles') {
     if (frontmatter?.status !== 'published' || !frontmatter.slug || !frontmatter.title) continue;
     articles.push({
       slug: frontmatter.slug,
-      title: htmlToText(frontmatter.title),
+      title: htmlToText(frontmatter.title).replace(/\s*\|\s*SSEGU\s*$/i, ''),
       excerpt: htmlToText(frontmatter.metaDescription ?? frontmatter.excerpt ?? ''),
       image: frontmatter.image ?? '/uploads/article-technology.webp',
       categories: Array.isArray(frontmatter.categories) ? frontmatter.categories : [],

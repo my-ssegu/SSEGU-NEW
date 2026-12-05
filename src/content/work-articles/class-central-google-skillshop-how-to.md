@@ -1,5 +1,5 @@
 ---
-title: 'Class Central + Google Skillshop: How to Find 100% Free Courses With Certificates | SSEGU'
+title: 'Class Central + Google Skillshop: How to Find 100% Free Courses With Certificates'
 slug: class-central-google-skillshop-how-to
 excerpt: 'Class Central helps you search thousands of courses from Google, Harvard, and Microsoft that offer 100% free certificates. Google Skillshop and Google'
 author: editorial-desk

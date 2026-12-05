@@ -1,5 +1,5 @@
 ---
-title: 'How to Make Money Watching YouTube Videos in 2024 | SSEGU'
+title: 'How to Make Money Watching YouTube Videos in 2024'
 slug: how-to-actually-make-money-watching
 excerpt: 'make money online, passive income, earn money watching videos, YouTube earnings, make money 2024, online side hustles'
 author: editorial-desk

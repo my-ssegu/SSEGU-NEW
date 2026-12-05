@@ -1,5 +1,5 @@
 ---
-title: 'How Job Insurance Protects You Against Career Uncertainties | SSEGU'
+title: 'How Job Insurance Protects You Against Career Uncertainties'
 slug: how-job-insurance-protects-you-against
 excerpt: 'Explore the benefits of job insurance and how it can provide financial stability and peace of mind in an unpredictable job market.'
 author: editorial-desk

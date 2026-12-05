@@ -1,5 +1,5 @@
 ---
-title: 'Free Google Courses With Certificates for Beginners | SSEGU'
+title: 'Free Google Courses With Certificates for Beginners'
 slug: free-google-courses-with-certificates
 excerpt: 'For someone starting from scratch, Google courses can be a practical way to build digital skills while studying from home. Some Google training is com'
 author: editorial-desk

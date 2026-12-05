@@ -1,5 +1,5 @@
 ---
-title: 'Visa Sponsorship Jobs: Skilled vs. Unskilled Positions | SSEGU'
+title: 'Visa Sponsorship Jobs: Skilled vs. Unskilled Positions'
 slug: visa-sponsorship-jobs-skilled-vs
 excerpt: 'The global labor market continues to evolve as globalization makes it easier for companies to hire talent from different parts of the world. Visa spon'
 author: editorial-desk

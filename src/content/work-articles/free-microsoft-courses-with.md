@@ -1,5 +1,5 @@
 ---
-title: 'Free Microsoft Courses With Certificates for Job Seekers | SSEGU'
+title: 'Free Microsoft Courses With Certificates for Job Seekers'
 slug: free-microsoft-courses-with
 excerpt: 'However, there is an important distinction between free Microsoft courses and official Microsoft certifications. Completing a Microsoft Learn module g'
 author: editorial-desk

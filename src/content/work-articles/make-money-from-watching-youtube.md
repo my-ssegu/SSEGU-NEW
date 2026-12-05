@@ -1,5 +1,5 @@
 ---
-title: 'Make Money From Watching YouTube | SSEGU'
+title: 'Make Money From Watching YouTube'
 slug: make-money-from-watching-youtube
 excerpt: 'how to Make Money From Watching YouTube, making money online, earn money watching YouTube videos, online income opportunities, YouTube video earning'
 author: editorial-desk

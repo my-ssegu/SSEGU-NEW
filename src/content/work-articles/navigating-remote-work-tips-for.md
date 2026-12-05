@@ -1,5 +1,5 @@
 ---
-title: 'Navigating Remote Work: Tips For Productivity And Balance | SSEGU'
+title: 'Navigating Remote Work: Tips For Productivity And Balance'
 slug: navigating-remote-work-tips-for
 excerpt: 'Creating a Dedicated Workspace to Enhance Focus The transition to remote work can blur the lines between your personal and professional life. One way to main...'
 author: editorial-desk

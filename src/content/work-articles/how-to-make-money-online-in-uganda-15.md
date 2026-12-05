@@ -1,5 +1,5 @@
 ---
-title: 'How to Make Money Online in Uganda: 15 Legit Ways in 2026 | SSEGU'
+title: 'How to Make Money Online in Uganda: 15 Legit Ways in 2026'
 slug: how-to-make-money-online-in-uganda-15
 excerpt: 'Learn how to make money online in Uganda with 15 legitimate methods, from freelancing and online jobs to tutoring, digital products, YouTube, etc'
 author: editorial-desk

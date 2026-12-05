@@ -1,5 +1,5 @@
 ---
-title: 'Your Ultimate Guide to Landing Your Dream Job | SSEGU'
+title: 'Your Ultimate Guide to Landing Your Dream Job'
 slug: unlocking-job-opportunities
 excerpt: 'If you'
 author: editorial-desk

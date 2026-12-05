@@ -1,5 +1,5 @@
 ---
-title: 'Construction Jobs With Visa Sponsorship for Skilled Workers | SSEGU'
+title: 'Construction Jobs With Visa Sponsorship for Skilled Workers'
 slug: construction-jobs-with-visa-sponsorship
 excerpt: 'The best part is you can learn SEO, social media ads, email marketing, and analytics from your phone or laptop, and add a certificate to your CV or Li'
 author: editorial-desk

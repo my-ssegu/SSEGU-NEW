@@ -1,5 +1,5 @@
 ---
-title: 'Choosing the Right IT Course | SSEGU'
+title: 'Choosing the Right IT Course'
 slug: choosing-right-it-course
 excerpt: 'IT course,Choosing the right course Career objectives,IT certifications,IT skills,Career in IT,Technology education,Online learning,Cybersecurity trai'
 author: editorial-desk

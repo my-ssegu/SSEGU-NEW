@@ -1,5 +1,5 @@
 ---
-title: 'Free Cloud Computing Courses With Certificates | SSEGU'
+title: 'Free Cloud Computing Courses With Certificates'
 slug: free-cloud-computing-courses-with
 excerpt: 'This guide covers the best free cloud computing courses with certificates, what you will learn, how to choose the right cloud platform, and how to use'
 author: editorial-desk

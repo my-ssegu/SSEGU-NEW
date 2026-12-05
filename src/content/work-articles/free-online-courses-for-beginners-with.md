@@ -1,5 +1,5 @@
 ---
-title: 'Free Online Courses for Beginners With No Experience Required | SSEGU'
+title: 'Free Online Courses for Beginners With No Experience Required'
 slug: free-online-courses-for-beginners-with
 excerpt: 'This guide covers the best free beginner courses, how to choose the right one, and a 30-day plan to go from zero experience to job-ready skills.'
 author: editorial-desk

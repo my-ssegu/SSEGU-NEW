@@ -1,5 +1,5 @@
 ---
-title: 'How to Build a Personal Brand Online: A Complete Guide to Growing Your Reputation and Career | SSEGU'
+title: 'How to Build a Personal Brand Online: A Complete Guide to Growing Your Reputation and Career'
 slug: how-to-build-personal-brand-online
 excerpt: 'This comprehensive guide explains what personal branding is, why it matters, and the practical steps you can take to build a powerful personal brand o'
 author: editorial-desk

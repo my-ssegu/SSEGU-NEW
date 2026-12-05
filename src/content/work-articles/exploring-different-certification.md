@@ -1,5 +1,5 @@
 ---
-title: 'Exploring Different Certification Options Available | SSEGU'
+title: 'Exploring Different Certification Options Available'
 slug: exploring-different-certification
 excerpt: 'With a growing interest in spirituality and personal growth, there are now many certification options available for those interested in becoming a spiritual ...'
 author: editorial-desk

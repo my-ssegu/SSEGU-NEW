@@ -1,5 +1,5 @@
 ---
-title: 'Free Artificial Intelligence Courses With Certificates | SSEGU'
+title: 'Free Artificial Intelligence Courses With Certificates'
 slug: free-artificial-intelligence-courses
 excerpt: 'Artificial Intelligence is changing every industry in 2026. From marketing and finance to healthcare and education, companies need people who understa'
 author: editorial-desk

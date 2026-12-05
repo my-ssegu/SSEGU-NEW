@@ -1,5 +1,5 @@
 ---
-title: 'The Modern Midas Touch: 11 Ways To Turn Skills Into Income Online and Offline | SSEGU'
+title: 'The Modern Midas Touch: 11 Ways To Turn Skills Into Income Online and Offline'
 slug: the-modern-midas-touch-11-ways-to-turn
 excerpt: 'King Midas turned everything to gold. You can too. Except your skill is the gold. In 2027, people make $1000 to $10000/month by selling what they a'
 author: editorial-desk

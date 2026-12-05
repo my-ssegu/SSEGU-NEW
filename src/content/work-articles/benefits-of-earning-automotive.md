@@ -1,5 +1,5 @@
 ---
-title: 'Benefits of earning automotive certification online | SSEGU'
+title: 'Benefits of earning automotive certification online'
 slug: benefits-of-earning-automotive
 excerpt: 'In the rapidly evolving automotive industry, staying ahead is crucial. One effective way to do this is through automotive certification online.'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'How To Start a faceless YouTube Channel and Monetize It | SSEGU'
+title: 'How To Start a faceless YouTube Channel and Monetize It'
 slug: how-to-start-faceless-youtube-channel
 excerpt: 'You do not need to show your face. You do not need a microphone. You do not need to be famous. In 2027, faceless channels are making $1000 to $50,000'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Benefits of Taking a Cyber Security Course | SSEGU'
+title: 'Benefits of Taking a Cyber Security Course'
 slug: benefits-of-taking-cyber-security-course
 excerpt: 'Cyber Security Course, Cyber Security, Cyber Security Course Benefits, Cyber Security Training, Cyber Security Skills, Career in Cyber Security, faceb'
 author: editorial-desk

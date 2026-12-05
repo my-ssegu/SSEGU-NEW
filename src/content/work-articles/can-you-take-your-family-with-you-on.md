@@ -1,5 +1,5 @@
 ---
-title: 'Can You Take Your Family With You on a Work Visa? | SSEGU'
+title: 'Can You Take Your Family With You on a Work Visa?'
 slug: can-you-take-your-family-with-you-on
 excerpt: 'Can you take your spouse and children abroad on a work visa? Learn the rules, costs, documents and options for Ugandans moving overseas.'
 author: editorial-desk

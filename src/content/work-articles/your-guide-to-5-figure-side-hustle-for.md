@@ -1,5 +1,5 @@
 ---
-title: 'Your Guide to a 5-Figure Side Hustle for Software Engineers | SSEGU'
+title: 'Your Guide to a 5-Figure Side Hustle for Software Engineers'
 slug: your-guide-to-5-figure-side-hustle-for
 excerpt: 'In an era where the gig economy and digital nomad lifestyle are flourishing, developing a side hustle has become more than just a trend; it'
 author: editorial-desk

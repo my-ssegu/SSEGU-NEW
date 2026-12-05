@@ -1,5 +1,5 @@
 ---
-title: 'How to Start Freelance Research Transcription in Uganda | SSEGU'
+title: 'How to Start Freelance Research Transcription in Uganda'
 slug: how-to-start-freelance-research
 excerpt: 'Learn how to start freelance qualitative research transcription in Uganda, set your rates, find clients, improve accuracy'
 author: editorial-desk

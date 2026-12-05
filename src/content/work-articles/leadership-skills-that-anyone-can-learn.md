@@ -1,5 +1,5 @@
 ---
-title: 'Leadership Skills That Anyone Can Learn: A Complete Guide to Becoming an Effective Leader | SSEGU'
+title: 'Leadership Skills That Anyone Can Learn: A Complete Guide to Becoming an Effective Leader'
 slug: leadership-skills-that-anyone-can-learn
 excerpt: 'Leadership is often associated with CEOs, managers, entrepreneurs, and political figures, but the truth is that leadership is a skill—not a job title. Whethe...'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Companies Offering Visa Sponsorship Jobs for International Workers | SSEGU'
+title: 'Companies Offering Visa Sponsorship Jobs for International Workers'
 slug: companies-offering-visa-sponsorship
 excerpt: 'This guide highlights companies worth researching when looking for visa sponsorship jobs and explains how international applicants can identify genuin'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'How to Build Your CV With Free Courses and Find Jobs Abroad | SSEGU'
+title: 'How to Build Your CV With Free Courses and Find Jobs Abroad'
 slug: how-to-build-your-cv-with-free-courses
 excerpt: 'The fastest way to prove skills with no budget is free online courses with certificates. When you add them to your CV the right way, recruiters in Can'
 author: editorial-desk

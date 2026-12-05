@@ -1,5 +1,5 @@
 ---
-title: 'Free Data Analytics Courses With Certificates | SSEGU'
+title: 'Free Data Analytics Courses With Certificates'
 slug: free-data-analytics-courses-with
 excerpt: 'The good news is that you do not always need to pay for expensive classroom training to start learning data analytics. Several reputable organizations'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Maximizing Freelance Productivity with AI | SSEGU'
+title: 'Maximizing Freelance Productivity with AI'
 slug: maximizing-freelance-productivity-with
 excerpt: 'Once upon a time, in a bustling city filled with towering skyscrapers and endless opportunities, lived Sam, a freelance graphic designer with dreams as big a...'
 author: editorial-desk

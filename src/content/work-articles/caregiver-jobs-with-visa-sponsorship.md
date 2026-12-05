@@ -1,5 +1,5 @@
 ---
-title: 'Caregiver Jobs With Visa Sponsorship for International Workers | SSEGU'
+title: 'Caregiver Jobs With Visa Sponsorship for International Workers'
 slug: caregiver-jobs-with-visa-sponsorship
 excerpt: 'To solve this, governments and private agencies sponsor international caregivers through work visa programs. Visa sponsorship means the employer gives'
 author: editorial-desk

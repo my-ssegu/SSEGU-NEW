@@ -1,5 +1,5 @@
 ---
-title: 'Preparing for a Nursing Course: Q&A Guide | SSEGU'
+title: 'Preparing for a Nursing Course: Q&A Guide'
 slug: preparing-for-nursing-course-q-guide
 excerpt: 'nursing course, nursing program, nursing education, academic preparation, healthcare experience, practical experience, financial aid for nursing'
 author: editorial-desk

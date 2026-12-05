@@ -1,5 +1,5 @@
 ---
-title: 'AI-Driven Workflows: A Game Changer for Freelancers on Fiverr and Upwork | SSEGU'
+title: 'AI-Driven Workflows: A Game Changer for Freelancers on Fiverr and Upwork'
 slug: ai-driven-workflows-game-changer-for
 excerpt: 'Discover how AI-driven workflows are revolutionizing freelance work on platforms like Fiverr and Upwork, enhancing productivity and efficiency.'
 author: editorial-desk

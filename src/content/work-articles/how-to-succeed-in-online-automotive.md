@@ -1,5 +1,5 @@
 ---
-title: 'How to Succeed in Online Automotive Courses | SSEGU'
+title: 'How to Succeed in Online Automotive Courses'
 slug: how-to-succeed-in-online-automotive
 excerpt: 'Online automotive training courses have emerged as a flexible and convenient solution. They offer a wide range of learning opportunities, from basic t'
 author: editorial-desk

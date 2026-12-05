@@ -1,5 +1,5 @@
 ---
-title: 'Securing High-Earning Careers Without a Degree | SSEGU'
+title: 'Securing High-Earning Careers Without a Degree'
 slug: securing-high-earning-careers-without
 excerpt: 'The Traditional View on Education For years, society has upheld the belief that a four-year degree is crucial for obtaining a high-salary job. This perspecti...'
 author: editorial-desk

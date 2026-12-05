@@ -1,5 +1,5 @@
 ---
-title: 'How To Start A Successful Side Hustle: Tips For Earning Extra Income | SSEGU'
+title: 'How To Start A Successful Side Hustle: Tips For Earning Extra Income'
 slug: how-to-start-successful-side-hustle
 excerpt: 'Identifying Your Skills and Interests for the Perfect Side Hustle The first step to starting a successful side hustle is to assess your unique talents and pa...'
 author: editorial-desk

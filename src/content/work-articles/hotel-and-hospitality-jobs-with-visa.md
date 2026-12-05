@@ -1,5 +1,5 @@
 ---
-title: 'Hotel and Hospitality Jobs With Visa Sponsorship | SSEGU'
+title: 'Hotel and Hospitality Jobs With Visa Sponsorship'
 slug: hotel-and-hospitality-jobs-with-visa
 excerpt: 'If you have customer service skills, experience in hotels, or a passion for hospitality, this could be your path to working abroad legally. This guide'
 author: editorial-desk

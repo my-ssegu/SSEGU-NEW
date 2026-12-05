@@ -1,5 +1,5 @@
 ---
-title: 'Healthcare Jobs With Visa Sponsorship for International Workers | SSEGU'
+title: 'Healthcare Jobs With Visa Sponsorship for International Workers'
 slug: healthcare-jobs-with-visa-sponsorship
 excerpt: 'The UK'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Software Developer Jobs With Visa Sponsorship | SSEGU'
+title: 'Software Developer Jobs With Visa Sponsorship'
 slug: software-developer-jobs-with-visa
 excerpt: 'If you code in Python, JavaScript, Java, or work with cloud, data, or mobile apps, you can legally work abroad with full visa support. Many employers'
 author: editorial-desk

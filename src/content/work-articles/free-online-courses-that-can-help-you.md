@@ -1,5 +1,5 @@
 ---
-title: 'Free Online Courses That Can Help You Qualify for Better Jobs | SSEGU'
+title: 'Free Online Courses That Can Help You Qualify for Better Jobs'
 slug: free-online-courses-that-can-help-you
 excerpt: 'In this guide you will find the best free online courses that can help you qualify for better jobs, what skills employers want, and a 60-day plan to u'
 author: editorial-desk

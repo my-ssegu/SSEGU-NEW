@@ -1,5 +1,5 @@
 ---
-title: '10 Things You Should Never Put on Your CV | SSEGU'
+title: '10 Things You Should Never Put on Your CV'
 slug: 10-things-you-should-never-put-on-your
 excerpt: '10 things to leave off your CV, from sensitive personal information to false claims, and learn how to protect your privacy when applying for jobs.'
 author: editorial-desk

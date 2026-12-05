@@ -1,5 +1,5 @@
 ---
-title: 'Amazon Affiliate Program - Information on how to join and earn through Amazon’s affiliate marketing program. | SSEGU'
+title: 'Amazon Affiliate Program - Information on how to join and earn through Amazon’s affiliate marketing program.'
 slug: amazon-affiliate-program-information-on
 excerpt: 'Understanding the Amazon Affiliate Program The Amazon Affiliate Program is a marketing program that allows you to earn commission by promoting products from ...'
 author: editorial-desk

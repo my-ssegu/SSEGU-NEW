@@ -1,5 +1,5 @@
 ---
-title: 'Chef and Cook Jobs With Visa Sponsorship | SSEGU'
+title: 'Chef and Cook Jobs With Visa Sponsorship'
 slug: chef-and-cook-jobs-with-visa-sponsorship
 excerpt: 'If you have experience in commercial kitchens, menu planning, or specific cuisines, you can legally work abroad with visa support. Many employers will'
 author: editorial-desk

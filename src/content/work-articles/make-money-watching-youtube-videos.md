@@ -1,5 +1,5 @@
 ---
-title: 'Unlock the Secret: Learn How You Can Make Up to $5,000 Per Day | SSEGU'
+title: 'Unlock the Secret: Learn How You Can Make Up to $5,000 Per Day'
 slug: make-money-watching-youtube-videos
 excerpt: 'what if I told you that making up to $5,000 per day is entirely possible? You don’t need to win the lottery or have a rich uncle.'
 author: editorial-desk

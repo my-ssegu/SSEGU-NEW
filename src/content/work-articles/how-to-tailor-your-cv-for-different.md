@@ -1,5 +1,5 @@
 ---
-title: 'How to Tailor Your CV for Different Jobs (With Examples) | SSEGU'
+title: 'How to Tailor Your CV for Different Jobs (With Examples)'
 slug: how-to-tailor-your-cv-for-different
 excerpt: 'Learn how to tailor your CV for different jobs with practical examples, ATS-friendly tips and advice on highlighting relevant skills and experience.'
 author: editorial-desk

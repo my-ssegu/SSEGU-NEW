@@ -1,5 +1,5 @@
 ---
-title: 'Mastering Wealth, Essential Skills You Need to Get Rich (SSEGU Motivation) | SSEGU'
+title: 'Mastering Wealth, Essential Skills You Need to Get Rich (SSEGU Motivation)'
 slug: mastering-wealth-essential-skills-you
 excerpt: 'the key skills that can set you on the path to wealth. We initially considered focusing solely on discipline, but through studying over 100 millionair'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Top 5 Online Automotive Courses for Beginners | SSEGU'
+title: 'Top 5 Online Automotive Courses for Beginners'
 slug: top-5-online-automotive-courses-for
 excerpt: 'The automotive industry is rapidly evolving, and keeping pace requires continuous learning. Whether you'
 author: editorial-desk

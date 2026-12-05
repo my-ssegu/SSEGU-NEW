@@ -1,5 +1,5 @@
 ---
-title: 'From Passion to Profit: How to Turn Your Hobby into an Online Course | SSEGU'
+title: 'From Passion to Profit: How to Turn Your Hobby into an Online Course'
 slug: from-passion-to-profit-how-to-turn-your
 excerpt: 'Introduction Turning a hobby into a profitable online course is an exciting transition from pure passion to a mix of passion and profit. This guide will expl...'
 author: editorial-desk

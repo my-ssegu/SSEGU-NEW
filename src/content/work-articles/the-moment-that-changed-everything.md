@@ -1,5 +1,5 @@
 ---
-title: 'The Moment That Changed Everything: A Turning Point in My Life and Career | SSEGU'
+title: 'The Moment That Changed Everything: A Turning Point in My Life and Career'
 slug: the-moment-that-changed-everything
 excerpt: 'Introduction: The Importance of Turning Points Turning points are crucial moments in our lives that can dramatically alter the trajectory of our personal and...'
 author: editorial-desk

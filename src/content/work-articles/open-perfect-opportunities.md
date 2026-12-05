@@ -1,5 +1,5 @@
 ---
-title: 'Jobs Terms & Conditions – Ssegu | SSEGU'
+title: 'Jobs Terms & Conditions – Ssegu'
 slug: open-perfect-opportunities
 excerpt: 'At Ssegu, we are dedicated to providing top‑notch solutions to help you thrive in the digital realm. Whether you'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Essential Technology Skills for the Modern World: A Complete Guide to Staying Competitive in the Digital Age | SSEGU'
+title: 'Essential Technology Skills for the Modern World: A Complete Guide to Staying Competitive in the Digital Age'
 slug: essential-technology-skills-for-modern
 excerpt: 'Technology has become an essential part of everyday life and the modern workplace. Whether you'
 author: editorial-desk

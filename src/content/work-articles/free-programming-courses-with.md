@@ -1,5 +1,5 @@
 ---
-title: 'Free Programming Courses With Certificates for Beginners | SSEGU'
+title: 'Free Programming Courses With Certificates for Beginners'
 slug: free-programming-courses-with
 excerpt: 'Whether you want to become a web developer, data analyst, app developer, or just understand how code works, there are free beginner courses that teach'
 author: editorial-desk

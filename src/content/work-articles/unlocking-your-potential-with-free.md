@@ -1,5 +1,5 @@
 ---
-title: 'Unlocking Your Potential with Free Courses | SSEGU'
+title: 'Unlocking Your Potential with Free Courses'
 slug: unlocking-your-potential-with-free
 excerpt: 'In an era where knowledge is power, accessing education can transform your career and personal growth. Thanks to the internet, a plethora of free courses are...'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Canva Side Hustle: Sell Templates and Make $1000/Month | SSEGU'
+title: 'Canva Side Hustle: Sell Templates and Make $1000/Month'
 slug: canva-side-hustle-sell-templates-and
 excerpt: 'Canva is free. But people pay $19 to $97 for templates that save them time. You do not need to be a designer. You need to copy what sells and make i'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Embark on your journey to becoming a PC Service Specialist with our free CompTIA A+ 1000 course! 🖥️✨ | SSEGU'
+title: 'Embark on your journey to becoming a PC Service Specialist with our free CompTIA A+ 1000 course! 🖥️✨'
 slug: embark-on-your-journey-to-becoming-pc
 excerpt: 'Are you ready to dive into the exciting world of IT support and start a rewarding career as a PC service specialist? Look no further than our comprehe'
 author: editorial-desk

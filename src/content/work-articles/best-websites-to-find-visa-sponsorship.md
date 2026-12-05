@@ -1,5 +1,5 @@
 ---
-title: 'Best Websites to Find Visa Sponsorship Jobs and Free Courses | SSEGU'
+title: 'Best Websites to Find Visa Sponsorship Jobs and Free Courses'
 slug: best-websites-to-find-visa-sponsorship
 excerpt: 'The challenge is knowing which websites are real and which are scams. This guide gives you the best websites to find visa sponsorship jobs and free co'
 author: editorial-desk

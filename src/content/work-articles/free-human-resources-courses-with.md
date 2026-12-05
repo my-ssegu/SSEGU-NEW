@@ -1,5 +1,5 @@
 ---
-title: 'Free Human Resources Courses With Certificates | SSEGU'
+title: 'Free Human Resources Courses With Certificates'
 slug: free-human-resources-courses-with
 excerpt: 'Human Resources is the backbone of every company in 2026. From hiring and payroll to employee relations and compliance, HR professionals keep businesses runn...'
 author: editorial-desk

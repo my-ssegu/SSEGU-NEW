@@ -1,5 +1,5 @@
 ---
-title: '5 Ways to Promote Affiliate Products on Social Media | SSEGU'
+title: '5 Ways to Promote Affiliate Products on Social Media'
 slug: 5-ways-to-promote-affiliate-products-on
 excerpt: 'Discover effective strategies to boost your affiliate marketing efforts on social media platforms.'
 author: editorial-desk

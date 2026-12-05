@@ -1,5 +1,5 @@
 ---
-title: 'Care Assistant Jobs With Visa Sponsorship | SSEGU'
+title: 'Care Assistant Jobs With Visa Sponsorship'
 slug: care-assistant-jobs-with-visa
 excerpt: 'If you have experience helping seniors, people with disabilities, or patients with daily living, you can legally work abroad with a sponsored work vis'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Kampala’s Night-Time Economy: Businesses, Jobs & Opportunities | SSEGU'
+title: 'Kampala’s Night-Time Economy: Businesses, Jobs & Opportunities'
 slug: kampalas-night-time-economy-businesses
 excerpt: 'Kampala’s night-time economy, from nightlife and restaurants to transport, events and jobs.business opportunities, KCCA licences, costs and risks'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Unlock Your Dream Career | SSEGU'
+title: 'Unlock Your Dream Career'
 slug: unlock-your-dream-career-15-remote
 excerpt: 'remote work, career opportunities, work from home, remote companies, job search, hiring now'
 author: editorial-desk

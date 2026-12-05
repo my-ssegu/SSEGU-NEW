@@ -1,5 +1,5 @@
 ---
-title: '10 Countries Where Ugandans Can Find Jobs Abroad in 2026 | SSEGU'
+title: '10 Countries Where Ugandans Can Find Jobs Abroad in 2026'
 slug: 10-countries-where-ugandans-can-find
 excerpt: 'Looking for work abroad from Uganda?10 countries with legal work routes, visa requirements, employer sponsorship, costs and tips for avoiding scams'
 author: editorial-desk

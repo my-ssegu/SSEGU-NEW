@@ -1,5 +1,5 @@
 ---
-title: 'Free Online Courses With Certificates Recognized by Employers | SSEGU'
+title: 'Free Online Courses With Certificates Recognized by Employers'
 slug: free-online-courses-with-certificates-01820181070
 excerpt: 'The good news: Google, Microsoft, Harvard, IBM, and other top brands now offer free online courses with certificates that recruiters actually recogniz'
 author: editorial-desk

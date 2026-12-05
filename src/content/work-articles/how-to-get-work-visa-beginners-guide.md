@@ -1,5 +1,5 @@
 ---
-title: 'How to Get a Work Visa: A Beginner’s Guide for Ugandans | SSEGU'
+title: 'How to Get a Work Visa: A Beginner’s Guide for Ugandans'
 slug: how-to-get-work-visa-beginners-guide
 excerpt: 'how Ugandans can get a work visa abroad, from finding a genuine job and checking EEMIS, preparing documents, paying fees, avoiding work-visa scams'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Best Jobs for Fresh Graduates in Uganda and Where to Find Them | SSEGU'
+title: 'Best Jobs for Fresh Graduates in Uganda and Where to Find Them'
 slug: best-jobs-for-fresh-graduates-in-uganda
 excerpt: 'Looking for jobs as a fresh graduate in Uganda? these are some entry-level jobs, graduate trainee programmes, salaries, requirements, job sites'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: '5 Ways To Make Money With Google Skillshop Free Certificates | SSEGU'
+title: '5 Ways To Make Money With Google Skillshop Free Certificates'
 slug: 5-ways-to-make-money-with-google
 excerpt: 'Google Skillshop certificates are free. But companies pay $1000 to $5000/month for people who have them. Why? Because Google Ads, Analytics, and AI'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'How to Check If an Online Job Offer Is Genuine Before you Apply | SSEGU'
+title: 'How to Check If an Online Job Offer Is Genuine Before you Apply'
 slug: how-to-check-if-online-job-offer-is
 excerpt: 'Learn how to verify online job offers, spot recruitment scams, avoid fake fees and check overseas recruitment agencies in Uganda.'
 author: editorial-desk

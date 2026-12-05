@@ -1,5 +1,5 @@
 ---
-title: 'Nursing Jobs With Visa Sponsorship for International Applicants | SSEGU'
+title: 'Nursing Jobs With Visa Sponsorship for International Applicants'
 slug: nursing-jobs-with-visa-sponsorship-for
 excerpt: 'This guide breaks down how nursing jobs with visa sponsorship work, where the opportunities are in 2026, what requirements you need to meet, and how t'
 author: editorial-desk

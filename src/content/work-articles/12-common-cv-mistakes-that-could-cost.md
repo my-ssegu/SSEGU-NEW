@@ -1,5 +1,5 @@
 ---
-title: '12 Common CV Mistakes That Could Cost You an Interview | SSEGU'
+title: '12 Common CV Mistakes That Could Cost You an Interview'
 slug: 12-common-cv-mistakes-that-could-cost
 excerpt: 'Discover common CV mistakes that cost job seekers interviews, with practical tips for writing a clear, accurate and effective CV in Uganda.'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Are you ready to kickstart your career as a PC Service Specialist? 🖥️💼 | SSEGU'
+title: 'Are you ready to kickstart your career as a PC Service Specialist? 🖥️💼'
 slug: are-you-ready-to-kickstart-your-career
 excerpt: 'In today'
 author: editorial-desk

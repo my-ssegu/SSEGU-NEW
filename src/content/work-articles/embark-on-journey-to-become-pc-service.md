@@ -1,5 +1,5 @@
 ---
-title: 'Embark on a journey to become a PC Service Specialist with our complimentary CompTIA A+ 1000 course! 🌟 | SSEGU'
+title: 'Embark on a journey to become a PC Service Specialist with our complimentary CompTIA A+ 1000 course! 🌟'
 slug: embark-on-journey-to-become-pc-service
 excerpt: 'Are you ready to step into the exciting world of IT and become a certified PC Service Specialist? Look no further than our complimentary CompTIA A+ 10'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: '5 Key Caregiving Course Topics You Should Know | SSEGU'
+title: '5 Key Caregiving Course Topics You Should Know'
 slug: 5-key-caregiving-course-topics-you
 excerpt: 'Key Caregiving Course Topics You Should Know, caregiving course topics, caregiver training, key caregiving skills, caregiving education, caregiver ce'
 author: editorial-desk

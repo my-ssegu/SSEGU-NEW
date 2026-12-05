@@ -1,5 +1,5 @@
 ---
-title: 'How I Do Affiliate Marketing Without a Website | SSEGU'
+title: 'How I Do Affiliate Marketing Without a Website'
 slug: how-i-do-affiliate-marketing-without
 excerpt: 'affiliate marketing, no website, zero investment, beginner guide, online income, passive income'
 author: editorial-desk

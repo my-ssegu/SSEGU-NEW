@@ -1,5 +1,5 @@
 ---
-title: 'How to Get a UAE Work Visa from Uganda: A Guide to Labour Export Agencies, Requirements and Costs | SSEGU'
+title: 'How to Get a UAE Work Visa from Uganda: A Guide to Labour Export Agencies, Requirements and Costs'
 slug: how-to-get-uae-work-visa-from-uganda
 excerpt: 'how Ugandans can get a UAE work visa, verify job offers, prepare documents, understand visa costs and avoid recruitment scams.'
 author: editorial-desk

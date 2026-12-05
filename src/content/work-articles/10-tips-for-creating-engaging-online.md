@@ -1,5 +1,5 @@
 ---
-title: '10 Tips for Creating Engaging Online Courses | SSEGU'
+title: '10 Tips for Creating Engaging Online Courses'
 slug: 10-tips-for-creating-engaging-online
 excerpt: '10 Tips for Creating Engaging Online Courses Creating an engaging online course presents unique challenges but also exciting opportunities to captivate and e...'
 author: editorial-desk

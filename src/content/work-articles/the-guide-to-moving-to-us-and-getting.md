@@ -1,5 +1,5 @@
 ---
-title: 'The Guide to Moving to the US and Getting Your Dream Job in Tech | SSEGU'
+title: 'The Guide to Moving to the US and Getting Your Dream Job in Tech'
 slug: the-guide-to-moving-to-us-and-getting
 excerpt: 'moving to the US, tech job in the US, guide to moving to the US, getting a job in tech, US immigration for tech jobs, working in the US tech industry'
 author: editorial-desk

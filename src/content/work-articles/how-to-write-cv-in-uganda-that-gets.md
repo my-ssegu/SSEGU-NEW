@@ -1,5 +1,5 @@
 ---
-title: 'How to Write a CV in Uganda That Gets Noticed by Employers | SSEGU'
+title: 'How to Write a CV in Uganda That Gets Noticed by Employers'
 slug: how-to-write-cv-in-uganda-that-gets
 excerpt: 'Learn how to write a professional CV in Uganda, including the best CV format, skills, experience, education, referees, PDF tips and common mistakes'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: "Entry-Level Jobs With Visa Sponsorship and No Experience: A Beginner's Guide | SSEGU"
+title: "Entry-Level Jobs With Visa Sponsorship and No Experience: A Beginner's Guide"
 slug: entry-level-jobs-with-visa-sponsorship
 excerpt: 'Visa sponsorship is also country-specific. For example, the UK'
 author: editorial-desk

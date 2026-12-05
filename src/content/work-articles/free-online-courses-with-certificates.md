@@ -1,5 +1,5 @@
 ---
-title: 'Free Online Courses With Certificates You Can Take From Home | SSEGU'
+title: 'Free Online Courses With Certificates You Can Take From Home'
 slug: free-online-courses-with-certificates
 excerpt: 'Free online courses are especially useful for students, job seekers, employees, freelancers, entrepreneurs, and anyone who wants to improve their skil'
 author: editorial-desk

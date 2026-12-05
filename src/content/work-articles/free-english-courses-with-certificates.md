@@ -1,5 +1,5 @@
 ---
-title: 'Free English Courses With Certificates Online | SSEGU'
+title: 'Free English Courses With Certificates Online'
 slug: free-english-courses-with-certificates
 excerpt: 'The good news is you can learn English for free online and get a certificate to show it. Universities, Google, British Council, and top language platf'
 author: editorial-desk

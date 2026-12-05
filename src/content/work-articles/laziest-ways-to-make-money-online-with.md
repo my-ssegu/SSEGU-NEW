@@ -1,5 +1,5 @@
 ---
-title: 'Laziest Ways to Make Money Online with AI (For Beginners) | ssegu | SSEGU'
+title: 'Laziest Ways to Make Money Online with AI (For Beginners)'
 slug: laziest-ways-to-make-money-online-with
 excerpt: 'Want to make money online with AI without spending hours working? In this video 🎞️ we break down the absolute laziest AI side hustles for beginners'
 author: editorial-desk

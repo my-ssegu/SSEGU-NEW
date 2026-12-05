@@ -1,5 +1,5 @@
 ---
-title: 'Free Business Courses With Certificates for Beginners | SSEGU'
+title: 'Free Business Courses With Certificates for Beginners'
 slug: free-business-courses-with-certificates
 excerpt: 'Pick one course and start today. Business knowledge compounds. The sooner you start, the sooner you can use it to get a job, promotion, or launch your'
 author: editorial-desk

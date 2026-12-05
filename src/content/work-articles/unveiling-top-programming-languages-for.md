@@ -1,5 +1,5 @@
 ---
-title: 'Unveiling the Top Programming Languages for High-Paying Tech Careers | SSEGU'
+title: 'Unveiling the Top Programming Languages for High-Paying Tech Careers'
 slug: unveiling-top-programming-languages-for
 excerpt: 'As technology continues to evolve, certain programming languages stand out for their ability to drive innovation and offer lucrative career'
 author: editorial-desk

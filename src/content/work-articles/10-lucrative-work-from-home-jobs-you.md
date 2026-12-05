@@ -1,5 +1,5 @@
 ---
-title: '10 Lucrative Work-from-Home Jobs You Can Start Today | SSEGU'
+title: '10 Lucrative Work-from-Home Jobs You Can Start Today'
 slug: 10-lucrative-work-from-home-jobs-you
 excerpt: 'If you'
 author: editorial-desk

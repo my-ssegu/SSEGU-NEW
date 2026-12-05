@@ -1,5 +1,5 @@
 ---
-title: 'Maximizing Your Learning Potential With Online Courses | SSEGU'
+title: 'Maximizing Your Learning Potential With Online Courses'
 slug: maximizing-your-learning-potential-with
 excerpt: 'Unlock the secrets to enhancing your educational journey through the power of online courses. Embrace the Flexibility of Online Learning Online learning has ...'
 author: editorial-desk

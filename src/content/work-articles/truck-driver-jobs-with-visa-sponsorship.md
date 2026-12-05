@@ -1,5 +1,5 @@
 ---
-title: 'Truck Driver Jobs With Visa Sponsorship for Foreign Workers | SSEGU'
+title: 'Truck Driver Jobs With Visa Sponsorship for Foreign Workers'
 slug: truck-driver-jobs-with-visa-sponsorship
 excerpt: 'There is a global shortage of truck drivers in 2026, and countries are actively recruiting foreign workers to keep supply chains moving. If you have a commer...'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Free Social Media Marketing Courses With Certificates | SSEGU'
+title: 'Free Social Media Marketing Courses With Certificates'
 slug: free-social-media-marketing-courses
 excerpt: 'Social media is not going away. Every business needs someone to manage their presence and ads. Start now while top platforms are offering free trainin'
 author: editorial-desk

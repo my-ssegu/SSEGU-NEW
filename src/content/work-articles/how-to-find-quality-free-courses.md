@@ -1,5 +1,5 @@
 ---
-title: 'How to Find Quality Free Courses | SSEGU'
+title: 'How to Find Quality Free Courses'
 slug: how-to-find-quality-free-courses
 excerpt: 'Whether you'
 author: editorial-desk

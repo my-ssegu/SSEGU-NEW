@@ -1,5 +1,5 @@
 ---
-title: 'How to Start a Freelance Bookkeeping Business | SSEGU'
+title: 'How to Start a Freelance Bookkeeping Business'
 slug: how-to-start-freelance-bookkeeping
 excerpt: 'Learn how to start a freelance bookkeeping business, build your skills, find clients, set your fees and manage small-business finances.'
 author: editorial-desk

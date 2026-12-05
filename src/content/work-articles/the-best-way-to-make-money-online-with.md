@@ -1,5 +1,5 @@
 ---
-title: 'The Best Way to Make Money Online with AI in 2024 | SSEGU'
+title: 'The Best Way to Make Money Online with AI in 2024'
 slug: the-best-way-to-make-money-online-with
 excerpt: 'The rapid rise of artificial intelligence (AI) is transforming the digital landscape, opening new doors for online entrepreneurs and innovators.'
 author: editorial-desk

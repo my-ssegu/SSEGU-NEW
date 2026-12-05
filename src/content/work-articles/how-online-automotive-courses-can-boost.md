@@ -1,5 +1,5 @@
 ---
-title: 'How Online Automotive Courses Can Boost Your Career | SSEGU'
+title: 'How Online Automotive Courses Can Boost Your Career'
 slug: how-online-automotive-courses-can-boost
 excerpt: 'The automotive industry is evolving at a rapid pace. To keep up, professionals must continually update their skills and knowledge. Online automotive courses ...'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'CV or Resume builder | SSEGU'
+title: 'CV or Resume builder'
 slug: cv-or-resume-builder
 excerpt: 'A well-crafted resume is your ticket to landing your dream job. With Alison'
 author: editorial-desk

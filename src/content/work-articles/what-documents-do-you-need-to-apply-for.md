@@ -1,5 +1,5 @@
 ---
-title: 'What Documents Do You Need to Apply for a Work Visa? | SSEGU'
+title: 'What Documents Do You Need to Apply for a Work Visa?'
 slug: what-documents-do-you-need-to-apply-for
 excerpt: 'Find out which documents you need to apply for a work visa, including passports, job offers, police certificates, medical reports and qualifications.'
 author: editorial-desk

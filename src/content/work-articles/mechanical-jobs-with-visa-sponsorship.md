@@ -1,5 +1,5 @@
 ---
-title: 'Mechanical Jobs With Visa Sponsorship for Skilled Workers | SSEGU'
+title: 'Mechanical Jobs With Visa Sponsorship for Skilled Workers'
 slug: mechanical-jobs-with-visa-sponsorship
 excerpt: 'Because of this, thousands of mechanical jobs with visa sponsorship are open to skilled workers from abroad. Many employers will handle your work perm'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Online Certifications That Prove You’re Job-Ready in 2025 | SSEGU'
+title: 'Online Certifications That Prove You’re Job-Ready in 2025'
 slug: online-certifications-that-prove-youre
 excerpt: 'Many professionals are hustling the job market: cold-pitch emails, daily applications on job boards, and the occasional side gig to bridge the unemplo'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Free Project Management Courses With Certificates | SSEGU'
+title: 'Free Project Management Courses With Certificates'
 slug: free-project-management-courses-with
 excerpt: 'This guide covers the best free project management courses with certificates, what you will learn, how to choose the right one, and how to use it to l'
 author: editorial-desk

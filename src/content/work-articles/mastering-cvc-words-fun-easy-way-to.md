@@ -1,5 +1,5 @@
 ---
-title: 'Mastering CVC Words: The Fun & Easy Way to Teach Early Reading | SSEGU'
+title: 'Mastering CVC Words: The Fun & Easy Way to Teach Early Reading'
 slug: mastering-cvc-words-fun-easy-way-to
 excerpt: 'In this comprehensive guide, modeled after Miss V'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'How to Write a Cover Letter for an International Job | SSEGU'
+title: 'How to Write a Cover Letter for an International Job'
 slug: how-to-write-cover-letter-for
 excerpt: 'Learn how to write a cover letter for an international job, with practical examples, a ready-to-use template and work visa guidance'
 author: editorial-desk

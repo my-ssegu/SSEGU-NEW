@@ -1,5 +1,5 @@
 ---
-title: 'Free Customer Service Courses With Certificates | SSEGU'
+title: 'Free Customer Service Courses With Certificates'
 slug: free-customer-service-courses-with
 excerpt: 'The best part is you can learn customer service for free online and get a certificate to prove it. Google, HubSpot, LinkedIn, and top universities now'
 author: editorial-desk

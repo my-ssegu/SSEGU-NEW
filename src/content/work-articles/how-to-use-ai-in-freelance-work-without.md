@@ -1,5 +1,5 @@
 ---
-title: 'How to Use AI in Freelance Work Without Making Costly Mistakes | SSEGU'
+title: 'How to Use AI in Freelance Work Without Making Costly Mistakes'
 slug: how-to-use-ai-in-freelance-work-without
 excerpt: 'how freelancers can use AI safely and productively, including client confidentiality, fact-checking, copyright, pricing, disclosure and quality'
 author: editorial-desk

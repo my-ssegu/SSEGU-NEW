@@ -1,5 +1,5 @@
 ---
-title: 'How To Turn Your Skills Into "Money Power" Using The 11 Midas Ways | SSEGU'
+title: 'How To Turn Your Skills Into "Money Power" Using The 11 Midas Ways'
 slug: how-to-turn-your-skills-into-money
 excerpt: 'Remember: Money = Power to act now So the goal is to turn your skill into liquid cash fast, then use some of it to buy'
 author: editorial-desk

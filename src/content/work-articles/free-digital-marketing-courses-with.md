@@ -1,5 +1,5 @@
 ---
-title: 'Free Digital Marketing Courses With Certificates | SSEGU'
+title: 'Free Digital Marketing Courses With Certificates'
 slug: free-digital-marketing-courses-with
 excerpt: 'The best part is you can learn SEO, social media ads, email marketing, and analytics from your phone or laptop, and add a certificate to your CV or Li'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'Digital Skills Every Professional Should Learn to Stay Competitive | SSEGU'
+title: 'Digital Skills Every Professional Should Learn to Stay Competitive'
 slug: digital-skills-every-professional
 excerpt: 'Developing digital skills not only improves workplace performance but also increases employability, supports career advancement, and helps professiona'
 author: editorial-desk

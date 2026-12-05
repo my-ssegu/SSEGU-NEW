@@ -1,5 +1,5 @@
 ---
-title: 'Electrician Jobs With Visa Sponsorship for Skilled Workers | SSEGU'
+title: 'Electrician Jobs With Visa Sponsorship for Skilled Workers'
 slug: electrician-jobs-with-visa-sponsorship
 excerpt: 'If you have experience in residential, commercial, or industrial electrical work, you can legally work abroad with full visa support. Many employers w'
 author: editorial-desk

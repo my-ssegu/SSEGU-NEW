@@ -1,5 +1,5 @@
 ---
-title: 'Free Accounting Courses With Certificates | SSEGU'
+title: 'Free Accounting Courses With Certificates'
 slug: free-accounting-courses-with
 excerpt: 'Top platforms like Coursera, edX, Google, LinkedIn, and top universities now offer free accounting courses with certificates. You can learn bookkeepin'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Life's Most Impactful Skills: Elevate Your Personal and Professional Success | SSEGU"
+title: "Mastering Life's Most Impactful Skills: Elevate Your Personal and Professional Success"
 slug: mastering-lifes-most-impactful-skills
 excerpt: 'essential skills that have the largest impact on both your personal and professional life. These skills will stick with you for your entire life and c'
 author: editorial-desk

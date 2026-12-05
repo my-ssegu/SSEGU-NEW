@@ -1,5 +1,5 @@
 ---
-title: 'Programming & Tech: Learn Web Development, Python, and Data Science for Free With freeCodeCamp | SSEGU'
+title: 'Programming & Tech: Learn Web Development, Python, and Data Science for Free With freeCodeCamp'
 slug: programming-tech-learn-web-development
 excerpt: 'freeCodeCamp provides full, self-paced certifications in web development, Python, and data science completely free. You learn by coding, build real pr'
 author: editorial-desk

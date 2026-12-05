@@ -1,5 +1,5 @@
 ---
-title: 'Free Entrepreneurship Courses With Certificates | SSEGU'
+title: 'Free Entrepreneurship Courses With Certificates'
 slug: free-entrepreneurship-courses-with
 excerpt: 'This guide covers the best free entrepreneurship courses with certificates, what you will learn, how to choose the right path, and how to use your cer'
 author: editorial-desk

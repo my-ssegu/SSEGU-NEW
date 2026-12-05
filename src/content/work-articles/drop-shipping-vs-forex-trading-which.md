@@ -1,5 +1,5 @@
 ---
-title: 'Drop-shipping vs. Forex Trading: Which Side Job is Best for College Graduates? | SSEGU'
+title: 'Drop-shipping vs. Forex Trading: Which Side Job is Best for College Graduates?'
 slug: drop-shipping-vs-forex-trading-which
 excerpt: 'Drop-shipping is a business model where you sell products without having to carry any inventory. Instead, you partner with a supplier who will ship th'
 author: editorial-desk

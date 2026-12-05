@@ -1,5 +1,5 @@
 ---
-title: 'Free Web Development Courses With Certificates | SSEGU'
+title: 'Free Web Development Courses With Certificates'
 slug: free-web-development-courses-with
 excerpt: 'Top platforms like freeCodeCamp, Coursera, Google, Microsoft, and Meta now offer free web development courses with certificates. You can learn HTML, C'
 author: editorial-desk

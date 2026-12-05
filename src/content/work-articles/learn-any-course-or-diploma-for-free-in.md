@@ -1,5 +1,5 @@
 ---
-title: 'Learn any Online Course With Certificate or Diploma for free | SSEGU'
+title: 'Learn any Online Course With Certificate or Diploma for free'
 slug: learn-any-course-or-diploma-for-free-in
 excerpt: 'Learn any Course or Diploma from Anywhere Anytime For Free. When done get your Diploma Certificate in less than 10 Minutes'
 author: editorial-desk

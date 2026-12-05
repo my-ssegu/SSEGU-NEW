@@ -1,5 +1,5 @@
 ---
-title: 'How to Secure a Visa Sponsorship Job: A Step-by-Step Guide | SSEGU'
+title: 'How to Secure a Visa Sponsorship Job: A Step-by-Step Guide'
 slug: how-to-secure-visa-sponsorship-job-step
 excerpt: 'Finding a job that offers visa sponsorship is crucial for many international job seekers wishing to work abroad. Visa sponsorship jobs are not just ab'
 author: editorial-desk

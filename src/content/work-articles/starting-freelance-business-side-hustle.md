@@ -1,5 +1,5 @@
 ---
-title: 'Starting a Freelance Business: Side Hustle Tips | SSEGU'
+title: 'Starting a Freelance Business: Side Hustle Tips'
 slug: starting-freelance-business-side-hustle
 excerpt: 'When starting a freelance business as a side hustle, it'
 author: editorial-desk

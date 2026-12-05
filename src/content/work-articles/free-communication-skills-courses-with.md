@@ -1,5 +1,5 @@
 ---
-title: 'Free Communication Skills Courses With Certificates | SSEGU'
+title: 'Free Communication Skills Courses With Certificates'
 slug: free-communication-skills-courses-with
 excerpt: 'The best part is you can learn communication skills for free online and get a certificate to prove it. Google, Harvard, LinkedIn, and top universities'
 author: editorial-desk

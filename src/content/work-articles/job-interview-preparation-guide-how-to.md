@@ -1,5 +1,5 @@
 ---
-title: 'Job Interview Preparation Guide: How to Ace Your Next Interview | SSEGU'
+title: 'Job Interview Preparation Guide: How to Ace Your Next Interview'
 slug: job-interview-preparation-guide-how-to
 excerpt: 'In this guide, you'
 author: editorial-desk

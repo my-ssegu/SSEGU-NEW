@@ -1,5 +1,5 @@
 ---
-title: 'Free Excel Courses With Certificates Online | SSEGU'
+title: 'Free Excel Courses With Certificates Online'
 slug: free-excel-courses-with-certificates
 excerpt: 'The good news is you can learn Excel for free. Microsoft, Google, Coursera, LinkedIn, and top universities offer free Excel courses with certificates'
 author: editorial-desk

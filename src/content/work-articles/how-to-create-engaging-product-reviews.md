@@ -1,5 +1,5 @@
 ---
-title: 'How to Create Engaging Product Reviews for Affiliate Marketing | SSEGU'
+title: 'How to Create Engaging Product Reviews for Affiliate Marketing'
 slug: how-to-create-engaging-product-reviews
 excerpt: 'Learn the essential techniques to write compelling product reviews that boost your affiliate marketing efforts.'
 author: editorial-desk

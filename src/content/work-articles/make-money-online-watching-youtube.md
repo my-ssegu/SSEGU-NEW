@@ -1,5 +1,5 @@
 ---
-title: 'How to Make Money Online Watching YouTube Videos in 2024 (Available Worldwide) | SSEGU'
+title: 'How to Make Money Online Watching YouTube Videos in 2024 (Available Worldwide)'
 slug: make-money-online-watching-youtube
 excerpt: 'making money online has become more accessible than ever, and watching YouTube videos is no exception. Whether you'
 author: editorial-desk

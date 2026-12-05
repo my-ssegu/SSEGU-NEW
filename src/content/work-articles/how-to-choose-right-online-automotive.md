@@ -1,5 +1,5 @@
 ---
-title: 'How to choose the right online automotive certification | SSEGU'
+title: 'How to choose the right online automotive certification'
 slug: how-to-choose-right-online-automotive
 excerpt: 'Accreditation, industry recognition, and course content are among the key aspects to evaluate. These elements ensure the program'
 author: editorial-desk

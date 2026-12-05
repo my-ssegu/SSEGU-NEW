@@ -1,5 +1,5 @@
 ---
-title: 'The Benefits Of Taking An Online Course | SSEGU'
+title: 'The Benefits Of Taking An Online Course'
 slug: the-benefits-of-taking-online-course
 excerpt: 'Explore the transformative advantages of online courses, from unparalleled flexibility to career advancement opportunities. Flexibility and Convenience: Tail...'
 author: editorial-desk

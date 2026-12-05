@@ -1,5 +1,5 @@
 ---
-title: '15 Jobs That Will Disappear in the Next 20 Years | SSEGU'
+title: '15 Jobs That Will Disappear in the Next 20 Years'
 slug: 15-jobs-that-will-disappear-in-next-20
 excerpt: 'While new technologies bring exciting opportunities, they also pose significant threats to many existing jobs. A study by Oxford University revealed t'
 author: editorial-desk

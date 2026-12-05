@@ -1,5 +1,5 @@
 ---
-title: 'Free Online Courses to Improve Your CV and Get Hired | SSEGU'
+title: 'Free Online Courses to Improve Your CV and Get Hired'
 slug: free-online-courses-to-improve-your-cv
 excerpt: 'However, not every course advertised as “free” includes a free certificate. Some allow you to study at no cost but charge for the final credential. Al'
 author: editorial-desk

@@ -1,5 +1,5 @@
 ---
-title: 'The future of automotive certification online | SSEGU'
+title: 'The future of automotive certification online'
 slug: the-future-of-automotive-certification
 excerpt: 'Online automotive certification has emerged as a viable solution. It offers flexibility, accessibility, and a wide range of courses.'
 author: editorial-desk

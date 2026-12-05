@@ -1,5 +1,5 @@
 ---
-title: 'The Unlikely Hero: How an Unexpected Journey Transformed My Career | SSEGU'
+title: 'The Unlikely Hero: How an Unexpected Journey Transformed My Career'
 slug: the-unlikely-hero-how-unexpected
 excerpt: 'Introduction: The Call to Adventure The notion of the unlikely hero has pervaded literature and storytelling for centuries, embodying the idea that transform...'
 author: editorial-desk
