@@ -15,6 +15,7 @@ if (!token || !chatId) {
 }
 
 const root = process.cwd();
+const publicSiteOrigin = 'https://ssegu.com';
 const statePath = join(root, '.github', 'telegram-posting-state.json');
 const state = existsSync(statePath)
   ? JSON.parse(await readFile(statePath, 'utf8'))
@@ -40,7 +41,9 @@ function kampalaDateFor(date) {
 
 const todayParts = kampalaDate();
 const today = `${todayParts.year}-${todayParts.month}-${todayParts.day}`;
-const expiringThroughParts = new Date(Date.UTC(+todayParts.year, +todayParts.month - 1, +todayParts.day + 7));
+const expiringThroughParts = new Date(
+  Date.UTC(+todayParts.year, +todayParts.month - 1, +todayParts.day + 7),
+);
 const expiringThrough = expiringThroughParts.toISOString().slice(0, 10);
 
 function htmlToText(value = '') {
@@ -50,8 +53,13 @@ function htmlToText(value = '') {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&nbsp;/g, ' ')
+    .replace(/https?:\/\/\S+/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function publicJobUrl(slug) {
+  return `${publicSiteOrigin}/work/jobs/${encodeURIComponent(slug)}/`;
 }
 
 async function sendTelegram(method, payload) {
@@ -63,12 +71,18 @@ async function sendTelegram(method, payload) {
   const result = await response.json().catch(() => ({}));
   if (!response.ok || !result.ok) {
     if (response.status === 401) {
-      throw new Error('Telegram rejected the bot token (401 Unauthorized). Replace the TELEGRAM_BOT_TOKEN repository secret with the current token from BotFather.');
+      throw new Error(
+        'Telegram rejected the bot token (401 Unauthorized). Replace the TELEGRAM_BOT_TOKEN repository secret with the current token from BotFather.',
+      );
     }
     if (response.status === 400 && /chat not found/i.test(result.description ?? '')) {
-      throw new Error('Telegram cannot find this destination chat. Check TELEGRAM_CHAT_ID (a numeric chat ID or @username for a public channel), and ensure the bot has been added to the channel or group.');
+      throw new Error(
+        'Telegram cannot find this destination chat. Check TELEGRAM_CHAT_ID (a numeric chat ID or @username for a public channel), and ensure the bot has been added to the channel or group.',
+      );
     }
-    throw new Error(`Telegram sendMessage failed (${response.status}): ${result.description ?? 'unknown error'}`);
+    throw new Error(
+      `Telegram sendMessage failed (${response.status}): ${result.description ?? 'unknown error'}`,
+    );
   }
 }
 
@@ -84,12 +98,17 @@ if (kind === 'jobs') {
   const jobsPath = join(root, 'src/data/snapshots/jobs.json');
   const records = JSON.parse(await readFile(jobsPath, 'utf8'));
   const alreadyPosted = new Set(state.postedJobs);
-  const eligibleJobs = records.filter((job) =>
-    job.sourceEnabled &&
-    job.status === 'active' &&
-    job.permissionType !== 'permission_required' &&
-    job.slug && job.title && job.employer && job.location && job.canonicalUrl &&
-    (!job.deadlineAt || job.deadlineAt.slice(0, 10) >= today),
+  const eligibleJobs = records.filter(
+    (job) =>
+      job.sourceEnabled &&
+      job.status === 'active' &&
+      job.permissionType !== 'permission_required' &&
+      job.slug &&
+      job.title &&
+      job.employer &&
+      job.location &&
+      job.canonicalUrl &&
+      (!job.deadlineAt || job.deadlineAt.slice(0, 10) >= today),
   );
   const knownJobUrls = new Set(state.knownJobUrls);
 
@@ -110,19 +129,25 @@ if (kind === 'jobs') {
   const expiringJobs = eligibleJobs
     .filter((job) => {
       const deadline = job.deadlineAt?.slice(0, 10);
-      return deadline && deadline >= today && deadline <= expiringThrough &&
-        !alreadyPosted.has(job.canonicalUrl) && !selectedUrls.has(job.canonicalUrl);
+      return (
+        deadline &&
+        deadline >= today &&
+        deadline <= expiringThrough &&
+        !alreadyPosted.has(job.canonicalUrl) &&
+        !selectedUrls.has(job.canonicalUrl)
+      );
     })
     .sort((a, b) => a.deadlineAt.localeCompare(b.deadlineAt));
   for (const job of expiringJobs) selectedUrls.add(job.canonicalUrl);
 
-  const todaysStandardPosts = (state.jobHistory ?? []).filter((entry) =>
-    entry.type === 'standard' && kampalaDateFor(entry.postedAt) === today,
+  const todaysStandardPosts = (state.jobHistory ?? []).filter(
+    (entry) => entry.type === 'standard' && kampalaDateFor(entry.postedAt) === today,
   );
   const standardCapacity = Math.max(0, 30 - todaysStandardPosts.length);
   const standardCandidates = [
     ...freshJobs.map((job) => ({ job, label: '🆕 FRESH OPPORTUNITY' })),
-    ...eligibleJobs.filter((job) => !alreadyPosted.has(job.canonicalUrl) && !selectedUrls.has(job.canonicalUrl))
+    ...eligibleJobs
+      .filter((job) => !alreadyPosted.has(job.canonicalUrl) && !selectedUrls.has(job.canonicalUrl))
       .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
       .map((job) => ({ job, label: '💼 JOB OPPORTUNITY' })),
   ];
@@ -144,7 +169,7 @@ if (kind === 'jobs') {
     for (const item of group.jobs) {
       if (sentCount) await wait(3_100);
       const { job, label } = item;
-      const url = `https://ssegu.com/work/jobs/${encodeURIComponent(job.slug)}/`;
+      const url = publicJobUrl(job.slug);
       const summary = htmlToText(job.permittedExcerpt ?? job.description ?? '').slice(0, 260);
       const caption = [
         label,
@@ -157,12 +182,16 @@ if (kind === 'jobs') {
         .join('\n\n')
         .slice(0, 1024);
       await sendTelegram('sendPhoto', {
-        photo: 'https://ssegu.com/uploads/ssegu-work-share.png',
+        photo: `${publicSiteOrigin}/uploads/ssegu-work-share.png`,
         caption,
       });
       alreadyPosted.add(job.canonicalUrl);
       state.jobHistory ??= [];
-      state.jobHistory.push({ url: job.canonicalUrl, type: group.type, postedAt: new Date().toISOString() });
+      state.jobHistory.push({
+        url: job.canonicalUrl,
+        type: group.type,
+        postedAt: new Date().toISOString(),
+      });
       state.postedJobs = [...alreadyPosted];
       await saveState();
       sentCount += 1;
@@ -175,7 +204,9 @@ if (kind === 'jobs') {
   await saveState();
 
   if (sentCount) {
-    console.log(`Posted ${standardJobs.length} regular jobs and ${expiringJobs.length} expiring-soon jobs.`);
+    console.log(
+      `Posted ${standardJobs.length} regular jobs and ${expiringJobs.length} expiring-soon jobs.`,
+    );
   } else {
     console.log('No eligible unposted jobs found for today.');
   }
@@ -206,23 +237,29 @@ if (kind === 'articles') {
     (entry) => entry.slug && Date.parse(entry.postedAt) >= cutoff,
   );
   const recent = new Set(state.articleHistory.map((entry) => entry.slug));
-  const todaysArticles = state.articleHistory.filter((entry) => kampalaDateFor(entry.postedAt) === today);
+  const todaysArticles = state.articleHistory.filter(
+    (entry) => kampalaDateFor(entry.postedAt) === today,
+  );
   const articleCapacity = Math.max(0, 30 - todaysArticles.length);
-  const ordered = articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug));
+  const ordered = articles.sort(
+    (a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug),
+  );
   const lastIndex = ordered.findIndex((article) => article.slug === state.lastArticleSlug);
   const rotated = [...ordered.slice(lastIndex + 1), ...ordered.slice(0, lastIndex + 1)];
   const unseen = rotated.filter((candidate) => !recent.has(candidate.slug));
   const selected = [];
   const seenCategories = new Set();
   while (selected.length < Math.min(10, articleCapacity) && unseen.length) {
-    const index = unseen.findIndex((candidate) => candidate.categories.every((category) => !seenCategories.has(category)));
+    const index = unseen.findIndex((candidate) =>
+      candidate.categories.every((category) => !seenCategories.has(category)),
+    );
     const [article] = unseen.splice(index < 0 ? 0 : index, 1);
     selected.push(article);
     for (const category of article.categories) seenCategories.add(category);
   }
 
   for (const article of selected) {
-    const url = `https://ssegu.com/work/career-advice/${encodeURIComponent(article.slug)}/`;
+    const url = `${publicSiteOrigin}/work/career-advice/${encodeURIComponent(article.slug)}/`;
     const caption = [
       `📚 ${article.title}`,
       article.excerpt.slice(0, 300),
@@ -231,7 +268,7 @@ if (kind === 'articles') {
       .filter(Boolean)
       .join('\n\n')
       .slice(0, 1024);
-    const imageUrl = new URL(article.image, 'https://ssegu.com/').toString();
+    const imageUrl = new URL(article.image, `${publicSiteOrigin}/`).toString();
     await sendTelegram('sendPhoto', { photo: imageUrl, caption });
     state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
     state.lastArticleSlug = article.slug;
@@ -242,7 +279,8 @@ if (kind === 'articles') {
     changed = true;
     console.log(`Posted work article: ${article.slug}`);
   }
-  if (!selected.length) console.log('No work articles are eligible for rotation yet (21-day repeat interval).');
+  if (!selected.length)
+    console.log('No work articles are eligible for rotation yet (21-day repeat interval).');
 }
 
 if (changed) {
