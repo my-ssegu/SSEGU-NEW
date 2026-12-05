@@ -30,19 +30,22 @@ function kampalaDate() {
 }
 
 function kampalaDateFor(date) {
+  const dateValue = date instanceof Date ? date : new Date(date);
+  if (Number.isNaN(dateValue.valueOf())) return null;
   const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Africa/Kampala',
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
-  }).formatToParts(date);
-  return Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+  }).formatToParts(dateValue);
+  const values = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+  return `${values.year}-${values.month}-${values.day}`;
 }
 
-const todayParts = kampalaDate();
-const today = `${todayParts.year}-${todayParts.month}-${todayParts.day}`;
+const today = kampalaDate();
+const [todayYear, todayMonth, todayDay] = today.split('-').map(Number);
 const expiringThroughParts = new Date(
-  Date.UTC(+todayParts.year, +todayParts.month - 1, +todayParts.day + 7),
+  Date.UTC(todayYear, todayMonth - 1, todayDay + 7),
 );
 const expiringThrough = expiringThroughParts.toISOString().slice(0, 10);
 
