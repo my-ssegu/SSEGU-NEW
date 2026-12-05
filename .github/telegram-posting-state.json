@@ -26,7 +26,17 @@
     "https://work.co.ug/jobs/engineering-manager-marriott-international-3f4776",
     "https://work.co.ug/jobs/supervisor-engineering-marriott-international-a821a6",
     "https://work.co.ug/jobs/loss-prevention-supervisor-marriott-international-6a7d16",
-    "https://work.co.ug/jobs/business-development-leads-m-f-africa-global-logistics-uganda-54d6b1"
+    "https://work.co.ug/jobs/business-development-leads-m-f-africa-global-logistics-uganda-54d6b1",
+    "https://remoteok.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+    "https://remoteok.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542",
+    "https://remoteok.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538",
+    "https://remoteok.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
+    "https://remoteok.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535",
+    "https://remoteok.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
+    "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+    "https://remoteok.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+    "https://remoteok.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+    "https://remoteok.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529"
   ],
   "articleHistory": [
     {
@@ -383,5 +393,57 @@
     "https://work.co.ug/jobs/night-manager-marriott-international-eaa3f0",
     "https://work.co.ug/jobs/loss-prevention-supervisor-marriott-international-6a7d16"
   ],
-  "jobBatchInitialized": true
+  "jobBatchInitialized": true,
+  "jobHistory": [
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:22:49.034Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:22:52.401Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:22:55.732Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:22:59.052Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:23:02.376Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:23:05.722Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:23:09.152Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:23:12.753Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:23:16.075Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+      "type": "standard",
+      "postedAt": "2026-12-05T19:23:19.479Z"
+    }
+  ]
 }
