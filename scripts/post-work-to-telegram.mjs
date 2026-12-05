@@ -86,6 +86,21 @@ async function sendTelegram(method, payload) {
   }
 }
 
+async function sendArticle(caption, imageUrl) {
+  try {
+    await sendTelegram('sendPhoto', { photo: imageUrl, caption });
+  } catch (error) {
+    if (!/failed to get HTTP URL content/i.test(error.message ?? '')) throw error;
+    console.warn(
+      `Telegram could not fetch article image; using the SSEGU Work fallback image instead: ${imageUrl}`,
+    );
+    await sendTelegram('sendPhoto', {
+      photo: `${publicSiteOrigin}/uploads/ssegu-work-share.png`,
+      caption,
+    });
+  }
+}
+
 async function saveState() {
   await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`);
 }
@@ -269,7 +284,7 @@ if (kind === 'articles') {
       .join('\n\n')
       .slice(0, 1024);
     const imageUrl = new URL(article.image, `${publicSiteOrigin}/`).toString();
-    await sendTelegram('sendPhoto', { photo: imageUrl, caption });
+    await sendArticle(caption, imageUrl);
     state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
     state.lastArticleSlug = article.slug;
     // Keep history current during this batch so one article cannot be selected twice.
