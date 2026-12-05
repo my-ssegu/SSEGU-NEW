@@ -166,9 +166,18 @@ if (kind === 'jobs') {
       .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
       .map((job) => ({ job, label: '💼 JOB OPPORTUNITY' })),
   ];
+  const isUgandaLocalJob = (job) =>
+    job.country === 'UG' && job.workMode === 'on_site' && !/remote/i.test(job.location);
+  const localCandidates = standardCandidates.filter(({ job }) => isUgandaLocalJob(job));
+  const mixedCandidates = standardCandidates.filter(({ job }) => !isUgandaLocalJob(job));
+  const prioritizedCandidates = [
+    ...localCandidates.slice(0, 5),
+    ...mixedCandidates,
+    ...localCandidates.slice(5),
+  ];
   const standardJobs = [];
   const standardSeen = new Set();
-  for (const candidate of standardCandidates) {
+  for (const candidate of prioritizedCandidates) {
     if (standardSeen.has(candidate.job.canonicalUrl)) continue;
     standardSeen.add(candidate.job.canonicalUrl);
     if (standardJobs.length >= Math.min(10, standardCapacity)) break;
