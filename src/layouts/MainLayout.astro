@@ -116,14 +116,18 @@ const currentPath = Astro.url.pathname;
           Jobs
         </a>
         <div class="nav-dropdown">
-          <a
-            class:list:active={currentPath.startsWith('/entertainment/') || ['/firimu/', '/games/', '/tv/', '/radio/'].some((path) => currentPath.startsWith(path))}
-            href="/entertainment/"
-            aria-haspopup="true"
-          >
-            Entertainment <span class="nav-caret" aria-hidden="true">⌄</span>
-          </a>
-          <div class="nav-submenu" aria-label="Entertainment pages">
+          <div class="nav-dropdown-heading">
+            <a
+              class:list:active={currentPath.startsWith('/entertainment/') || ['/firimu/', '/games/', '/tv/', '/radio/'].some((path) => currentPath.startsWith(path))}
+              href="/entertainment/"
+            >
+              Entertainment
+            </a>
+            <button class="nav-submenu-toggle" type="button" aria-expanded="false" aria-controls="entertainment-submenu" aria-label="Show Entertainment pages">
+              <span aria-hidden="true">⌄</span>
+            </button>
+          </div>
+          <div id="entertainment-submenu" class="nav-submenu" aria-label="Entertainment pages">
             <a href="/firimu/">Firimu</a>
             <a href="/games/">Games</a>
             <a href="/tv/">Live TV</a>
@@ -212,6 +216,16 @@ const currentPath = Astro.url.pathname;
 
     const menuButton = document.querySelector('.menu-toggle');
     const nav = document.querySelector('#primary-nav');
+    const entertainmentMenu = document.querySelector('.nav-dropdown');
+    const entertainmentToggle = document.querySelector('.nav-submenu-toggle');
+    const entertainmentSubmenu = document.querySelector('.nav-submenu');
+    entertainmentToggle?.addEventListener('click', () => {
+      const open = entertainmentToggle.getAttribute('aria-expanded') === 'true';
+      entertainmentToggle.setAttribute('aria-expanded', String(!open));
+      entertainmentToggle.setAttribute('aria-label', open ? 'Show Entertainment pages' : 'Hide Entertainment pages');
+      entertainmentMenu?.classList.toggle('is-open', !open);
+      if (entertainmentSubmenu) entertainmentSubmenu.hidden = open;
+    });
     menuButton?.addEventListener('click', () => {
       const open = menuButton.getAttribute('aria-expanded') === 'true';
       menuButton.setAttribute('aria-expanded', String(!open));
