@@ -20,7 +20,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: telegram-work-posts
+  group: telegram-posting
   cancel-in-progress: false
 
 jobs:
