@@ -1,11 +1,10 @@
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { parse as parseYaml } from 'yaml';
 
 const kind = process.argv[2];
-if (!['jobs', 'articles'].includes(kind)) {
-  throw new Error('Usage: node scripts/post-work-to-telegram.mjs <jobs|articles>');
+if (kind !== 'jobs') {
+  throw new Error('Usage: node scripts/post-work-to-telegram.mjs jobs');
 }
 
 const token = process.env.TELEGRAM_BOT_TOKEN;
@@ -19,11 +18,9 @@ const publicSiteOrigin = 'https://ssegu.com';
 const statePath = join(root, '.github', 'telegram-posting-state.json');
 const state = existsSync(statePath)
   ? JSON.parse(await readFile(statePath, 'utf8'))
-  : { version: 1, postedJobs: [], articleHistory: [], lastArticleSlug: null };
+  : { version: 1, postedJobs: [] };
 state.postedJobs ??= [];
 state.knownJobUrls ??= [];
-state.articleHistory ??= [];
-state.lastArticleSlug ??= null;
 
 function kampalaDate() {
   return kampalaDateFor(new Date());
@@ -44,9 +41,7 @@ function kampalaDateFor(date) {
 
 const today = kampalaDate();
 const [todayYear, todayMonth, todayDay] = today.split('-').map(Number);
-const expiringThroughParts = new Date(
-  Date.UTC(todayYear, todayMonth - 1, todayDay + 7),
-);
+const expiringThroughParts = new Date(Date.UTC(todayYear, todayMonth - 1, todayDay + 7));
 const expiringThrough = expiringThroughParts.toISOString().slice(0, 10);
 
 function htmlToText(value = '') {
@@ -89,28 +84,11 @@ async function sendTelegram(method, payload) {
   }
 }
 
-async function sendArticle(caption, imageUrl) {
-  try {
-    await sendTelegram('sendPhoto', { photo: imageUrl, caption });
-  } catch (error) {
-    if (!/failed to get HTTP URL content/i.test(error.message ?? '')) throw error;
-    console.warn(
-      `Telegram could not fetch article image; using the SSEGU Work fallback image instead: ${imageUrl}`,
-    );
-    await sendTelegram('sendPhoto', {
-      photo: `${publicSiteOrigin}/uploads/ssegu-work-share.png`,
-      caption,
-    });
-  }
-}
-
 async function saveState() {
   await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`);
 }
 
 const wait = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
-
-let changed = false;
 
 if (kind === 'jobs') {
   const jobsPath = join(root, 'src/data/snapshots/jobs.json');
@@ -237,79 +215,4 @@ if (kind === 'jobs') {
   } else {
     console.log('No eligible unposted jobs found for today.');
   }
-}
-
-if (kind === 'articles') {
-  const articleDirectory = join(root, 'src/content/work-articles');
-  const names = (await readdir(articleDirectory)).filter((name) => name.endsWith('.md')).sort();
-  const articles = [];
-  for (const name of names) {
-    const content = await readFile(join(articleDirectory, name), 'utf8');
-    const match = content.match(/^---\s*\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
-    if (!match) continue;
-    const frontmatter = parseYaml(match[1]);
-    if (frontmatter?.status !== 'published' || !frontmatter.slug || !frontmatter.title) continue;
-    articles.push({
-      slug: frontmatter.slug,
-      title: htmlToText(frontmatter.title).replace(/\s*\|\s*SSEGU\s*$/i, ''),
-      excerpt: htmlToText(frontmatter.metaDescription ?? frontmatter.excerpt ?? ''),
-      image: frontmatter.image ?? '/uploads/article-technology.webp',
-      categories: Array.isArray(frontmatter.categories) ? frontmatter.categories : [],
-      publishedAt: String(frontmatter.publishedAt ?? ''),
-    });
-  }
-
-  const cutoff = Date.now() - 21 * 24 * 60 * 60 * 1000;
-  state.articleHistory = state.articleHistory.filter(
-    (entry) => entry.slug && Date.parse(entry.postedAt) >= cutoff,
-  );
-  const recent = new Set(state.articleHistory.map((entry) => entry.slug));
-  const todaysArticles = state.articleHistory.filter(
-    (entry) => kampalaDateFor(entry.postedAt) === today,
-  );
-  const articleCapacity = Math.max(0, 30 - todaysArticles.length);
-  const ordered = articles.sort(
-    (a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug),
-  );
-  const lastIndex = ordered.findIndex((article) => article.slug === state.lastArticleSlug);
-  const rotated = [...ordered.slice(lastIndex + 1), ...ordered.slice(0, lastIndex + 1)];
-  const unseen = rotated.filter((candidate) => !recent.has(candidate.slug));
-  const selected = [];
-  const seenCategories = new Set();
-  while (selected.length < Math.min(10, articleCapacity) && unseen.length) {
-    const index = unseen.findIndex((candidate) =>
-      candidate.categories.every((category) => !seenCategories.has(category)),
-    );
-    const [article] = unseen.splice(index < 0 ? 0 : index, 1);
-    selected.push(article);
-    for (const category of article.categories) seenCategories.add(category);
-  }
-
-  for (const article of selected) {
-    const url = `${publicSiteOrigin}/work/career-advice/${encodeURIComponent(article.slug)}/`;
-    const caption = [
-      `📚 ${article.title}`,
-      article.excerpt.slice(0, 300),
-      `Read the full article: ${url}`,
-    ]
-      .filter(Boolean)
-      .join('\n\n')
-      .slice(0, 1024);
-    const imageUrl = new URL(article.image, `${publicSiteOrigin}/`).toString();
-    await sendArticle(caption, imageUrl);
-    state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
-    state.lastArticleSlug = article.slug;
-    // Keep history current during this batch so one article cannot be selected twice.
-    if (!state.articleHistory.some((entry) => entry.slug === article.slug)) {
-      state.articleHistory.push({ slug: article.slug, postedAt: new Date().toISOString() });
-    }
-    changed = true;
-    console.log(`Posted work article: ${article.slug}`);
-  }
-  if (!selected.length)
-    console.log('No work articles are eligible for rotation yet (21-day repeat interval).');
-}
-
-if (changed) {
-  await saveState();
 }
