@@ -30,9 +30,8 @@ export function InstallAppButton() {
       media.removeEventListener?.('change', onDisplayChange);
     };
   }, []);
-  if (installed) return null;
   const handleInstall = async () => {
-    if (!promptEvent) { setShowGuide(true); return; }
+    if (installed || !promptEvent) { setShowGuide(true); return; }
     await promptEvent.prompt();
     const choice = await promptEvent.userChoice;
     if (choice.outcome === 'accepted') { setInstalled(true); setPromptEvent(null); }
@@ -45,8 +44,8 @@ export function InstallAppButton() {
     {showGuide && <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="radio-install-title">
       <div className="w-full max-w-md rounded-2xl border border-white/10 bg-[#121820] p-6 text-zinc-100 shadow-2xl">
         <div className="flex items-start justify-between gap-4"><div>
-          <h2 id="radio-install-title" className="text-xl font-bold text-white">Install Ssegu Radio</h2>
-          <p className="mt-1 text-sm text-zinc-400">Add Radio to your device for quick access and an app-like listening experience.</p>
+          <h2 id="radio-install-title" className="text-xl font-bold text-white">{installed ? "Ssegu Radio is installed" : "Install Ssegu Radio"}</h2>
+          <p className="mt-1 text-sm text-zinc-400">{installed ? "You are already using the installed Radio app." : "Add Radio to your device for quick access and an app-like listening experience."}</p>
         </div><button type="button" onClick={() => setShowGuide(false)} aria-label="Close install instructions" className="flex h-10 w-10 items-center justify-center rounded-lg text-zinc-400 hover:bg-white/10 hover:text-white"><X className="h-5 w-5" /></button></div>
         <div className="mt-5 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-zinc-300">
           {isIOS ? <><div className="mb-2 flex items-center gap-2 font-semibold text-white"><Share className="h-4 w-4 text-emerald-400" /> iPhone &amp; iPad (Safari)</div><ol className="list-inside list-decimal space-y-1.5"><li>Tap Safari's <strong className="text-white">Share</strong> button.</li><li>Choose <strong className="text-white">Add to Home Screen</strong>.</li><li>Tap <strong className="text-white">Add</strong>.</li></ol></> :
