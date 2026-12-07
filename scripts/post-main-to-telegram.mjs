@@ -25,6 +25,7 @@ const localDateParts = new Intl.DateTimeFormat('en-CA', {
 }).formatToParts(new Date());
 const localDate = Object.fromEntries(localDateParts.map(({ type, value }) => [type, value]));
 const recapWeek = Number(localDate.day) >= 22;
+const POST_LIMIT = 2;
 
 function htmlToText(value = '') {
   return value
@@ -102,7 +103,7 @@ const postedSlugs = new Set(state.mainArticleHistory.map((entry) => entry.slug))
 const fresh = articles.filter((article) => !postedSlugs.has(article.slug));
 const selected = [...fresh];
 
-if (recapWeek && selected.length < 10) {
+if (recapWeek && selected.length < POST_LIMIT) {
   const historyBySlug = new Map();
   for (const entry of state.mainArticleHistory) {
     if (!historyBySlug.has(entry.slug)) historyBySlug.set(entry.slug, entry);
@@ -116,9 +117,9 @@ if (recapWeek && selected.length < 10) {
       ),
     )
     .map(({ article }) => article);
-  selected.push(...recapArticles.slice(0, 10 - selected.length));
+  selected.push(...recapArticles.slice(0, POST_LIMIT - selected.length));
 }
-selected.splice(10);
+selected.splice(POST_LIMIT);
 
 if (!selected.length) {
   console.log('No published main-site articles are available outside the 21-day repeat window.');
