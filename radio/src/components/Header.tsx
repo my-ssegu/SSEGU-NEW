@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Bookmark, Clock, Compass, ExternalLink, Film, Gamepad2, Globe, Menu, Search, Tv, X } from 'lucide-react';
 import { usePlayer } from '../context/PlayerContext.tsx';
+import { InstallAppButton } from './InstallAppButton.tsx';
 
 interface HeaderProps {
   currentPath: string;
@@ -92,7 +93,8 @@ export function Header({ currentPath, navigate, onTuneLive, globalSearch, onGlob
           ))}
         </nav>
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+          <InstallAppButton />
           <button
             type="button"
             onClick={() => {

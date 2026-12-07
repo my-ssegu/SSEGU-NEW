@@ -1,0 +1,18 @@
+{
+  "name": "Ssegu Radio",
+  "short_name": "Ssegu Radio",
+  "description": "Listen to live radio stations from Uganda and around the world.",
+  "start_url": "/radio/",
+  "scope": "/radio/",
+  "display": "standalone",
+  "background_color": "#0a0b0e",
+  "theme_color": "#0a0b0e",
+  "icons": [
+    {
+      "src": "/radio/radio-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
