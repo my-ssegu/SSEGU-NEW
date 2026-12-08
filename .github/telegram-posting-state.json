@@ -107,7 +107,19 @@
     "https://remoteok.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
     "https://remoteok.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
     "https://remoteok.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
-    "https://remoteok.com/remote-jobs/remote-mineral-economist-aecom-1138701"
+    "https://remoteok.com/remote-jobs/remote-mineral-economist-aecom-1138701",
+    "https://work.co.ug/jobs/national-level-verification-officer-thinkwell-c2dda7",
+    "https://work.co.ug/jobs/area-business-manager-pallisa-sun-king-a21a82",
+    "https://work.co.ug/jobs/deployment-officers-m-f-africa-global-logistics-uganda-0c17f3",
+    "https://work.co.ug/jobs/sdr-real-estate-empire-bf143c",
+    "https://work.co.ug/jobs/loss-prevention-officer-marriott-international-f9c778",
+    "https://remoteok.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+    "https://remoteok.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+    "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+    "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+    "https://remoteok.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+    "https://work.co.ug/jobs/flight-dispatcher-uganda-national-airlines-company-e5a133",
+    "https://work.co.ug/jobs/project-delivery-lead-kcb-bank-uganda-2c4879"
   ],
   "articleHistory": [
     {
@@ -1206,6 +1218,66 @@
       "url": "https://remoteok.com/remote-jobs/remote-mineral-economist-aecom-1138701",
       "type": "standard",
       "postedAt": "2026-12-08T14:06:38.266Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/national-level-verification-officer-thinkwell-c2dda7",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:21.336Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/area-business-manager-pallisa-sun-king-a21a82",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:24.681Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/deployment-officers-m-f-africa-global-logistics-uganda-0c17f3",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:28.114Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/sdr-real-estate-empire-bf143c",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:31.736Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/loss-prevention-officer-marriott-international-f9c778",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:35.116Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:38.625Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:42.045Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:45.467Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:48.832Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+      "type": "standard",
+      "postedAt": "2026-12-08T21:02:52.221Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/flight-dispatcher-uganda-national-airlines-company-e5a133",
+      "type": "expiring",
+      "postedAt": "2026-12-08T21:02:55.572Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/project-delivery-lead-kcb-bank-uganda-2c4879",
+      "type": "expiring",
+      "postedAt": "2026-12-08T21:02:58.934Z"
     }
   ],
   "mainArticleHistory": [
