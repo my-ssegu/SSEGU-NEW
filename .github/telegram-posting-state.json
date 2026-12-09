@@ -119,7 +119,17 @@
     "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
     "https://remoteok.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
     "https://work.co.ug/jobs/flight-dispatcher-uganda-national-airlines-company-e5a133",
-    "https://work.co.ug/jobs/project-delivery-lead-kcb-bank-uganda-2c4879"
+    "https://work.co.ug/jobs/project-delivery-lead-kcb-bank-uganda-2c4879",
+    "https://work.co.ug/jobs/maintenance-specialist-m-e-and-i-mcdermott-88ebb3",
+    "https://remoteok.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+    "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+    "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+    "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+    "https://remoteok.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+    "https://remoteok.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+    "https://remoteok.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+    "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
   ],
   "articleHistory": [
     {
@@ -1278,6 +1288,56 @@
       "url": "https://work.co.ug/jobs/project-delivery-lead-kcb-bank-uganda-2c4879",
       "type": "expiring",
       "postedAt": "2026-12-08T21:02:58.934Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/maintenance-specialist-m-e-and-i-mcdermott-88ebb3",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:18.543Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:21.876Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:25.197Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:28.542Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:31.896Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:35.209Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:38.523Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:41.948Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:45.295Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+      "type": "standard",
+      "postedAt": "2026-12-09T01:04:48.635Z"
     }
   ],
   "mainArticleHistory": [
