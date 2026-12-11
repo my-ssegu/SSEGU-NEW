@@ -12,6 +12,10 @@ const {
   format = 'auto',
   minHeight = format === 'rectangle' ? 250 : 100,
 } = Astro.props;
+// Let responsive display units choose a suitable size at every viewport.
+// The horizontal shape hint is desktop-only and can unnecessarily constrain
+// the available mobile sizes.
+const adFormat = format === 'horizontal' ? 'auto' : format;
 ---
 
 <aside class:list={['ad-unit', `ad-${placement}`]} aria-label="Advertisement">
@@ -23,7 +27,7 @@ const {
         style={`display:block; min-height:${minHeight}px`}
         data-ad-client={adsenseClient}
         data-ad-slot={adsenseSlot}
-        data-ad-format={format}
+        data-ad-format={adFormat}
         data-full-width-responsive="true"
       ></ins>
     ) : (

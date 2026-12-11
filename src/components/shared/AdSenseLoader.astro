@@ -14,32 +14,61 @@ import { adsenseClient } from '../../lib/adsense';
     ></script>
     <script is:inline>
       (() => {
+        const resizeObserver =
+          'ResizeObserver' in window
+            ? new ResizeObserver((entries) => {
+                entries.forEach(({ target }) => requestAdSlot(target));
+              })
+            : undefined;
+
+        const requestAdSlot = (slot) => {
+          if (
+            !slot.isConnected ||
+            slot.hasAttribute('data-ad-requested') ||
+            slot.hasAttribute('data-adsbygoogle-status') ||
+            slot.querySelector('iframe')
+          ) {
+            resizeObserver?.unobserve(slot);
+            return;
+          }
+
+          if (slot.getBoundingClientRect().width < 80) {
+            resizeObserver?.observe(slot);
+            return;
+          }
+
+          resizeObserver?.unobserve(slot);
+          try {
+            (window.adsbygoogle = window.adsbygoogle || []).push({});
+            slot.setAttribute('data-ad-requested', '1');
+          } catch (error) {
+            console.warn('AdSense could not load this ad slot.', error);
+          }
+        };
+
         const requestAdSlots = (scope = document) => {
-          const slots =
-            scope instanceof Element && scope.matches('ins.adsbygoogle')
-              ? [scope]
-              : scope.querySelectorAll('ins.adsbygoogle:not([data-ad-requested])');
-
-          slots.forEach((slot) => {
-            if (
-              slot.hasAttribute('data-ad-requested') ||
-              slot.hasAttribute('data-adsbygoogle-status') ||
-              slot.querySelector('iframe') ||
-              slot.getBoundingClientRect().width < 80
-            ) {
-              return;
-            }
-
-            try {
-              (window.adsbygoogle = window.adsbygoogle || []).push({});
-              slot.setAttribute('data-ad-requested', '1');
-            } catch (error) {
-              console.warn('AdSense could not load this ad slot.', error);
-            }
-          });
+          const slots = [];
+          if (scope instanceof Element && scope.matches('ins.adsbygoogle')) {
+            slots.push(scope);
+          }
+          scope.querySelectorAll?.('ins.adsbygoogle').forEach((slot) => slots.push(slot));
+          slots.forEach(requestAdSlot);
         };
 
         window.sseguRequestAdSlots = requestAdSlots;
+
+        // Catch article ads inserted from templates and ads that become
+        // measurable after responsive layout or a hidden panel is revealed.
+        const mutationObserver = new MutationObserver((records) => {
+          records.forEach((record) => {
+            record.addedNodes.forEach((node) => {
+              if (node instanceof Element || node instanceof DocumentFragment) {
+                requestAdSlots(node);
+              }
+            });
+          });
+        });
+        mutationObserver.observe(document.documentElement, { childList: true, subtree: true });
 
         const requestVisibleSlots = () => requestAdSlots();
         if (document.readyState === 'loading') {
@@ -48,6 +77,8 @@ import { adsenseClient } from '../../lib/adsense';
           requestVisibleSlots();
         }
 
+        // Keep a fallback for browsers without ResizeObserver and for layout
+        // changes that do not alter the ad element's own dimensions.
         window.addEventListener('resize', requestVisibleSlots, { passive: true });
       })();
     </script>

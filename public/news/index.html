@@ -589,6 +589,14 @@
   var activeFilter = "all";
   var xWidgetsLoaded = false;
   var currentStory = null;
+  var adResizeObserver = "ResizeObserver" in window
+    ? new ResizeObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var page = entry.target.closest(".page");
+          if (page) pushAds(page);
+        });
+      })
+    : null;
 
   document.getElementById("year").textContent = new Date().getFullYear();
   document.getElementById("dateLine").textContent = new Date().toLocaleDateString(undefined, {
@@ -606,16 +614,23 @@
           ins.getAttribute("data-ssegu-ad-requested") === "true") return;
 
       var box = ins.closest(".ad-box");
-      if (!box || box.getClientRects().length === 0 || box.getBoundingClientRect().width < 80) return;
+      if (!box) return;
+      if (box.getClientRects().length === 0 || box.getBoundingClientRect().width < 80) {
+        if (adResizeObserver) adResizeObserver.observe(box);
+        return;
+      }
 
-      ins.setAttribute("data-ssegu-ad-requested", "true");
+      if (adResizeObserver) adResizeObserver.unobserve(box);
       try {
         (window.adsbygoogle = window.adsbygoogle || []).push({});
+        ins.setAttribute("data-ssegu-ad-requested", "true");
       } catch (e) {
-        ins.removeAttribute("data-ssegu-ad-requested");
+        // A later resize or page activation can retry the slot.
       }
     });
   }
+
+  window.addEventListener("resize", function () { pushAds(); }, { passive: true });
 
   function showPage(id) {
     document.querySelectorAll(".page").forEach(function (p) { p.classList.remove("active"); });
