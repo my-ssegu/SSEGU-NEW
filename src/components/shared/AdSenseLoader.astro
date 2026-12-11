@@ -1,0 +1,55 @@
+---
+import { adsenseClient } from '../../lib/adsense';
+---
+
+{adsenseClient && (
+  <>
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+    <link rel="preconnect" href="https://googleads.g.doubleclick.net" />
+    <script
+      is:inline
+      async
+      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+      crossorigin="anonymous"
+    ></script>
+    <script is:inline>
+      (() => {
+        const requestAdSlots = (scope = document) => {
+          const slots =
+            scope instanceof Element && scope.matches('ins.adsbygoogle')
+              ? [scope]
+              : scope.querySelectorAll('ins.adsbygoogle:not([data-ad-requested])');
+
+          slots.forEach((slot) => {
+            if (
+              slot.hasAttribute('data-ad-requested') ||
+              slot.hasAttribute('data-adsbygoogle-status') ||
+              slot.querySelector('iframe') ||
+              slot.getBoundingClientRect().width < 80
+            ) {
+              return;
+            }
+
+            try {
+              (window.adsbygoogle = window.adsbygoogle || []).push({});
+              slot.setAttribute('data-ad-requested', '1');
+            } catch (error) {
+              console.warn('AdSense could not load this ad slot.', error);
+            }
+          });
+        };
+
+        window.sseguRequestAdSlots = requestAdSlots;
+
+        const requestVisibleSlots = () => requestAdSlots();
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', requestVisibleSlots, { once: true });
+        } else {
+          requestVisibleSlots();
+        }
+
+        window.addEventListener('resize', requestVisibleSlots, { passive: true });
+      })();
+    </script>
+  </>
+)}

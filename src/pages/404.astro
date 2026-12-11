@@ -4,12 +4,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="Redirecting | SSEGU"
-  description="Taking you to the SSEGU homepage."
+  description="Taking you to the right SSEGU page."
   noindex
 >
-  <meta http-equiv="refresh" content="0;url=/" slot="head" />
-  <script is:inline>
-    window.location.replace('/');
+  <script is:inline slot="head">
+    const isJobDetail = /^\/work\/jobs\/[^/]+\/?$/.test(window.location.pathname);
+    const destination = isJobDetail ? '/work/jobs/' : '/';
+    window.location.replace(destination);
   </script>
-  <p>Taking you to the <a href="/">SSEGU homepage</a>…</p>
+  <p>Taking you to SSEGU…</p>
 </BaseLayout>

@@ -1,14 +1,14 @@
 # AdSense
 
-AdSense is enabled for production builds using the configured publisher client and ad slot.
-The publisher client and slot IDs are public values and are documented in `.env.example`.
+Production builds load the AdSense client and request configured placements after the page is
+ready. Dynamically inserted in-article placements use the same request helper. The publisher
+client and ad slot IDs are public values and are documented in `.env.example`.
 
-Local development remains placeholder-only unless `PUBLIC_ADSENSE_ENABLED=true` is explicitly set.
-Production builds enable the integration by default; set `PUBLIC_ADSENSE_ENABLED=false` to disable it.
-
-The integration is consent-gated. The AdSense script and ad requests are only loaded after the
-visitor accepts the site's advertising cookie notice. Visitors who decline continue to see the
-reserved ad placement without an AdSense request.
+Local development uses visible placeholders unless `PUBLIC_ADSENSE_ENABLED=true` is explicitly
+set. Production builds enable ads by default; set `PUBLIC_ADSENSE_ENABLED=false` to disable them.
+The analytics cookie choice controls Google Analytics only; it does not gate AdSense requests.
 
 To override the default public IDs in a deployment, configure `PUBLIC_ADSENSE_CLIENT` and
-`PUBLIC_ADSENSE_SLOT` in the build environment, then redeploy.
+`PUBLIC_ADSENSE_SLOT` in the build environment, then redeploy. Google controls whether a requested
+placement receives an ad based on account status, site authorization, inventory and visitor
+settings.

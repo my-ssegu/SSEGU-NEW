@@ -1,10 +1,10 @@
 ---
 import '../styles/global.css';
 import SeoHead from '../components/shared/SeoHead.astro';
+import AdSenseLoader from '../components/shared/AdSenseLoader.astro';
 import CookieConsent from '../components/shared/CookieConsent.astro';
 import GoogleAnalytics from '../components/shared/GoogleAnalytics.astro';
 import type { JsonLd } from '../lib/seo';
-import { adsenseClient } from '../lib/adsense';
 
 interface Props {
   title?: string;
@@ -53,39 +53,7 @@ const {
       section={section}
       structuredData={structuredData}
     />
-    {adsenseClient && <link rel="preconnect" href="https://pagead2.googlesyndication.com" />}
-    {adsenseClient && <link rel="preconnect" href="https://googleads.g.doubleclick.net" />}
-    {adsenseClient && (
-      <script
-        is:inline
-        async
-        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
-        crossorigin="anonymous"
-      ></script>
-    )}
-    {adsenseClient && (
-      <script is:inline>
-        window.sseguRequestAdSlots = (scope = document) => {
-          if (!['ssegu.com', 'www.ssegu.com'].includes(window.location.hostname)) return;
-          const slots = scope.matches?.('.adsbygoogle')
-            ? [scope]
-            : scope.querySelectorAll('.adsbygoogle:not([data-ad-requested])');
-          slots.forEach((ad) => {
-            if (
-              ad.hasAttribute('data-ad-requested') ||
-              ad.hasAttribute('data-adsbygoogle-status') ||
-              ad.querySelector('iframe')
-            ) return;
-            ad.setAttribute('data-ad-requested', '1');
-            try {
-              (window.adsbygoogle = window.adsbygoogle || []).push({});
-            } catch (error) {
-              console.warn('AdSense could not load this ad slot.', error);
-            }
-          });
-        };
-      </script>
-    )}
+    <AdSenseLoader />
     <title>{title}</title>
     <GoogleAnalytics />
     <slot name="head" />
@@ -94,7 +62,7 @@ const {
     <a class="skip-link" href="#main-content">
       Skip to content
     </a>
-    <CookieConsent adsenseClient={adsenseClient} />
+    <CookieConsent />
     <slot />
     <script is:inline>
       document.addEventListener('keydown', (event) => {
@@ -109,18 +77,6 @@ const {
       const cookieConsentKey = 'ssegu-cookie-notice';
       const cookieConsentDuration = 7 * 24 * 60 * 60 * 1000;
       const cookieConsent = document.querySelector('[data-cookie-consent]');
-      const adsenseClient = cookieConsent?.dataset.adsenseClient;
-      const adsAllowedHost = ['ssegu.com', 'www.ssegu.com'].includes(window.location.hostname);
-      if (!adsAllowedHost) {
-        cookieConsent?.setAttribute('hidden', '');
-        document.querySelectorAll('.ad-unit').forEach((ad) => {
-          ad.querySelectorAll('.adsbygoogle').forEach((slot) => slot.remove());
-          const slot = ad.querySelector('.ad-slot');
-          if (slot && !slot.querySelector('.ad-slot-placeholder')) {
-            slot.innerHTML = '<div class="ad-slot-placeholder" aria-hidden="true">Ad space</div>';
-          }
-        });
-      }
       const readConsent = () => {
         const value = document.cookie
           .split('; ')
@@ -141,7 +97,7 @@ const {
         document.cookie = `${cookieConsentKey}=${value}; max-age=${cookieConsentDuration / 1000}; path=/; samesite=lax`;
       };
       const consent = readConsent();
-      if (adsAllowedHost && (!consent || typeof consent.analytics !== 'boolean') && cookieConsent) cookieConsent.hidden = false;
+      if ((!consent || typeof consent.analytics !== 'boolean') && cookieConsent) cookieConsent.hidden = false;
       cookieConsent?.querySelector('[data-cookie-accept]')?.addEventListener('click', () => {
         saveConsent(true);
         window.dispatchEvent(new Event('ssegu:analytics-consent'));

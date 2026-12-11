@@ -16,10 +16,12 @@ import {
 import { absoluteUrl, breadcrumbJsonLd } from '../../../lib/seo';
 
 export async function getStaticPaths() {
-  return (await getPublishedWorkJobs({ status: 'all' })).map((job) => ({
-    params: { slug: job.slug },
-    props: { job },
-  }));
+  return (await getPublishedWorkJobs({ status: 'all' }))
+    .filter((job) => isEligibleWorkJob(job))
+    .map((job) => ({
+      params: { slug: job.slug },
+      props: { job },
+    }));
 }
 
 const { job } = Astro.props;
@@ -51,6 +53,13 @@ const structuredData = [
   structuredData={structuredData}
 >
   <div class="work-page-shell work-detail-shell">
+    {job.deadline && (
+      <script is:inline define:vars={{ deadline: job.deadline }}>
+        if (deadline < new Date().toISOString().slice(0, 10)) {
+          window.location.replace('/work/jobs/');
+        }
+      </script>
+    )}
     <nav class="work-breadcrumbs" aria-label="Breadcrumb">
       <a href="/work/">Work</a>
       <span aria-hidden="true">/</span>
