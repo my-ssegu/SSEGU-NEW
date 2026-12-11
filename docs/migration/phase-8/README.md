@@ -11,7 +11,12 @@ queries must be preserved by the redirect provider configuration.
 
 Run `npm run generate:redirects` to regenerate the complete checked-in
 `public/_redirects` file. It contains all 1,579 verified 301/410 rules, not
-just representative examples.
+just representative examples. It also adds same-slug fallbacks for Blogger
+date paths (`/:year/:month/:slug.html`), `/p/:slug.html`, and
+`/posts/:slug.html`; exact reviewed redirects run first and preserve any
+changed destination slugs. These rules apply to requests handled by the
+primary Cloudflare Pages project and do not change the active
+`work.ssegu.com` content host.
 
 Run the full source rehearsal with the pinned checkout, then promote the
 generated content with:
@@ -27,6 +32,6 @@ Phase 8 as well: `npm run migrate:phase8 --
 --phase7-artifacts=/tmp/phase7-full-artifacts`.
 
 The migration exceptions are now explicitly dispositioned by the project owner
-and published assets are limited to AVIF/WebP. The release gate remains BLOCK
-until live probes confirm that `work.ssegu.com` returns the reviewed 301
-destinations and the DNS owner records the rollback action.
+and published assets are limited to AVIF/WebP. The legacy `work.ssegu.com` host
+continues serving its existing content and is intentionally not redirected to
+the primary site.

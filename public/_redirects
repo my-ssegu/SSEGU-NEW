@@ -1,19 +1,5 @@
 # Generated from the reviewed Phase 8 redirect map.
 # Cloudflare Pages preserves query strings for these exact-path rules.
-/tv/watch/* /tv/index.html 200
-/tv/country/* /tv/index.html 200
-/tv/category/* /tv/index.html 200
-/tv/language/* /tv/index.html 200
-/tv/trending* /tv/index.html 200
-/tv/countries* /tv/index.html 200
-/tv/categories* /tv/index.html 200
-/tv/languages* /tv/index.html 200
-/tv/multiview* /tv/index.html 200
-/tv/takedown* /tv/index.html 200
-/tv/contact* /tv/index.html 200
-/tv/privacy* /tv/index.html 200
-/tv/disclosure* /tv/index.html 200
-/tv/terms* /tv/index.html 200
 /2023/10/earn-1732-per-video-watching-tiktok.html /earn-1732-per-video-watching-tiktok/ 301
 /2023/10/earn-up-to-us300-day-watching-videos-or.html /earn-up-to-us300-day-watching-videos-or/ 301
 /2023/10/get-paid-249-every-min-watching-google.html /get-paid-249-every-min-watching-google/ 301
@@ -1593,10 +1579,25 @@
 /posts/jobs-in-zanzibar-tanzania.html /work/career-advice/jobs-in-zanzibar-tanzania/ 301
 /posts/jobs-in-ziguinchor-senegal.html /work/career-advice/jobs-in-ziguinchor-senegal/ 301
 /posts/jobs-in-zimbabwe.html /work/career-advice/jobs-in-zimbabwe/ 301
-# Firimu React SPA routes (scoped to /firimu only)
+# Same-slug Blogger fallbacks; exact reviewed redirects above take precedence.
 /firimu /firimu/ 301
-/firimu/* /firimu/index.html 200
-
-# Radio React SPA routes (scoped to /radio only)
 /radio /radio/ 301
+/:year/:month/:slug.html /:slug/ 301
+/p/:slug.html /:slug/ 301
+/posts/:slug.html /:slug/ 301
+/tv/watch/* /tv/index.html 200
+/tv/country/* /tv/index.html 200
+/tv/category/* /tv/index.html 200
+/tv/language/* /tv/index.html 200
+/tv/trending* /tv/index.html 200
+/tv/countries* /tv/index.html 200
+/tv/categories* /tv/index.html 200
+/tv/languages* /tv/index.html 200
+/tv/multiview* /tv/index.html 200
+/tv/takedown* /tv/index.html 200
+/tv/contact* /tv/index.html 200
+/tv/privacy* /tv/index.html 200
+/tv/disclosure* /tv/index.html 200
+/tv/terms* /tv/index.html 200
+/firimu/* /firimu/index.html 200
 /radio/* /radio/index.html 200
