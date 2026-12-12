@@ -199,7 +199,24 @@
     "https://remoteok.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
     "https://remoteok.com/remote-jobs/remote-financial-analyst-transfr-1138847",
     "https://remoteok.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
-    "https://remoteok.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844"
+    "https://remoteok.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+    "https://work.co.ug/jobs/protection-technical-assistant-uganda-kampala-norwegian-refugee-council-nrc-583492",
+    "https://work.co.ug/jobs/senior-corporate-affairs-officer-uganda-national-mining-company-10c3e6",
+    "https://work.co.ug/jobs/facilities-coordinator-raising-the-village-1b2769",
+    "https://work.co.ug/jobs/spa-and-recreation-manager-marriott-international-016381",
+    "https://work.co.ug/jobs/sales-trainee-uganda-rentokil-initial-a63a88",
+    "https://remoteok.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+    "https://remoteok.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+    "https://remoteok.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+    "https://remoteok.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
+    "https://remoteok.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
+    "https://work.co.ug/jobs/platform-communications-officer-community-empowerment-for-peace-and-development-da4e88",
+    "https://work.co.ug/jobs/pharmacy-technician-bugema-university-hospital-69dcbc",
+    "https://work.co.ug/jobs/it-solutions-architect-kcb-bank-uganda-4d71f6",
+    "https://work.co.ug/jobs/supply-chain-specialist-save-the-children-international-81f02e",
+    "https://work.co.ug/jobs/senior-accountant-uganda-railways-corporation-8aad72",
+    "https://work.co.ug/jobs/principal-public-relations-officer-uganda-railways-corporation-3441c6",
+    "https://work.co.ug/jobs/assistant-estates-officer-uganda-railways-corporation-04c21e"
   ],
   "articleHistory": [
     {
@@ -2009,6 +2026,91 @@
       "url": "https://remoteok.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
       "type": "standard",
       "postedAt": "2026-12-11T19:14:11.500Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/protection-technical-assistant-uganda-kampala-norwegian-refugee-council-nrc-583492",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:00:42.012Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-corporate-affairs-officer-uganda-national-mining-company-10c3e6",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:00:45.322Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/facilities-coordinator-raising-the-village-1b2769",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:00:48.657Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/spa-and-recreation-manager-marriott-international-016381",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:00:51.969Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/sales-trainee-uganda-rentokil-initial-a63a88",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:00:55.291Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:00:58.614Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:01:01.957Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:01:05.268Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:01:08.578Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
+      "type": "standard",
+      "postedAt": "2026-12-12T02:01:11.891Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/platform-communications-officer-community-empowerment-for-peace-and-development-da4e88",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:15.199Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/pharmacy-technician-bugema-university-hospital-69dcbc",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:18.520Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/it-solutions-architect-kcb-bank-uganda-4d71f6",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:21.825Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/supply-chain-specialist-save-the-children-international-81f02e",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:25.201Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-accountant-uganda-railways-corporation-8aad72",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:28.499Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/principal-public-relations-officer-uganda-railways-corporation-3441c6",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:31.801Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-estates-officer-uganda-railways-corporation-04c21e",
+      "type": "expiring",
+      "postedAt": "2026-12-12T02:01:35.105Z"
     }
   ],
   "mainArticleHistory": [
