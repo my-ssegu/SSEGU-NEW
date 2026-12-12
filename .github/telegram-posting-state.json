@@ -216,7 +216,17 @@
     "https://work.co.ug/jobs/supply-chain-specialist-save-the-children-international-81f02e",
     "https://work.co.ug/jobs/senior-accountant-uganda-railways-corporation-8aad72",
     "https://work.co.ug/jobs/principal-public-relations-officer-uganda-railways-corporation-3441c6",
-    "https://work.co.ug/jobs/assistant-estates-officer-uganda-railways-corporation-04c21e"
+    "https://work.co.ug/jobs/assistant-estates-officer-uganda-railways-corporation-04c21e",
+    "https://work.co.ug/jobs/customer-service-officer-exports-m-f-africa-global-logistics-uganda-ac92f9",
+    "https://remoteok.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
+    "https://remoteok.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+    "https://remoteok.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
+    "https://remoteok.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+    "https://remoteok.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+    "https://remoteok.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+    "https://remoteok.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+    "https://remoteok.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
+    "https://remoteok.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820"
   ],
   "articleHistory": [
     {
@@ -2111,6 +2121,56 @@
       "url": "https://work.co.ug/jobs/assistant-estates-officer-uganda-railways-corporation-04c21e",
       "type": "expiring",
       "postedAt": "2026-12-12T02:01:35.105Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/customer-service-officer-exports-m-f-africa-global-logistics-uganda-ac92f9",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:19:44.280Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:19:47.656Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:19:51.078Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:19:54.453Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:19:57.835Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:20:01.209Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:20:04.603Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:20:08.023Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:20:11.524Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+      "type": "standard",
+      "postedAt": "2026-12-12T07:20:14.915Z"
     }
   ],
   "mainArticleHistory": [
