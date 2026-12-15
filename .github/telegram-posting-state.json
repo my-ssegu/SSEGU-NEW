@@ -334,7 +334,17 @@
     "https://himalayas.app/companies/syd-life-ai/jobs/growth-associate",
     "https://himalayas.app/companies/syd-life-ai/jobs/qa-engineer",
     "https://himalayas.app/companies/syd-life-ai/jobs/ai-research-engineer",
-    "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer"
+    "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer",
+    "https://remoteok.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+    "https://remoteok.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+    "https://remoteok.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
+    "https://remoteok.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
+    "https://remoteok.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+    "https://remoteok.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816",
+    "https://remoteok.com/remote-jobs/remote-program-specialist-ii-eversana-1138814",
+    "https://remoteok.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813",
+    "https://remoteok.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
+    "https://remoteok.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810"
   ],
   "articleHistory": [
     {
@@ -3050,6 +3060,56 @@
       "url": "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer",
       "type": "expiring",
       "postedAt": "2026-12-15T05:59:05.320Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:00.079Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:03.528Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:06.949Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:10.305Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:13.920Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:17.276Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-program-specialist-ii-eversana-1138814",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:20.718Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:24.054Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:27.370Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
+      "type": "standard",
+      "postedAt": "2026-12-15T11:46:30.703Z"
     }
   ],
   "mainArticleHistory": [
