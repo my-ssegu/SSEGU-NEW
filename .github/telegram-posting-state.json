@@ -491,7 +491,20 @@
     "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
     "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-argentina",
     "https://himalayas.app/companies/ecomseo/jobs/ecommerce-seo-specialist-remote",
-    "https://himalayas.app/companies/datacose/jobs/ai-transformation-lead-senior-product-owner-business-analyst"
+    "https://himalayas.app/companies/datacose/jobs/ai-transformation-lead-senior-product-owner-business-analyst",
+    "https://work.co.ug/jobs/data-analyst-pula-advisors-7498fc",
+    "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+    "https://remoteok.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+    "https://remoteok.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+    "https://remoteok.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+    "https://remoteok.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
+    "https://remoteok.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
+    "https://remoteok.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
+    "https://remoteok.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100",
+    "https://remoteok.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
+    "https://work.co.ug/jobs/retail-banking-department-uganda-relationship-manager-women-in-business-kcb-bank-uganda-1e5709",
+    "https://work.co.ug/jobs/corporate-banking-department-uganda-corporate-banker-corporate-trusteeship-services-kcb-bank-uganda-d502ff",
+    "https://work.co.ug/jobs/assistant-internal-valuer-kcb-bank-uganda-71e596"
   ],
   "articleHistory": [
     {
@@ -4220,6 +4233,71 @@
       "url": "https://himalayas.app/companies/datacose/jobs/ai-transformation-lead-senior-product-owner-business-analyst",
       "type": "expiring",
       "postedAt": "2026-12-19T09:00:56.764Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/data-analyst-pula-advisors-7498fc",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:49:49.990Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:49:53.460Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:49:56.904Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:00.359Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:03.833Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:07.273Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:10.694Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:14.142Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:17.601Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
+      "type": "standard",
+      "postedAt": "2026-12-19T14:50:21.035Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/retail-banking-department-uganda-relationship-manager-women-in-business-kcb-bank-uganda-1e5709",
+      "type": "expiring",
+      "postedAt": "2026-12-19T14:50:24.483Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/corporate-banking-department-uganda-corporate-banker-corporate-trusteeship-services-kcb-bank-uganda-d502ff",
+      "type": "expiring",
+      "postedAt": "2026-12-19T14:50:27.912Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-internal-valuer-kcb-bank-uganda-71e596",
+      "type": "expiring",
+      "postedAt": "2026-12-19T14:50:31.347Z"
     }
   ],
   "mainArticleHistory": [
