@@ -555,7 +555,20 @@
     "https://remoteok.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
     "https://remoteok.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
     "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-    "https://himalayas.app/companies/mdoc/jobs/project-manager"
+    "https://himalayas.app/companies/mdoc/jobs/project-manager",
+    "https://remoteok.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293",
+    "https://remoteok.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
+    "https://remoteok.com/remote-jobs/remote-senior-manager-global-trade-compliance-advanced-technologies-nvidia-1139288",
+    "https://remoteok.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
+    "https://remoteok.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
+    "https://remoteok.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
+    "https://remoteok.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+    "https://remoteok.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+    "https://remoteok.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+    "https://remoteok.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+    "https://work.co.ug/jobs/management-trainee-kcb-bank-uganda-02a4c8",
+    "https://work.co.ug/jobs/assistant-accountant-pr2643-mbarara-district-local-government-8e4e71",
+    "https://work.co.ug/jobs/tourism-officer-pr2399-mbarara-district-local-government-7b2c71"
   ],
   "articleHistory": [
     {
@@ -4702,6 +4715,71 @@
       "url": "https://himalayas.app/companies/mdoc/jobs/project-manager",
       "type": "expiring",
       "postedAt": "2026-12-21T10:18:01.246Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:27:49.191Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:27:52.621Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-manager-global-trade-compliance-advanced-technologies-nvidia-1139288",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:27:56.179Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:27:59.573Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:28:02.919Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:28:06.347Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:28:09.765Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:28:13.143Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:28:16.529Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "type": "standard",
+      "postedAt": "2026-12-21T18:28:19.892Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/management-trainee-kcb-bank-uganda-02a4c8",
+      "type": "expiring",
+      "postedAt": "2026-12-21T18:28:23.255Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-accountant-pr2643-mbarara-district-local-government-8e4e71",
+      "type": "expiring",
+      "postedAt": "2026-12-21T18:28:26.595Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/tourism-officer-pr2399-mbarara-district-local-government-7b2c71",
+      "type": "expiring",
+      "postedAt": "2026-12-21T18:28:29.939Z"
     }
   ],
   "mainArticleHistory": [
