@@ -588,7 +588,19 @@
     "https://remoteok.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
     "https://remoteok.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
     "https://remoteok.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
-    "https://remoteok.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350"
+    "https://remoteok.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+    "https://work.co.ug/jobs/product-security-lead-m-kopa-80d3ed",
+    "https://work.co.ug/jobs/business-mentor-northern-uganda-village-enterprise-593546",
+    "https://work.co.ug/jobs/finance-assistance-world-health-organization-who-94d5d7",
+    "https://work.co.ug/jobs/manager-internal-audit-uganda-national-mining-company-4f0b8c",
+    "https://work.co.ug/jobs/geotechnical-engineer-uganda-national-mining-company-4cea05",
+    "https://remoteok.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+    "https://remoteok.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+    "https://remoteok.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+    "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+    "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+    "https://work.co.ug/jobs/registration-associate-unhcr-5638a2",
+    "https://work.co.ug/jobs/response-preparedness-and-outbreak-coordinator-fhi-360-55409e"
   ],
   "articleHistory": [
     {
@@ -4956,6 +4968,66 @@
       "url": "https://remoteok.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
       "type": "standard",
       "postedAt": "2026-12-22T09:58:09.994Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/product-security-lead-m-kopa-80d3ed",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:22:58.767Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/business-mentor-northern-uganda-village-enterprise-593546",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:02.250Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/finance-assistance-world-health-organization-who-94d5d7",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:05.613Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/manager-internal-audit-uganda-national-mining-company-4f0b8c",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:08.928Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/geotechnical-engineer-uganda-national-mining-company-4cea05",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:12.276Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:15.765Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:19.128Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:22.496Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:25.847Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+      "type": "standard",
+      "postedAt": "2026-12-22T16:23:29.163Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/registration-associate-unhcr-5638a2",
+      "type": "expiring",
+      "postedAt": "2026-12-22T16:23:32.485Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/response-preparedness-and-outbreak-coordinator-fhi-360-55409e",
+      "type": "expiring",
+      "postedAt": "2026-12-22T16:23:35.856Z"
     }
   ],
   "mainArticleHistory": [
