@@ -626,7 +626,17 @@
     "https://remoteok.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
     "https://remoteok.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
     "https://remoteok.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
-    "https://remoteok.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377"
+    "https://remoteok.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+    "https://work.co.ug/jobs/channels-integration-specialist-kcb-bank-uganda-32ae1a",
+    "https://remoteok.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
+    "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+    "https://remoteok.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
+    "https://remoteok.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
+    "https://remoteok.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+    "https://remoteok.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
+    "https://remoteok.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
+    "https://remoteok.com/remote-jobs/remote-associate-account-executive-firemon-1139362",
+    "https://remoteok.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361"
   ],
   "articleHistory": [
     {
@@ -5224,6 +5234,56 @@
       "url": "https://remoteok.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
       "type": "standard",
       "postedAt": "2026-12-23T16:11:13.952Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/channels-integration-specialist-kcb-bank-uganda-32ae1a",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:18:53.286Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:18:56.658Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:00.042Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:03.508Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:06.993Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:10.374Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:13.734Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:17.174Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-associate-account-executive-firemon-1139362",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:20.647Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+      "type": "standard",
+      "postedAt": "2026-12-23T20:19:24.155Z"
     }
   ],
   "mainArticleHistory": [
