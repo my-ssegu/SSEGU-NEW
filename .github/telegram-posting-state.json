@@ -616,7 +616,17 @@
     "https://himalayas.app/companies/owow/jobs/german-linguistic-specialist",
     "https://himalayas.app/companies/owow/jobs/french-linguistic-specialist",
     "https://himalayas.app/companies/mdoc/jobs/senior-ml-scientist-edge-multilingual",
-    "https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder"
+    "https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder",
+    "https://remoteok.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+    "https://remoteok.com/remote-jobs/remote-senior-account-executive-higher-education-everbridge-1139385",
+    "https://remoteok.com/remote-jobs/remote-expansion-account-executive-intermedia-1139384",
+    "https://remoteok.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+    "https://remoteok.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+    "https://remoteok.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+    "https://remoteok.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+    "https://remoteok.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
+    "https://remoteok.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+    "https://remoteok.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377"
   ],
   "articleHistory": [
     {
@@ -5164,6 +5174,56 @@
       "url": "https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder",
       "type": "expiring",
       "postedAt": "2026-12-23T09:45:12.951Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:10:42.879Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-account-executive-higher-education-everbridge-1139385",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:10:46.474Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-expansion-account-executive-intermedia-1139384",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:10:49.911Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:10:53.427Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:10:56.825Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:11:00.252Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:11:03.656Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:11:07.073Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:11:10.475Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+      "type": "standard",
+      "postedAt": "2026-12-23T16:11:13.952Z"
     }
   ],
   "mainArticleHistory": [
