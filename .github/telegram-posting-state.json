@@ -649,7 +649,19 @@
     "https://remoteok.com/remote-jobs/remote-director-corporate-strategy-lyra-health-1139440",
     "https://himalayas.app/companies/dreamweaver/jobs/inbound-sales-closer-and-client-concierge",
     "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development",
-    "https://himalayas.app/companies/little-chicken/jobs/senior-google-ads-specialist-freelance-part-time"
+    "https://himalayas.app/companies/little-chicken/jobs/senior-google-ads-specialist-freelance-part-time",
+    "https://work.co.ug/jobs/business-development-leads-m-f-africa-global-logistics-uganda-8f4cca",
+    "https://work.co.ug/jobs/senior-financial-accountant-senior-analyst-revenue-cost-and-inventory-cellulant-2b79e7",
+    "https://remoteok.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+    "https://remoteok.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+    "https://remoteok.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+    "https://remoteok.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
+    "https://remoteok.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433",
+    "https://remoteok.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
+    "https://remoteok.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
+    "https://remoteok.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+    "https://work.co.ug/jobs/assistant-manager-credit-operations-kcb-bank-uganda-8dfcbc",
+    "https://work.co.ug/jobs/monitoring-and-evaluation-officer-makerere-university-business-school-mubs-2cb220"
   ],
   "articleHistory": [
     {
@@ -5440,6 +5452,66 @@
       "url": "https://himalayas.app/companies/little-chicken/jobs/senior-google-ads-specialist-freelance-part-time",
       "type": "expiring",
       "postedAt": "2026-12-24T10:00:02.761Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/business-development-leads-m-f-africa-global-logistics-uganda-8f4cca",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:01:43.809Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-financial-accountant-senior-analyst-revenue-cost-and-inventory-cellulant-2b79e7",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:01:47.181Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:01:50.510Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:01:53.847Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:01:57.197Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:02:00.555Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:02:03.930Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:02:07.260Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:02:10.674Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+      "type": "standard",
+      "postedAt": "2026-12-24T16:02:14.000Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-manager-credit-operations-kcb-bank-uganda-8dfcbc",
+      "type": "expiring",
+      "postedAt": "2026-12-24T16:02:17.351Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/monitoring-and-evaluation-officer-makerere-university-business-school-mubs-2cb220",
+      "type": "expiring",
+      "postedAt": "2026-12-24T16:02:20.693Z"
     }
   ],
   "mainArticleHistory": [
