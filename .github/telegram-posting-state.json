@@ -792,7 +792,22 @@
     "https://work.co.ug/jobs/senior-geophysicist-uganda-national-mining-company-2b74cd",
     "https://work.co.ug/jobs/exploration-geologist-uganda-national-mining-company-f70f9b",
     "https://work.co.ug/jobs/risk-and-compliance-officer-uganda-national-mining-company-9d4687",
-    "https://work.co.ug/jobs/receptionist-front-office-britop-eco-resort-hotel-ltd-52a3fc"
+    "https://work.co.ug/jobs/receptionist-front-office-britop-eco-resort-hotel-ltd-52a3fc",
+    "https://work.co.ug/jobs/systems-completion-coordinator-til-mcdermott-00817e",
+    "https://remoteok.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+    "https://remoteok.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+    "https://remoteok.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+    "https://remoteok.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
+    "https://remoteok.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+    "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+    "https://remoteok.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+    "https://remoteok.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+    "https://work.co.ug/jobs/human-resources-officer-uganda-educate-540227",
+    "https://himalayas.app/companies/itutoronline/jobs/online-programming-tutor-freelance-remote-europe",
+    "https://himalayas.app/companies/itutoronline/jobs/online-accounting-and-finance-tutor-freelance-remote-europe",
+    "https://himalayas.app/companies/itutoronline/jobs/online-law-tutor-freelance-remote-europe",
+    "https://himalayas.app/companies/itutoronline/jobs/online-maths-tutor-freelance-remote-europe",
+    "https://himalayas.app/companies/itutoronline/jobs/online-statistics-tutor-freelance-remote-europe"
   ],
   "articleHistory": [
     {
@@ -6480,6 +6495,81 @@
       "url": "https://work.co.ug/jobs/receptionist-front-office-britop-eco-resort-hotel-ltd-52a3fc",
       "type": "expiring",
       "postedAt": "2026-12-28T19:39:21.268Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/systems-completion-coordinator-til-mcdermott-00817e",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:08.562Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:11.957Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:15.394Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:18.817Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:22.232Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:25.648Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:29.064Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:32.516Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:35.913Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/human-resources-officer-uganda-educate-540227",
+      "type": "standard",
+      "postedAt": "2026-12-29T00:00:39.299Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/itutoronline/jobs/online-programming-tutor-freelance-remote-europe",
+      "type": "expiring",
+      "postedAt": "2026-12-29T00:00:42.692Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/itutoronline/jobs/online-accounting-and-finance-tutor-freelance-remote-europe",
+      "type": "expiring",
+      "postedAt": "2026-12-29T00:00:46.071Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/itutoronline/jobs/online-law-tutor-freelance-remote-europe",
+      "type": "expiring",
+      "postedAt": "2026-12-29T00:00:49.443Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/itutoronline/jobs/online-maths-tutor-freelance-remote-europe",
+      "type": "expiring",
+      "postedAt": "2026-12-29T00:00:52.820Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/itutoronline/jobs/online-statistics-tutor-freelance-remote-europe",
+      "type": "expiring",
+      "postedAt": "2026-12-29T00:00:56.240Z"
     }
   ],
   "mainArticleHistory": [
