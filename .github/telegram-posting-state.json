@@ -818,7 +818,26 @@
     "https://himalayas.app/companies/pikzels/jobs/head-of-content",
     "https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation",
     "https://himalayas.app/companies/humanity-protocol/jobs/business-development-lead",
-    "https://work.co.ug/jobs/forensic-investigator-electronic-digital-frauds-kcb-bank-uganda-430d8f"
+    "https://work.co.ug/jobs/forensic-investigator-electronic-digital-frauds-kcb-bank-uganda-430d8f",
+    "https://work.co.ug/jobs/education-assistant-grade-ii-mpigi-district-local-government-bfc660",
+    "https://work.co.ug/jobs/engineering-coordinator-marriott-international-4df127",
+    "https://work.co.ug/jobs/commodity-warehouse-supervisor-coffee-expert-m-f-africa-global-logistics-uganda-aee062",
+    "https://work.co.ug/jobs/associate-consultant-internal-medicine-surgery-mityana-district-local-government-328c42",
+    "https://work.co.ug/jobs/assistant-engineering-manager-marriott-international-3f4776",
+    "https://work.co.ug/jobs/salesforce-operations-senior-manager-superside-2696e6",
+    "https://work.co.ug/jobs/ofice-attendant-pr2932-rwampara-district-local-government-ba8670",
+    "https://work.co.ug/jobs/multigres-deployment-engineer-supabase-e0fb68",
+    "https://work.co.ug/jobs/senior-developer-relations-twitter-brand-rep-supabase-d1638f",
+    "https://work.co.ug/jobs/product-manager-spark-supabase-b7f573",
+    "https://work.co.ug/jobs/assistant-lecturer-biochemistry-mbarara-university-of-science-and-technology-de89bb",
+    "https://work.co.ug/jobs/lecturer-biotechnology-mbarara-university-of-science-and-technology-406ff3",
+    "https://work.co.ug/jobs/laboratory-technician-biomedical-sciences-and-engineering-mbarara-university-of-science-and-technology-33671a",
+    "https://work.co.ug/jobs/assistant-lecturer-plant-biology-pathology-breeding-and-genomics-mbarara-university-of-science-and-technology-7f0f1e",
+    "https://work.co.ug/jobs/assistant-lecturer-computer-science-mbarara-university-of-science-and-technology-21723a",
+    "https://work.co.ug/jobs/lecturer-pharmacognosy-mbarara-university-of-science-and-technology-6b48f9",
+    "https://work.co.ug/jobs/library-clerk-mbarara-university-of-science-and-technology-d74c88",
+    "https://work.co.ug/jobs/lecturer-radiology-mbarara-university-of-science-and-technology-83190b",
+    "https://work.co.ug/jobs/senior-executive-assistant-uganda-national-mining-company-1309b9"
   ],
   "articleHistory": [
     {
@@ -6678,6 +6697,101 @@
       "url": "https://work.co.ug/jobs/forensic-investigator-electronic-digital-frauds-kcb-bank-uganda-430d8f",
       "type": "expiring",
       "postedAt": "2026-12-29T10:40:32.227Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/education-assistant-grade-ii-mpigi-district-local-government-bfc660",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:53:58.414Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/engineering-coordinator-marriott-international-4df127",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:01.812Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/commodity-warehouse-supervisor-coffee-expert-m-f-africa-global-logistics-uganda-aee062",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:05.205Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/associate-consultant-internal-medicine-surgery-mityana-district-local-government-328c42",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:08.574Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-engineering-manager-marriott-international-3f4776",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:11.923Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/salesforce-operations-senior-manager-superside-2696e6",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:15.374Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/ofice-attendant-pr2932-rwampara-district-local-government-ba8670",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:18.909Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/multigres-deployment-engineer-supabase-e0fb68",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:22.356Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-developer-relations-twitter-brand-rep-supabase-d1638f",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:25.837Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/product-manager-spark-supabase-b7f573",
+      "type": "standard",
+      "postedAt": "2026-12-29T16:54:29.243Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-lecturer-biochemistry-mbarara-university-of-science-and-technology-de89bb",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:32.587Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/lecturer-biotechnology-mbarara-university-of-science-and-technology-406ff3",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:35.942Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/laboratory-technician-biomedical-sciences-and-engineering-mbarara-university-of-science-and-technology-33671a",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:39.303Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-lecturer-plant-biology-pathology-breeding-and-genomics-mbarara-university-of-science-and-technology-7f0f1e",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:42.657Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-lecturer-computer-science-mbarara-university-of-science-and-technology-21723a",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:46.014Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/lecturer-pharmacognosy-mbarara-university-of-science-and-technology-6b48f9",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:49.425Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/library-clerk-mbarara-university-of-science-and-technology-d74c88",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:52.807Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/lecturer-radiology-mbarara-university-of-science-and-technology-83190b",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:56.175Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-executive-assistant-uganda-national-mining-company-1309b9",
+      "type": "expiring",
+      "postedAt": "2026-12-29T16:54:59.589Z"
     }
   ],
   "mainArticleHistory": [
