@@ -837,7 +837,18 @@
     "https://work.co.ug/jobs/lecturer-pharmacognosy-mbarara-university-of-science-and-technology-6b48f9",
     "https://work.co.ug/jobs/library-clerk-mbarara-university-of-science-and-technology-d74c88",
     "https://work.co.ug/jobs/lecturer-radiology-mbarara-university-of-science-and-technology-83190b",
-    "https://work.co.ug/jobs/senior-executive-assistant-uganda-national-mining-company-1309b9"
+    "https://work.co.ug/jobs/senior-executive-assistant-uganda-national-mining-company-1309b9",
+    "https://work.co.ug/jobs/software-engineer-turso-supabase-ba706e",
+    "https://work.co.ug/jobs/finops-data-engineer-supabase-a7d239",
+    "https://work.co.ug/jobs/platform-engineer-edge-and-networking-supabase-8c06af",
+    "https://work.co.ug/jobs/support-engineer-emea-weekends-supabase-89a790",
+    "https://work.co.ug/jobs/visual-designer-canonical-93d920",
+    "https://work.co.ug/jobs/site-reliability-engineer-canonical-33c1ee",
+    "https://work.co.ug/jobs/software-engineer-openstack-canonical-f60ede",
+    "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator",
+    "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager",
+    "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer",
+    "https://himalayas.app/companies/mini-o/jobs/remote-sales-champion-u-s-backyard-offices-full-time-outside-the-u-s"
   ],
   "articleHistory": [
     {
@@ -6792,6 +6803,61 @@
       "url": "https://work.co.ug/jobs/senior-executive-assistant-uganda-national-mining-company-1309b9",
       "type": "expiring",
       "postedAt": "2026-12-29T16:54:59.589Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/software-engineer-turso-supabase-ba706e",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:17.068Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/finops-data-engineer-supabase-a7d239",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:20.610Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/platform-engineer-edge-and-networking-supabase-8c06af",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:23.981Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/support-engineer-emea-weekends-supabase-89a790",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:27.342Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/visual-designer-canonical-93d920",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:30.725Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/site-reliability-engineer-canonical-33c1ee",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:34.120Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/software-engineer-openstack-canonical-f60ede",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:37.516Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:40.885Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:44.233Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer",
+      "type": "standard",
+      "postedAt": "2026-12-29T21:39:47.790Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/mini-o/jobs/remote-sales-champion-u-s-backyard-offices-full-time-outside-the-u-s",
+      "type": "expiring",
+      "postedAt": "2026-12-29T21:39:51.136Z"
     }
   ],
   "mainArticleHistory": [
