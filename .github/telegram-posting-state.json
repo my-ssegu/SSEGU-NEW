@@ -848,7 +848,17 @@
     "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator",
     "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager",
     "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer",
-    "https://himalayas.app/companies/mini-o/jobs/remote-sales-champion-u-s-backyard-offices-full-time-outside-the-u-s"
+    "https://himalayas.app/companies/mini-o/jobs/remote-sales-champion-u-s-backyard-offices-full-time-outside-the-u-s",
+    "https://work.co.ug/jobs/executive-steward-marriott-international-c18144",
+    "https://work.co.ug/jobs/assistant-accountant-mityana-district-local-government-5a1d4f",
+    "https://work.co.ug/jobs/masters-student-infectious-diseases-institute-makerere-university-391753",
+    "https://work.co.ug/jobs/assistant-lecturer-curriculum-studies-mbarara-university-of-science-and-technology-50fab0",
+    "https://work.co.ug/jobs/senior-lecturer-crop-protection-mbarara-university-of-science-and-technology-450045",
+    "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+    "https://remoteok.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "https://remoteok.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549"
   ],
   "articleHistory": [
     {
@@ -2745,7 +2755,41 @@
     "https://work.co.ug/jobs/assistant-lecturer-computer-science-mbarara-university-of-science-and-technology-21723a",
     "https://work.co.ug/jobs/lecturer-pharmacognosy-mbarara-university-of-science-and-technology-6b48f9",
     "https://work.co.ug/jobs/library-clerk-mbarara-university-of-science-and-technology-d74c88",
-    "https://work.co.ug/jobs/lecturer-radiology-mbarara-university-of-science-and-technology-83190b"
+    "https://work.co.ug/jobs/lecturer-radiology-mbarara-university-of-science-and-technology-83190b",
+    "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+    "https://remoteok.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "https://remoteok.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+    "https://remoteok.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+    "https://remoteok.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+    "https://remoteok.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
+    "https://remoteok.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+    "https://remoteok.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
+    "https://remoteok.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539",
+    "https://remoteok.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+    "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project",
+    "https://himalayas.app/companies/g2i-inc/jobs/weather-climate-modeling-expert-ai-research-project",
+    "https://himalayas.app/companies/g2i-inc/jobs/chip-design-eda-expert-ai-research-project",
+    "https://himalayas.app/companies/g2i-inc/jobs/bioinformatics-expert-ai-research-project",
+    "https://himalayas.app/companies/g2i-inc/jobs/quantum-computing-expert-ai-research-project",
+    "https://himalayas.app/companies/g2i-inc/jobs/physics-expert-ai-research-project",
+    "https://himalayas.app/companies/boosta/jobs/senior-security-specialist-head-office",
+    "https://himalayas.app/companies/micro1/jobs/computational-mathematician-lean-4",
+    "https://himalayas.app/companies/vosgate/jobs/assistant-e-communication-et-relation-client-conciergerie-h-f",
+    "https://work.co.ug/jobs/regional-business-manager-clean-cooking-lpg-uganda-sun-king-25ea6f",
+    "https://work.co.ug/jobs/marketing-and-communications-manager-heritage-international-school-d539dd",
+    "https://work.co.ug/jobs/masters-student-infectious-diseases-institute-makerere-university-391753",
+    "https://work.co.ug/jobs/executive-steward-marriott-international-c18144",
+    "https://work.co.ug/jobs/assistant-accountant-mityana-district-local-government-5a1d4f",
+    "https://work.co.ug/jobs/senior-communications-specialist-social-media-canonical-414930",
+    "https://work.co.ug/jobs/health-assistant-pr2865-rwampara-district-local-government-90e85d",
+    "https://work.co.ug/jobs/assistant-lecturer-curriculum-studies-mbarara-university-of-science-and-technology-50fab0",
+    "https://work.co.ug/jobs/senior-lecturer-crop-protection-mbarara-university-of-science-and-technology-450045",
+    "https://work.co.ug/jobs/group-financial-controller-canonical-479c39",
+    "https://work.co.ug/jobs/data-entrant-economist-mbarara-university-of-science-and-technology-dff59c",
+    "https://work.co.ug/jobs/lecturer-mathematics-mbarara-university-of-science-and-technology-d77b50",
+    "https://work.co.ug/jobs/deputy-chief-estates-officer-mbarara-university-of-science-and-technology-2fd374"
   ],
   "jobBatchInitialized": true,
   "jobHistory": [
@@ -6858,6 +6902,56 @@
       "url": "https://himalayas.app/companies/mini-o/jobs/remote-sales-champion-u-s-backyard-offices-full-time-outside-the-u-s",
       "type": "expiring",
       "postedAt": "2026-12-29T21:39:51.136Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/executive-steward-marriott-international-c18144",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:28:47.534Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-accountant-mityana-district-local-government-5a1d4f",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:28:50.971Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/masters-student-infectious-diseases-institute-makerere-university-391753",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:28:54.396Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-lecturer-curriculum-studies-mbarara-university-of-science-and-technology-50fab0",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:28:57.819Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-lecturer-crop-protection-mbarara-university-of-science-and-technology-450045",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:29:01.255Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:29:04.680Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:29:08.116Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:29:11.561Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:29:15.022Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+      "type": "standard",
+      "postedAt": "2026-12-30T10:29:18.412Z"
     }
   ],
   "mainArticleHistory": [
