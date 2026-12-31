@@ -885,7 +885,17 @@
     "https://himalayas.app/companies/lingo-galaxy/jobs/we-are-hiring-remote-freelance-native-language-teachers-9639363044",
     "https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor",
     "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients",
-    "https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm"
+    "https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm",
+    "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+    "https://remoteok.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+    "https://remoteok.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+    "https://remoteok.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+    "https://remoteok.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+    "https://remoteok.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+    "https://remoteok.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+    "https://remoteok.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+    "https://work.co.ug/jobs/riggers-m-f-africa-global-logistics-uganda-42a430",
+    "https://work.co.ug/jobs/senior-product-designer-supabase-fdc274"
   ],
   "articleHistory": [
     {
@@ -7143,6 +7153,56 @@
       "url": "https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm",
       "type": "expiring",
       "postedAt": "2026-12-31T10:27:32.572Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:27.200Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:30.653Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:34.125Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:37.563Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:41.029Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:44.488Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:47.928Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:51.365Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/riggers-m-f-africa-global-logistics-uganda-42a430",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:54.838Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-product-designer-supabase-fdc274",
+      "type": "standard",
+      "postedAt": "2026-12-31T16:55:58.257Z"
     }
   ],
   "mainArticleHistory": [
