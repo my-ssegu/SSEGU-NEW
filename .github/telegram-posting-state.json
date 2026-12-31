@@ -895,7 +895,21 @@
     "https://remoteok.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
     "https://remoteok.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
     "https://work.co.ug/jobs/riggers-m-f-africa-global-logistics-uganda-42a430",
-    "https://work.co.ug/jobs/senior-product-designer-supabase-fdc274"
+    "https://work.co.ug/jobs/senior-product-designer-supabase-fdc274",
+    "https://work.co.ug/jobs/engineering-manager-warehouse-supabase-7c35ad",
+    "https://work.co.ug/jobs/engineering-manager-realtime-supabase-554e85",
+    "https://work.co.ug/jobs/account-executive-german-speaking-supabase-dfd58d",
+    "https://work.co.ug/jobs/supply-chain-quantification-analytics-tool-advisor-afghs-path-path-334a30",
+    "https://work.co.ug/jobs/senior-research-associate-spark-microgrants-bd1f07",
+    "https://work.co.ug/jobs/engineering-manager-distributed-systems-python-go-canonical-ad8aef",
+    "https://work.co.ug/jobs/performance-engineer-benchmarking-supabase-d9b27e",
+    "https://work.co.ug/jobs/customer-operations-associate-rwanda-turaco-d5f9c0",
+    "https://work.co.ug/jobs/accounts-payable-clerk-canonical-122df5",
+    "https://work.co.ug/jobs/embedded-devices-software-solution-sales-account-manager-canonical-ebdbef",
+    "https://himalayas.app/companies/mdoc/jobs/dietitian",
+    "https://himalayas.app/companies/eyeball-factory/jobs/senior-video-editor-direct-response-ads-772192000",
+    "https://himalayas.app/companies/the-door-global/jobs/especialista-em-growth-e-monetizacao-de-app-remoto-pj",
+    "https://work.co.ug/jobs/driver-pr-2882-rwampara-district-local-government-f9d331"
   ],
   "articleHistory": [
     {
@@ -7203,6 +7217,76 @@
       "url": "https://work.co.ug/jobs/senior-product-designer-supabase-fdc274",
       "type": "standard",
       "postedAt": "2026-12-31T16:55:58.257Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/engineering-manager-warehouse-supabase-7c35ad",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:07:57.767Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/engineering-manager-realtime-supabase-554e85",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:01.129Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/account-executive-german-speaking-supabase-dfd58d",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:04.526Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/supply-chain-quantification-analytics-tool-advisor-afghs-path-path-334a30",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:07.898Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/senior-research-associate-spark-microgrants-bd1f07",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:11.306Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/engineering-manager-distributed-systems-python-go-canonical-ad8aef",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:14.662Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/performance-engineer-benchmarking-supabase-d9b27e",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:18.017Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/customer-operations-associate-rwanda-turaco-d5f9c0",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:21.382Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/accounts-payable-clerk-canonical-122df5",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:24.730Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/embedded-devices-software-solution-sales-account-manager-canonical-ebdbef",
+      "type": "standard",
+      "postedAt": "2026-12-31T21:08:28.111Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/mdoc/jobs/dietitian",
+      "type": "expiring",
+      "postedAt": "2026-12-31T21:08:31.480Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/eyeball-factory/jobs/senior-video-editor-direct-response-ads-772192000",
+      "type": "expiring",
+      "postedAt": "2026-12-31T21:08:34.919Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/the-door-global/jobs/especialista-em-growth-e-monetizacao-de-app-remoto-pj",
+      "type": "expiring",
+      "postedAt": "2026-12-31T21:08:38.286Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/driver-pr-2882-rwampara-district-local-government-f9d331",
+      "type": "expiring",
+      "postedAt": "2026-12-31T21:08:41.678Z"
     }
   ],
   "mainArticleHistory": [
