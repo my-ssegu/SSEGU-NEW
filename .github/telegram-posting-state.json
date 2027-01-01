@@ -932,7 +932,23 @@
     "https://remoteok.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
     "https://work.co.ug/jobs/officer-procurement-uganda-communications-commission-0f0fc0",
     "https://work.co.ug/jobs/principal-hses-specialist-mcdermott-13021c",
-    "https://work.co.ug/jobs/national-consultancy-public-finance-specialist-integrated-development-financing-assessment-and-strategy-idfas-united-nations-population-fund-unfpa-aa3989"
+    "https://work.co.ug/jobs/national-consultancy-public-finance-specialist-integrated-development-financing-assessment-and-strategy-idfas-united-nations-population-fund-unfpa-aa3989",
+    "https://work.co.ug/jobs/pharmacist-mityana-district-local-government-da866c",
+    "https://remoteok.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+    "https://remoteok.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+    "https://remoteok.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+    "https://remoteok.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+    "https://remoteok.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+    "https://remoteok.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+    "https://remoteok.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+    "https://work.co.ug/jobs/assistant-crane-operator-m-f-africa-global-logistics-uganda-be5068",
+    "https://work.co.ug/jobs/corporate-sales-support-executive-safeboda-b64837",
+    "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share",
+    "https://himalayas.app/companies/landlord-org/jobs/remote-property-manager-assistant",
+    "https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global",
+    "https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global",
+    "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global",
+    "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global"
   ],
   "articleHistory": [
     {
@@ -7462,6 +7478,86 @@
       "url": "https://work.co.ug/jobs/national-consultancy-public-finance-specialist-integrated-development-financing-assessment-and-strategy-idfas-united-nations-population-fund-unfpa-aa3989",
       "type": "expiring",
       "postedAt": "2027-01-01T17:01:51.535Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/pharmacist-mityana-district-local-government-da866c",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:30:50.242Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:30:53.649Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:30:57.079Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:00.502Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:03.936Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:07.338Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:10.738Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:14.170Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-crane-operator-m-f-africa-global-logistics-uganda-be5068",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:17.606Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/corporate-sales-support-executive-safeboda-b64837",
+      "type": "standard",
+      "postedAt": "2027-01-01T21:31:21.048Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share",
+      "type": "expiring",
+      "postedAt": "2027-01-01T21:31:24.501Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/landlord-org/jobs/remote-property-manager-assistant",
+      "type": "expiring",
+      "postedAt": "2027-01-01T21:31:27.914Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global",
+      "type": "expiring",
+      "postedAt": "2027-01-01T21:31:31.377Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global",
+      "type": "expiring",
+      "postedAt": "2027-01-01T21:31:34.790Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global",
+      "type": "expiring",
+      "postedAt": "2027-01-01T21:31:38.194Z"
+    },
+    {
+      "url": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global",
+      "type": "expiring",
+      "postedAt": "2027-01-01T21:31:41.610Z"
     }
   ],
   "mainArticleHistory": [
