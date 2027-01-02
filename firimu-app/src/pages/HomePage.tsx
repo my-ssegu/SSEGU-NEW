@@ -26,6 +26,7 @@ const VJ_FILTERS = [
   { slug: 'vj-jingo', label: 'VJ Jingo' },
   { slug: 'vj-muba', label: 'VJ Muba' },
   { slug: 'vj-ulio', label: 'VJ Ulio' },
+  { slug: 'vj-sou', label: 'VJ Sou' },
 ];
 
 const PAGE_SIZE = 24;
