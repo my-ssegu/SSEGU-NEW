@@ -15,6 +15,7 @@ import { MovieCard } from '../components/MovieCard';
 import { useCatalog } from '../context/CatalogContext';
 import { usePageSEO } from '../hooks/usePageSEO';
 import type { MovieItem } from '../types/movie';
+import { PINNED_AVENGERS_MOVIE } from '../data/pinnedMovies';
 
 export const MoviePage: React.FC = () => {
   const location = useLocation();
@@ -143,6 +144,7 @@ export const MoviePage: React.FC = () => {
   }
 
   const parts = movie.parts && movie.parts.length > 0 ? movie.parts : [];
+  const isQualitySelection = movie.id === PINNED_AVENGERS_MOVIE.id;
   const safePartIndex = Math.min(selectedPartIndex, Math.max(0, parts.length - 1));
   const activePart = parts[safePartIndex];
   const isSeries =
@@ -219,7 +221,7 @@ export const MoviePage: React.FC = () => {
           </Link>
           <span aria-hidden="true">·</span>
           <span>{movie.genres.join(', ')}</span>
-          {parts.length > 1 && (
+          {parts.length > 1 && !isQualitySelection && (
             <>
               <span aria-hidden="true">·</span>
               <span>
@@ -258,7 +260,7 @@ export const MoviePage: React.FC = () => {
             <div className="flex items-center gap-2.5">
               <Layers className="h-4 w-4 text-[#E50914]" aria-hidden="true" />
               <h2 id="parts-heading" className="font-display text-base font-bold text-white sm:text-lg">
-                {isSeries ? `Episodes (${parts.length})` : `Parts (${parts.length})`}
+                {isQualitySelection ? 'Video Quality' : isSeries ? `Episodes (${parts.length})` : `Parts (${parts.length})`}
               </h2>
               {activePart && (
                 <span className="text-xs text-zinc-400 tabular-nums">
@@ -324,7 +326,7 @@ export const MoviePage: React.FC = () => {
                         isSelected ? 'text-white/85' : 'text-zinc-400'
                       }`}
                     >
-                      {isSelected ? 'Ready to play' : `Part ${part.index}`}
+                      {isSelected ? 'Ready to play' : isQualitySelection ? 'Switch quality' : `Part ${part.index}`}
                     </span>
                   </span>
                 </button>
