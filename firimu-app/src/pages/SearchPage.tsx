@@ -15,6 +15,7 @@ const QUICK_LABELS = [
   { slug: 'vj-junior', label: 'VJ Junior' },
   { slug: 'vj-emmy', label: 'VJ Emmy' },
   { slug: 'vj-mark', label: 'VJ Mark' },
+  { slug: 'vj-sou', label: 'VJ Sou' },
 ];
 
 export const SearchPage: React.FC = () => {
