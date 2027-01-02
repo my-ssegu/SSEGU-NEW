@@ -4,6 +4,7 @@ import {
   type RawBloggerEntry,
 } from '../utils/bloggerParser';
 import type { BloggerPageItem, CatalogResponse, MovieItem } from '../types/movie';
+import { PINNED_AVENGERS_MOVIE } from '../data/pinnedMovies';
 
 const BLOGGER_ORIGIN = 'https://vj.ssegu.com';
 const API_BASE = '/firimu/api';
@@ -79,6 +80,12 @@ async function fetchCatalogViaJsonp(): Promise<CatalogResponse> {
       seen.add(parsed.path);
       movies.push(parsed);
     }
+  }
+
+  // Include the curated VJ Sou release when the live app falls back to Blogger JSONP.
+  if (!seen.has(PINNED_AVENGERS_MOVIE.path)) {
+    movies.unshift(PINNED_AVENGERS_MOVIE);
+    seen.add(PINNED_AVENGERS_MOVIE.path);
   }
 
   const genreCounts = new Map<string, { label: string; slug: string; count: number }>();
