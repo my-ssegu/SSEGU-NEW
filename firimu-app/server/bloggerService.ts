@@ -4,6 +4,7 @@ import {
   type RawBloggerEntry,
 } from '../src/utils/bloggerParser.ts';
 import type { BloggerPageItem, CatalogResponse, MovieItem } from '../src/types/movie.ts';
+import { PINNED_AVENGERS_MOVIE } from '../src/data/pinnedMovies.ts';
 
 const BLOGGER_ORIGIN = 'https://vj.ssegu.com';
 const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
@@ -80,6 +81,12 @@ export async function fetchAllBloggerMovies(forceRefresh = false): Promise<Catal
         seenPaths.add(parsed.path);
         movies.push(parsed);
       }
+    }
+
+    // Keep this manually curated VJ Sou release in the Firimu catalog even when it is not in Blogger.
+    if (!seenPaths.has(PINNED_AVENGERS_MOVIE.path)) {
+      movies.unshift(PINNED_AVENGERS_MOVIE);
+      seenPaths.add(PINNED_AVENGERS_MOVIE.path);
     }
 
     // Build category and VJ index counts
