@@ -110,6 +110,7 @@ export const VJ_LABEL_MAP: Record<string, string> = {
   'vj-jingo': 'VJ Jingo',
   'vj-muba': 'VJ Muba',
   'vj-ulio': 'VJ Ulio',
+  'vj-sou': 'VJ Sou',
   'vj-icep': 'VJ Icep',
   'vj-chris-edwards': 'VJ Chris Edwards',
   'vj-mk-kisuule': 'VJ MK Kisuule',
