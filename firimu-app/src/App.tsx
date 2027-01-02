@@ -44,6 +44,7 @@ const AppShell: React.FC = () => {
           <Route path="/" element={<HomePage />} />
           <Route path="/search" element={<SearchPage />} />
           <Route path="/search/label/:label" element={<CategoryPage />} />
+          <Route path="/watch/movie/:slug" element={<MoviePage />} />
           <Route path="/p/:slug" element={<StaticPage />} />
           {/* Exact Blogger post URL structure: /2026/11/kali-mu-vj-emmy-mortuary-assistant.html */}
           <Route path="/:year/:month/:slug" element={<MoviePage />} />
