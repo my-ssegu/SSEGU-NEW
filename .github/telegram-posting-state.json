@@ -948,7 +948,18 @@
     "https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global",
     "https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global",
     "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global",
-    "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global"
+    "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global",
+    "https://work.co.ug/jobs/assistant-director-of-finance-marriott-international-e3888d",
+    "https://work.co.ug/jobs/assistant-veterinary-officer-and-assistant-animal-husbandry-officer-mpigi-district-local-government-364040",
+    "https://work.co.ug/jobs/warehouse-supervisor-m-f-africa-global-logistics-uganda-12c0d6",
+    "https://work.co.ug/jobs/guest-services-supervisor-marriott-international-d222c7",
+    "https://work.co.ug/jobs/ducting-supervisor-cementers-uganda-4e09c4",
+    "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+    "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "https://remoteok.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+    "https://remoteok.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+    "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+    "https://work.co.ug/jobs/enrolled-nurse-pr2845-rwampara-district-local-government-d1dba9"
   ],
   "articleHistory": [
     {
@@ -2945,7 +2956,22 @@
     "https://work.co.ug/jobs/commercial-officer-mpigi-district-local-government-684227",
     "https://work.co.ug/jobs/salon-manager-marriott-international-3e1f5b",
     "https://work.co.ug/jobs/site-engineer-04-slots-cementers-uganda-3f96c1",
-    "https://work.co.ug/jobs/assistant-crane-operator-m-f-africa-global-logistics-uganda-be5068"
+    "https://work.co.ug/jobs/assistant-crane-operator-m-f-africa-global-logistics-uganda-be5068",
+    "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+    "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "https://remoteok.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+    "https://remoteok.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+    "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+    "https://remoteok.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+    "https://himalayas.app/companies/tutorabc-global-ltd/jobs/part-time-remote-esl-teacher-materials-students-provided",
+    "https://himalayas.app/companies/pigment-is/jobs/in-house-creator",
+    "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance",
+    "https://work.co.ug/jobs/warehouse-supervisor-m-f-africa-global-logistics-uganda-12c0d6",
+    "https://work.co.ug/jobs/assistant-veterinary-officer-and-assistant-animal-husbandry-officer-mpigi-district-local-government-364040",
+    "https://work.co.ug/jobs/manager-learning-and-development-uganda-national-airlines-company-daf904",
+    "https://work.co.ug/jobs/ducting-supervisor-cementers-uganda-4e09c4",
+    "https://work.co.ug/jobs/guest-services-supervisor-marriott-international-d222c7",
+    "https://work.co.ug/jobs/assistant-director-of-finance-marriott-international-e3888d"
   ],
   "jobBatchInitialized": true,
   "jobHistory": [
@@ -7558,6 +7584,61 @@
       "url": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global",
       "type": "expiring",
       "postedAt": "2027-01-01T21:31:41.610Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-director-of-finance-marriott-international-e3888d",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:35.953Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/assistant-veterinary-officer-and-assistant-animal-husbandry-officer-mpigi-district-local-government-364040",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:39.357Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/warehouse-supervisor-m-f-africa-global-logistics-uganda-12c0d6",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:42.695Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/guest-services-supervisor-marriott-international-d222c7",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:46.056Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/ducting-supervisor-cementers-uganda-4e09c4",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:49.473Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:52.821Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:56.172Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:03:59.545Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:04:02.905Z"
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+      "type": "standard",
+      "postedAt": "2027-01-02T10:04:06.245Z"
+    },
+    {
+      "url": "https://work.co.ug/jobs/enrolled-nurse-pr2845-rwampara-district-local-government-d1dba9",
+      "type": "expiring",
+      "postedAt": "2027-01-02T10:04:09.582Z"
     }
   ],
   "mainArticleHistory": [
